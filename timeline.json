@@ -1,23 +1,23 @@
 [
   {
     "scene_id": "SCENE_01",
-    "name": "Scissor Lift Setup & 2\u2070 = 1 m Baseline",
+    "name": "The Misconception Hook: Does 2\u207b\u00b3 Mean -8?",
     "start_sec": 0.0,
-    "end_sec": 4.5,
-    "duration_sec": 4.5,
+    "end_sec": 4.0,
+    "duration_sec": 4.0,
     "start_frame": 0,
-    "end_frame": 134,
-    "purpose": "Introduce laboratory lift chamber, wall measurement ladder, and circular power dial console set to 2\u2070 = 1 m baseline.",
-    "character_action": "Protagonist enters on scissor lift platform, inspects control console, glances at wall height markers.",
-    "character_position": "x: 540, y: 1540 (deck at y: 1620)",
-    "displayed_text": "POWER LIFT: 2\u2070 = 1 m",
+    "end_frame": 119,
+    "purpose": "Introduce question immediately within 2 seconds: character examines controller, looks at floor, imagines drilling -8m underground.",
+    "character_action": "Bipedal stance on platform deck, looks at rotary controller, thought bubble blooms with red hazard drill icon.",
+    "character_position": "x: 540, y: 1490 (standing at 1.0m baseline)",
+    "displayed_text": "DOES 2\u207b\u00b3 MEAN \u22128? | Thought: 2\u207b\u00b3 = -8 m?! DRILL UNDERGROUND?!",
     "math_expressions": [
-      "2\u2070 = 1 m (Zero Exponent Law: any non-zero number to power 0 equals 1)"
+      "2\u207b\u00b3 = -8? (Misconception to refute)"
     ],
-    "educational_intent": "Establish physical height scale and baseline power: 2\u2070 = 1.",
+    "educational_intent": "Instantly hook curiosity on whether negative exponents produce negative numbers.",
     "sound_effects": [
       {
-        "name": "Mechanical click and hydraulic power hum",
+        "name": "Mysterious doubt tone and mechanical click",
         "start_sec": 0.5,
         "end_sec": 2.0
       }
@@ -27,192 +27,202 @@
   },
   {
     "scene_id": "SCENE_02",
-    "name": "Positive Powers Expansion: 2\u00b9 = 2 m & 2\u00b2 = 4 m",
-    "start_sec": 4.5,
-    "end_sec": 11.5,
-    "duration_sec": 7.0,
-    "start_frame": 135,
-    "end_frame": 344,
-    "purpose": "Demonstrate positive integer powers doubling elevation from 1m to 2m, then 2m to 4m.",
-    "character_action": "Protagonist turns dial to 2\u00b9, platform rises smoothly to 2m marker. Turns dial to 2\u00b2, rises to 4m marker.",
-    "character_position": "x: 540, y: 1540 -> y: 1410 -> y: 1150",
-    "displayed_text": "2\u00b9 = 2 m -> 2\u00b2 = 4 m",
+    "name": "Establish 1-Meter Reference Elevation: 2\u2070 = 1 m",
+    "start_sec": 4.0,
+    "end_sec": 8.0,
+    "duration_sec": 4.0,
+    "start_frame": 120,
+    "end_frame": 239,
+    "purpose": "Establish physical one-meter reference: set dial to 0, show 2\u2070 = 1 m, vertical bracket from ground to walking surface.",
+    "character_action": "Character nods confidently, points to measurement bracket: 'The baseline at exponent zero is 1 meter!'",
+    "character_position": "x: 540, y: 1490 (standing at 1.0m baseline)",
+    "displayed_text": "2\u2070 = 1  \u2794  HEIGHT = 1 m | Any non-zero base to power 0 equals 1.",
     "math_expressions": [
-      "2\u00b9 = 2 m",
-      "2\u00b2 = 2 x 2 = 4 m"
+      "2\u2070 = 1 m (Zero Exponent Law)"
     ],
-    "educational_intent": "Visually demonstrate repeated multiplication by base 2.",
+    "educational_intent": "Establish clear 1-meter reference so later fractional heights are physically intuitive.",
     "sound_effects": [
       {
-        "name": "Smooth scissor pantograph extension whir",
-        "start_sec": 5.0,
-        "end_sec": 7.0
-      },
-      {
-        "name": "Console click and chime",
-        "start_sec": 8.5,
-        "end_sec": 10.5
+        "name": "Hydraulic baseline chime and affirmative tone",
+        "start_sec": 4.5,
+        "end_sec": 6.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/elevation_2m_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/reference_1m_01.jpg"
   },
   {
     "scene_id": "SCENE_03",
-    "name": "Reaching the Ceiling: 2\u00b3 = 8 m Peak Elevation",
-    "start_sec": 11.5,
-    "end_sec": 16.5,
-    "duration_sec": 5.0,
-    "start_frame": 345,
-    "end_frame": 494,
-    "purpose": "Ascend to maximum positive exponent: 2\u00b3 = 8 m at the chamber ceiling.",
-    "character_action": "Protagonist turns dial to 2\u00b3, pantograph extends to full 8m height, strikes proud pose at the ceiling.",
-    "character_position": "x: 540, y: 630 (deck at y: 710)",
-    "displayed_text": "2\u00b3 = 2 x 2 x 2 = 8 m",
+    "name": "Positive Exponential Growth: 1m \u2794 2m \u2794 4m \u2794 8m (\u00d72)",
+    "start_sec": 8.0,
+    "end_sec": 17.0,
+    "duration_sec": 9.0,
+    "start_frame": 240,
+    "end_frame": 509,
+    "purpose": "Demonstrate repeated multiplication: each +1 exponent visibly doubles lift height (1m -> 2m -> 4m -> 8m) with x2 pulse and ample headroom.",
+    "character_action": "Reaches right arm to dial for each step (+1, +2, +3); lift extends with hydraulic hiss; strikes proud altitude pose at 8m rafters.",
+    "character_position": "x: 540, y: 1490 -> y: 1370 -> y: 1130 -> y: 650",
+    "displayed_text": "2\u00b9 = 2 m (\u00d72) \u2794 2\u00b2 = 4 m (\u00d72) \u2794 2\u00b3 = 8 m (PEAK ELEVATION)",
     "math_expressions": [
-      "2\u00b3 = 8 m (Maximum Chamber Height)"
+      "2\u00b9 = 2 m",
+      "2\u00b2 = 2 \u00d7 2 = 4 m",
+      "2\u00b3 = 2 \u00d7 2 \u00d7 2 = 8 m"
     ],
-    "educational_intent": "Peak of positive exponential growth: 8 meters.",
+    "educational_intent": "Directly show repeated multiplication by base 2, retaining faint reference lines for 1m, 2m, 4m, 8m.",
     "sound_effects": [
       {
-        "name": "Triumphant cartoon brass fanfare",
-        "start_sec": 13.0,
-        "end_sec": 15.5
+        "name": "Three hydraulic extension whirs and double chimes (x2)",
+        "start_sec": 8.5,
+        "end_sec": 15.0
+      },
+      {
+        "name": "Triumphant 8m peak brass fanfare chord",
+        "start_sec": 16.0,
+        "end_sec": 17.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/elevation_8m_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/elevation_8m_headroom_01.jpg"
   },
   {
     "scene_id": "SCENE_04",
-    "name": "Negative Power Misconception: 2\u207b\u00b3 = -8 m Sub-Basement Drill?",
-    "start_sec": 16.5,
-    "end_sec": 22.0,
-    "duration_sec": 5.5,
-    "start_frame": 495,
-    "end_frame": 659,
-    "purpose": "Introduce common misconception: if 2\u00b3 = +8m, does 2\u207b\u00b3 mean drilling down to -8m underground?",
-    "character_action": "Protagonist notices negative settings on dial (-1, -2, -3). Thought bubble appears showing lift drilling through bedrock into sub-basement at -8m.",
-    "character_position": "x: 540, y: 630",
-    "displayed_text": "Thought: 2\u207b\u00b3 = -8 m? DRILL INTO SUB-BASEMENT!",
+    "name": "Reverse the Pattern: Repeated Division by 2 (\u00f72)",
+    "start_sec": 17.0,
+    "end_sec": 26.0,
+    "duration_sec": 9.0,
+    "start_frame": 510,
+    "end_frame": 779,
+    "purpose": "Educational centerpiece step 1: reversing exponent divides by 2 at each step: 8 \u00f7 2 = 4m -> 2m -> 1m.",
+    "character_action": "Turns dial downward (3 -> 2 -> 1 -> 0); lift contracts; prominent \u00f72 pulses appear; character realizes pattern.",
+    "character_position": "x: 540, y: 650 -> y: 1130 -> y: 1370 -> y: 1490",
+    "displayed_text": "8 \u00f7 2 = 4 m (\u00f72) \u2794 4 \u00f7 2 = 2 m (\u00f72) \u2794 2 \u00f7 2 = 1 m (\u00f72) | DECREASING EXPONENT REPEATEDLY DIVIDES BY 2!",
     "math_expressions": [
-      "Misconception: x\u207b\u207f = -x\u207f (FALSE!)"
+      "8 \u00f7 2 = 4 m (2\u00b2)",
+      "4 \u00f7 2 = 2 m (2\u00b9)",
+      "2 \u00f7 2 = 1 m (2\u2070)"
     ],
-    "educational_intent": "Directly address and expose the #1 student misconception about negative exponents.",
+    "educational_intent": "Establish that decreasing exponent by 1 is the exact inverse of multiplication: repeated division by 2.",
     "sound_effects": [
       {
-        "name": "Comic thinking harp arpeggio and drill rattle",
+        "name": "Three descending hydraulic halving hisses and \u00f72 cues",
         "start_sec": 17.5,
-        "end_sec": 20.5
+        "end_sec": 24.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/thought_bubble_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/reverse_division_01.jpg"
   },
   {
     "scene_id": "SCENE_05",
-    "name": "Power Dial Reversal & Rapid Descent",
-    "start_sec": 22.0,
-    "end_sec": 26.5,
-    "duration_sec": 4.5,
-    "start_frame": 660,
-    "end_frame": 794,
-    "purpose": "Rapid descent passing through positive powers back down to 2\u2070 and entering negative dial range.",
-    "character_action": "Protagonist cranks dial backwards with excitement, platform descends rapidly past 4m, 2m, to 1m, then dial clicks past zero to -1, -2, -3.",
-    "character_position": "x: 540, y: 630 -> y: 1540",
-    "displayed_text": "DIAL REVERSAL: 2\u00b3 -> 2\u00b2 -> 2\u00b9 -> 2\u2070 -> 2\u207b\u00b3",
+    "name": "Enter Negative Exponents: Fractional Halving Below Zero",
+    "start_sec": 26.0,
+    "end_sec": 37.0,
+    "duration_sec": 11.0,
+    "start_frame": 780,
+    "end_frame": 1109,
+    "purpose": "Educational centerpiece step 2: division continues below zero without skipping: 1m -> 1/2m (50cm) -> 1/4m (25cm) -> 1/8m (12.5cm). Normal-sized character!",
+    "character_action": "Turns dial into negatives (-1, -2, -3); lift contracts closer to floor; character looks down surprised: 'It's still above ground!'",
+    "character_position": "x: 540, macro framing, deck at y: 1410 -> y: 1515 -> y: 1564 (12.5cm gap)",
+    "displayed_text": "1 \u00f7 2 = 1/2 m (50 cm) \u2794 1/4 m (25 cm) \u2794 2\u207b\u00b3 = 1/8 m (12.5 cm) | IT NEVER GOES NEGATIVE... IT JUST KEEPS HALVING!",
     "math_expressions": [
-      "Repeated division by 2: 8 -> 4 -> 2 -> 1 -> 1/2 -> 1/4 -> 1/8"
+      "2\u207b\u00b9 = 1/2 m (0.5 m)",
+      "2\u207b\u00b2 = 1/4 m (0.25 m)",
+      "2\u207b\u00b3 = 1/8 m (0.125 m)"
     ],
-    "educational_intent": "Show that moving left on the exponent line divides by the base at each step.",
+    "educational_intent": "Prove visually why 2\u207b\u00b3 produces a reciprocal: dividing 1 by 2 three times yields 1/8 meter.",
     "sound_effects": [
       {
-        "name": "Descending slide whistle and rapid ratchet click",
-        "start_sec": 22.5,
-        "end_sec": 25.5
+        "name": "Three micro-hydraulic contractions and delicate high chimes",
+        "start_sec": 27.0,
+        "end_sec": 35.0
+      },
+      {
+        "name": "Mechanical click onto rubber buffer stops",
+        "start_sec": 35.8,
+        "end_sec": 36.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/dial_turn_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/fraction_eighth_m_01.jpg"
   },
   {
     "scene_id": "SCENE_06",
-    "name": "The Inversion Crunch: Platform Collapses & Scale Inverts",
-    "start_sec": 26.5,
-    "end_sec": 32.0,
-    "duration_sec": 5.5,
-    "start_frame": 795,
-    "end_frame": 959,
-    "purpose": "The comedic climax: rather than drilling underground, the platform collapses flat and inverts scale, shrinking the protagonist.",
-    "character_action": "Alarm beacon flashes amber. Scissor platform folds flat to floor. Pneumatic puff of air. Protagonist scales down to 0.125x micro-scale.",
-    "character_position": "x: 540, y: 1775, scale: 0.125x",
-    "displayed_text": "SCALE INVERSION: 2\u207b\u00b3 = 1/2\u00b3 = 1/8 m (0.125 m)",
+    "name": "Mathematical Discovery & The Reciprocal Law",
+    "start_sec": 37.0,
+    "end_sec": 43.0,
+    "duration_sec": 6.0,
+    "start_frame": 1110,
+    "end_frame": 1289,
+    "purpose": "Side-by-side verification: refute 2\u207b\u00b3 = -8 (Red Cross) and prove 2\u207b\u00b3 = 1/2\u00b3 = 1/8 (Green Check). State general rule a\u207b\u207f = 1/a\u207f.",
+    "character_action": "Character stands confidently beside verified formula card, arms folded, glasses gleaming.",
+    "character_position": "x: 540, deck at y: 1564",
+    "displayed_text": "2\u207b\u00b3 \u2260 \u22128 (FALSE) vs 2\u207b\u00b3 = 1/2\u00b3 = 1/8 (TRUE) | GENERAL LAW: a\u207b\u207f = 1 / a\u207f (base a \u2260 0)",
     "math_expressions": [
-      "2\u207b\u00b3 = 1 / 2\u00b3 = 1/8 = 0.125 > 0"
+      "2\u207b\u00b3 = 1/2\u00b3 = 1/8",
+      "a\u207b\u207f = 1/a\u207f (a \u2260 0)"
     ],
-    "educational_intent": "Deliver unforgettable visual metaphor: negative exponents shrink (divide) rather than going negative.",
+    "educational_intent": "Explicitly connect the physical halving pattern to the algebraic reciprocal rule.",
     "sound_effects": [
       {
-        "name": "Alarm buzz, pneumatic whoosh, and comic shrink pop",
-        "start_sec": 27.0,
-        "end_sec": 30.5
+        "name": "Discovery brass fanfare and green checkmark chime",
+        "start_sec": 37.5,
+        "end_sec": 39.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/collapse_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/misconception_card_01.jpg"
   },
   {
     "scene_id": "SCENE_07",
-    "name": "Microscopic Protagonist & The Loupe Reveal: 2\u207b\u00b3 = 1/8 m",
-    "start_sec": 32.0,
-    "end_sec": 38.0,
-    "duration_sec": 6.0,
-    "start_frame": 960,
-    "end_frame": 1139,
-    "purpose": "Detailed inspection of shrunken protagonist under scientific magnifying lens at exact 1/8 scale.",
-    "character_action": "Large brass magnifying loupe slides over shrunken protagonist. Protagonist looks up through lens, blinks confused, then smiles sheepishly.",
-    "character_position": "x: 540, y: 1775, scale: 0.125x (magnified in lens circular viewport)",
-    "displayed_text": "2\u207b\u00b3 = 1/8 m (0.125 m) | POSITIVE FRACTION!",
+    "name": "Comedic Payoff: The 12.5 cm Step Off",
+    "start_sec": 43.0,
+    "end_sec": 48.5,
+    "duration_sec": 5.5,
+    "start_frame": 1290,
+    "end_frame": 1454,
+    "purpose": "Deliver physical comedic payoff: character looks down at 12.5cm gap, casually takes one effortless step off onto floor: 'ALL THAT FOR ONE STEP?!'",
+    "character_action": "Lifts right boot, steps effortlessly down 12.5cm to floor, turns around hands on hips staring at colossal machine.",
+    "character_position": "x: 540 -> steps down to floor at y: 1620, facing machine",
+    "displayed_text": "HEIGHT = 1/8 m (12.5 cm) | Thought: ALL THAT MACHINERY... FOR ONE TINY STEP?!",
     "math_expressions": [
-      "2\u207b\u00b3 = 1/8 > 0 (Never Negative!)"
+      "1/8 m = 12.5 cm (Tiny step above floor)"
     ],
-    "educational_intent": "Clear physical proof that 2\u207b\u00b3 is a positive fractional height (12.5 cm / 0.125 m).",
+    "educational_intent": "Reward audience with satisfying physical cartoon comedy grounded in the mathematical reality.",
     "sound_effects": [
       {
-        "name": "Magnifying glass slide whoosh and gentle pizzicato twinkle",
-        "start_sec": 32.5,
-        "end_sec": 36.0
+        "name": "Footstep floor contact thud and comic trombone wah",
+        "start_sec": 45.8,
+        "end_sec": 47.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/micro_magnifying_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/step_off_payoff_01.jpg"
   },
   {
     "scene_id": "SCENE_08",
-    "name": "Educational Synthesis & The Reciprocal Law",
-    "start_sec": 38.0,
-    "end_sec": 46.5,
-    "duration_sec": 8.5,
-    "start_frame": 1140,
-    "end_frame": 1394,
-    "purpose": "Formal educational recap card proving the rule: Negative Exponents \u2260 Negative Numbers. Negative powers create fractions.",
-    "character_action": "2-column educational summary card compares Positive Powers (multiplication) vs Negative Powers (division/fractions), with micro-protagonist waving from lens.",
-    "character_position": "Recap card centered; micro-character at bottom right",
-    "displayed_text": "NEGATIVE EXPONENTS \u2260 NEGATIVE NUMBERS. Negative powers turn numbers into fractions: 2\u207b\u00b3 = 1/2\u00b3 = 1/8",
+    "name": "Final Reinforcement & Outro",
+    "start_sec": 48.5,
+    "end_sec": 52.0,
+    "duration_sec": 3.5,
+    "start_frame": 1455,
+    "end_frame": 1559,
+    "purpose": "Direct takeaway over physical scene: NEGATIVE EXPONENTS GIVE RECIPROCALS. 2\u207b\u00b3 = 1/2\u00b3 = 1/8.",
+    "character_action": "Character waves sheepishly next to machine, channel signature tag.",
+    "character_position": "x: 680 on floor, facing machine",
+    "displayed_text": "NEGATIVE EXPONENTS GIVE RECIPROCALS | 2\u207b\u00b3 = 1/2\u00b3 = 1/8 | MATH MISHAPS",
     "math_expressions": [
-      "x\u207b\u207f = 1 / x\u207f",
-      "2\u207b\u00b3 = 1/2\u00b3 = 1/8",
-      "CCSS.MATH.CONTENT.8.EE.A.1"
+      "a\u207b\u207f = 1/a\u207f",
+      "CCSS.MATH.CONTENT.8.EE.1"
     ],
-    "educational_intent": "Cement Grade 8 Common Core standard with 100% mathematical precision and humor.",
+    "educational_intent": "Final brand consistency and mathematical consolidation without a dense static card.",
     "sound_effects": [
       {
-        "name": "Resolving cartoon orchestral theme and channel outro tag",
-        "start_sec": 38.5,
-        "end_sec": 46.5
+        "name": "Resolving cartoon orchestral theme and channel tag",
+        "start_sec": 48.5,
+        "end_sec": 52.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/recap_card_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/takeaway_banner_01.jpg"
   }
 ]

@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP022 — The Negative Exponent Inverter (Revision 1)
-Revision: v1
+Episode: EP022 — The Hydraulic Power Controller (Revision 2)
+Revision: v2
 Standard: CCSS.MATH.CONTENT.8.EE.A.1 (Grade 8)
-Render ID: ep022_v1_6c2f7528dce2
-Duration: 46.5s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-28T18:58:50.013606+00:00
+Render ID: ep022_v2_545b2c6f97c2
+Duration: 52.0s @ 30 fps (1080x1920)
+Timestamp UTC: 2026-11-28T19:21:31.810057+00:00
 Status: Active Verified Public

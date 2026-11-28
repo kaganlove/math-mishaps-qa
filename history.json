@@ -1,15 +1,27 @@
 [
   {
     "episode_code": "EP022",
+    "revision": 2,
+    "title": "The Hydraulic Power Controller (Revision 2)",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-28T19:21:31.803545+00:00",
+    "duration": "52.0s",
+    "synopsis": "Comprehensive Revision 2: Physical animation becomes the mathematical explanation. Dynamic camera framing with guaranteed headroom (>190px clearance below top boundary at 8m peak elevation); canonical Option C character maintains 100% normal size throughout (no character shrinking!); deliberate reverse progression halving down through zero into negatives (8m -> 4m -> 2m -> 1m -> 1/2m -> 1/4m -> 1/8m); side-by-side refutation of 2\u207b\u00b3 = -8 vs 2\u207b\u00b3 = 1/8; and hilarious physical payoff taking one casual step off the 12.5cm platform: 'ALL THAT FOR ONE STEP?!'",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP022",
     "revision": 1,
     "title": "The Negative Exponent Inverter (Revision 1)",
     "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
-    "status": "PREVIEW_READY",
-    "deployed_at": "2026-11-28T18:58:50.009473+00:00",
+    "status": "ARCHIVED",
+    "deployed_at": "2026-11-28T18:59:00Z",
     "duration": "46.5s",
-    "synopsis": "Initial production preview for EP022: Integer exponents and reciprocal powers. The protagonist operates a power-driven scissor lift expecting negative powers to drill downward into negative territory, only to discover that negative powers create fractional reciprocals, shrinking him to 1/8 scale under a scientific magnifying loupe.",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+    "synopsis": "Initial production cut with scissor lift and miniature character loupe gag.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep022_rev1_latest.jpg",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
   },
   {
     "episode_code": "EP021",
@@ -22,30 +34,6 @@
     "synopsis": "Approved release master cut scheduled on YouTube Shorts: 100% strict continuous mathematical consistency, illuminated observation wall with rim lighting, grounded paddock with vertical stanchion posts, and streamlined 3-row recap card.",
     "preview_url": "https://youtube.com/shorts/ZG1g71Pvbys",
     "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev3_storyboard.jpg"
-  },
-  {
-    "episode_code": "EP021",
-    "revision": 2,
-    "title": "The Perimeter Fence Paradox (Revision 2)",
-    "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
-    "status": "ARCHIVED",
-    "deployed_at": "2026-11-28T17:02:00Z",
-    "duration": "46.5s",
-    "synopsis": "Revised production cut: Individual 1m\u00b2 grid cell illumination, consistent physical scale, persistent FENCE: 24 m indicator, tension overload slingshot ending replacing star shape.",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev2_latest.jpg",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
-  },
-  {
-    "episode_code": "EP021",
-    "revision": 1,
-    "title": "The Perimeter Fence Paradox (Revision 1)",
-    "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
-    "status": "ARCHIVED",
-    "deployed_at": "2026-11-28T16:36:50Z",
-    "duration": "44.0s",
-    "synopsis": "Initial production cut with 24m laser fence, 4-tier matrix, and star shape ending.",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev1_latest.jpg",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev1_storyboard.jpg"
   },
   {
     "episode_code": "EP020",
