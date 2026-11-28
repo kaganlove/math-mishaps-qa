@@ -3,7 +3,7 @@ Channel: Math Mishaps
 Episode: EP023 — The 3D Cube Packing Crunch (Revision 2: Visual & Animation Polish)
 Revision: v2
 Standard: CCSS.MATH.CONTENT.5.MD.C.5 & 8.G.C.9 (Grade 5 / Grade 8)
-Render ID: ep023_v2_b6bf2d08a9a7
+Render ID: ep023_v2_b1e2f3e00f80
 Duration: 52.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-28T22:15:01.906523+00:00
+Timestamp UTC: 2026-11-28T22:40:06.425617+00:00
 Status: Active Verified Public

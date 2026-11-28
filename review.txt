@@ -9,7 +9,7 @@ Mathematical Principle: Cubic Volume Scaling and Doubling Misconceptions
 Objective: Doubling all linear dimensions of a 3D object multiplies its volume by 2³ = 8, not 2. To actually double the volume, only one dimension should be doubled (4m × 2m × 2m = 16 m³ vs 2m × 2m × 2m = 8 m³).
 Duration: 52.0s (1080x1920, 30 fps)
 Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T22:15:01.906523+00:00
+Deployed UTC: 2026-11-28T22:40:06.425617+00:00
 
 SYNOPSIS:
 In a high-tech robotic warehouse, our protagonist needs to pack 16 glowing unit energy cubes. The baseline 2m × 2m × 2m container holds only 8 cubes. Thinking 'doubling every dimension doubles capacity', he expands the container to 4m × 4m × 4m. When the automated dispenser triggers, it fills all 64 cubes—an 8× capacity explosion! Discovering that the 4m box holds 8 original 2×2×2 blocks (2³ = 8), he adjusts the container to an exact 4m × 2m × 2m rectangular prism, packing the 16 cubes perfectly. He turns, spots the mountain of 48 leftover wasted cubes, and shrugs: 'Now what do I do with these?'
