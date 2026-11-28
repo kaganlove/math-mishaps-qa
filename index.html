@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <title>Math Mishaps QA — EP021: The Perimeter Fence Paradox</title>
+  <title>Math Mishaps QA — EP021: The Perimeter Fence Paradox (Revision 2)</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -52,6 +52,7 @@
     }
     .badge-live { background: rgba(16,185,129,0.2); color: var(--accent-green); border: 1px solid var(--accent-green); }
     .badge-std { background: rgba(6,182,212,0.2); color: var(--accent-cyan); border: 1px solid var(--accent-cyan); }
+    .badge-rev { background: rgba(245,158,11,0.2); color: var(--accent-gold); border: 1px solid var(--accent-gold); }
     .container {
       max-width: 1280px;
       margin: 0 auto;
@@ -158,255 +159,257 @@
 <body>
 
   <header class="header">
-    <div class="brand-title">
-      📐 Math Mishaps — QA Review Portal
+    <div class="brand-title">🐑 Math Mishaps QA Portal</div>
+    <div style="font-size: 1.1rem; color: var(--text); margin-top: 0.3rem;">
+      <strong>EP021</strong>: The Perimeter Fence Paradox (Revision 2)
     </div>
-    <div style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap;">
-      <span class="badge badge-live">● Permanent Public QA Mirror</span>
+    <div style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap; margin-top:0.4rem;">
+      <span class="badge badge-rev">Revision 2 Production Pass</span>
       <span class="badge badge-std">CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)</span>
-      <span class="badge" style="background:rgba(245,158,11,0.2); color:var(--accent-gold); border:1px solid var(--accent-gold);">Revision v1</span>
+      <span class="badge badge-live">Verified Public Live</span>
     </div>
   </header>
 
   <main class="container">
-
     <div class="grid-2">
-      <!-- Left Column: Video Player & Controls -->
+      <!-- Left Column: Video Player & Key Actions -->
       <div>
         <div class="card">
-          <div class="card-title">🎬 Episode Preview (EP021)</div>
+          <div class="card-title">🎬 Latest Episode Preview Video (46.5s)</div>
           <div class="video-wrap">
-            <video controls playsinline preload="auto" poster="latest.jpg">
+            <video controls poster="latest.jpg" playsinline preload="metadata">
               <source src="latest.mp4" type="video/mp4" />
-              Your browser does not support HTML5 video.
+              Your browser does not support HTML5 video playback.
             </video>
           </div>
-          <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
-            <a href="latest.mp4" download class="btn btn-primary" style="flex:1;">⬇️ Download MP4</a>
-            <a href="latest.jpg" target="_blank" class="btn btn-secondary">🖼️ Full Hero JPG</a>
+          <div style="display:flex; gap:0.5rem; margin-top:1rem;">
+            <a href="latest.mp4" class="btn btn-primary" download style="flex:1;">⬇ Download MP4 (46.5s)</a>
+            <a href="manifest.json" target="_blank" class="btn btn-secondary">JSON Manifest</a>
           </div>
         </div>
 
-        <!-- Automated QA Suite Summary -->
+        <!-- QA Verification Badges -->
         <div class="card">
-          <div class="card-title">🛡️ Automated QA Results (100% Green)</div>
-          <div class="qa-metric">
-            <span>Option C Character Rig (1:3.4 Proportions)</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div class="qa-metric">
-            <span>Blank Rectangular Lenses (Zero Pupils)</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div class="qa-metric">
-            <span>0.0 px Foot Slip (Kinematic Lock)</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div class="qa-metric">
-            <span>SymPy Academic Proof Verified</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div class="qa-metric">
-            <span>Vertical Video Safe Zones (15% Top / 20% Bot)</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div class="qa-metric">
-            <span>Audio Synchronization & Dialogue-Free Mute</span>
-            <span class="qa-pass">✅ PASS</span>
-          </div>
-          <div style="margin-top:0.75rem; text-align:right;">
-            <a href="qa-report.json" target="_blank" style="color:var(--accent-cyan); font-size:0.8rem; text-decoration:none;">Inspect qa-report.json ↗</a>
-          </div>
+          <div class="card-title">🛡️ Automated QA Metrics (Score: 100/100)</div>
+          <div class="qa-metric"><span>SymPy Rigorous Proof:</span> <span class="qa-pass">100% VERIFIED</span></div>
+          <div class="qa-metric"><span>Scope Restriction:</span> <span class="qa-pass">RECTANGLES ONLY</span></div>
+          <div class="qa-metric"><span>Option C Character Rig:</span> <span class="qa-pass">COMPLIANT (1:3.4)</span></div>
+          <div class="qa-metric"><span>Foot Slip Invariant:</span> <span class="qa-pass">0.0 px (ZERO SLIP)</span></div>
+          <div class="qa-metric"><span>Vertical Safe Zones:</span> <span class="qa-pass">CERTIFIED</span></div>
+          <div class="qa-metric"><span>Option A Audio Timing:</span> <span class="qa-pass">SYNCHRONIZED</span></div>
         </div>
 
-        <!-- ChatGPT / External AI Review Copy Block -->
+        <!-- Copyable ChatGPT Prompt -->
         <div class="card">
-          <div class="card-title">🤖 Review URLs for ChatGPT</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">Copy and paste this block directly into ChatGPT for external automated inspection:</p>
-          <div class="copy-box" id="ai-block">Please review Math Mishaps EP021 (v1):
-- Title: The Perimeter Fence Paradox
-- Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
-- Permanent QA Portal: https://kaganlove.github.io/math-mishaps-qa/
-- Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json
-- Video: https://kaganlove.github.io/math-mishaps-qa/latest.mp4
-- Representative Image: https://kaganlove.github.io/math-mishaps-qa/latest.jpg
+          <div class="card-title">📋 Copy for External AI Review (ChatGPT)</div>
+          <p style="font-size:0.8rem; color:var(--text-muted);">Paste the text below into ChatGPT for an independent quality assurance review:</p>
+          <div class="copy-box">Please perform a comprehensive production and educational QA review of the latest revision of our animated comedy series "Math Mishaps".
+
+Episode: EP021 (Revision 2) — The Perimeter Fence Paradox (Revision 2)
+Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
+Duration: 46.5s @ 30 fps (1080x1920 vertical)
+
+QA Review Dashboard: https://kaganlove.github.io/math-mishaps-qa/
+Full Video (Streamable): https://kaganlove.github.io/math-mishaps-qa/latest.mp4
+Machine Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json
+Timestamped Timeline: https://kaganlove.github.io/math-mishaps-qa/timeline.json
+QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json
+
+Visual Inspection Assets:
 - Chronological Storyboard: https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg
-- Motion Inspection: https://kaganlove.github.io/math-mishaps-qa/motion.jpg
-- Educational Review: https://kaganlove.github.io/math-mishaps-qa/education.jpg
-- Text & Safe Zones: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
-- Revision Comparison: https://kaganlove.github.io/math-mishaps-qa/comparison.jpg
-- Timeline: https://kaganlove.github.io/math-mishaps-qa/timeline.json
-- QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json</div>
+- Character Motion Review: https://kaganlove.github.io/math-mishaps-qa/motion.jpg
+- Educational Progression: https://kaganlove.github.io/math-mishaps-qa/education.jpg
+- Text & Platform Safe Zones: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
+- Revision 1 vs Revision 2 Comparison: https://kaganlove.github.io/math-mishaps-qa/comparison.jpg
+
+Individual Key Frames for Direct Retrieval:
+- 24m Wire Hook Challenge: https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg
+- 11m x 1m Corridor (11 Cells Lit): https://kaganlove.github.io/math-mishaps-qa/frames/education_01.jpg
+- Sheep Headbutt Impact & Recoil: https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg
+- 9m x 3m Widening (27 Cells Lit): https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg
+- 6m x 6m Optimal Square (36 Cells Lit): https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg
+- Tension Overload Slingshot Arc: https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg
+- Clean Educational Recap Card: https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg
+
+Please evaluate:
+1. Pedagogical Clarity: Does the visual progression with illuminated square-meter cells and identical physical scale clearly communicate that rectangles with equal perimeters can have different areas, and that a square gives the most area among rectangles?
+2. Character Animation: Are the sheep escape, headbutt anticipation/recoil, and slingshot launch natural, grounded, and comedic without dialogue?
+3. Text Readability: Is the key math clearly legible on mobile screens without being blocked by platform UI overlays?</div>
         </div>
       </div>
 
-      <!-- Right Column: Visual QA Sheets, Timeline & Comparison -->
+      <!-- Right Column: Visual Sheets & Structured Scene Breakdown -->
       <div>
-        <!-- Executive Synopsis -->
+        <!-- Individual Key Frames Gallery -->
         <div class="card">
-          <div class="card-title">📑 EP021: The Perimeter Fence Paradox</div>
-          <p style="font-size:0.9rem; margin-bottom:0.75rem;">Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 1m × 11m hallway (Area = 11m²). The squished sheep headbutts him in frustration. Expanding to 9m × 3m gives 27m²... and squaring to 6m × 6m unlocks a massive 36m² pasture (over 3× the area on the exact same fence wire!). Greedily pulling it into a star shape over-stretches the wire, which snaps and slingshots him into the air.</p>
-          <div style="background:#090d14; border-left:3px solid var(--accent-green); padding:0.6rem 0.85rem; font-size:0.85rem; border-radius:0 6px 6px 0;">
-            <strong style="color:var(--accent-green);">Mathematical Truth:</strong> Demonstrate that equal perimeters do NOT produce equal areas, and that an equilateral rectangle (square) strictly maximizes enclosed area for any fixed perimeter.
-          </div>
+          <div class="card-title">🔍 Individual Full-Resolution Key Frames</div>
+          <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;">Direct links for granular AI image inspection:</p>
+          <div><a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_01.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">education_01.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">education_02.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">education_03.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">education_04.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_01.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">headbutt_01.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">headbutt_02.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">hook_01.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">outro_01.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_01.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">slingshot_01.jpg</a> <a href="https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg" target="_blank" class="btn btn-secondary" style="margin:0.25rem 0.25rem;font-size:0.8rem;">slingshot_02.jpg</a> </div>
         </div>
 
-        <!-- Chronological Storyboard -->
+        <!-- Revision Comparison -->
         <div class="card">
-          <div class="card-title">🖼️ Chronological Storyboard (24 Frames)</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">24 evenly sampled keyframes spanning all 8 scenes with exact timestamps:</p>
-          <a href="storyboard.jpg" target="_blank">
-            <img src="storyboard.jpg" alt="Chronological Storyboard" class="gallery-img" />
-          </a>
+          <div class="card-title">⚖️ Revision 1 vs Revision 2 Visual Diff</div>
+          <p style="font-size:0.8rem; color:var(--text-muted);">Comparing initial build vs revised educational & kinematic pass:</p>
+          <a href="comparison.jpg" target="_blank"><img src="comparison.jpg" class="gallery-img" alt="Revision Comparison" /></a>
         </div>
 
-        <!-- Character Motion Review -->
+        <!-- Educational Progression Sheet -->
         <div class="card">
-          <div class="card-title">🏃 Character Motion Review (Dense Bursts)</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">Burst frames sampled at ~0.15s intervals to inspect walk cycles, squish dynamics, impact recoil, and slingshot physics:</p>
-          <a href="motion.jpg" target="_blank">
-            <img src="motion.jpg" alt="Character Motion Review" class="gallery-img" />
-          </a>
+          <div class="card-title">📚 Educational Content Progression (6 Key Milestones)</div>
+          <p style="font-size:0.8rem; color:var(--text-muted);">Click to open full-resolution pedagogical progression review sheet:</p>
+          <a href="education.jpg" target="_blank"><img src="education.jpg" class="gallery-img" alt="Educational Progression" /></a>
         </div>
 
-        <!-- Educational Content Progression -->
+        <!-- Storyboard Sheet -->
         <div class="card">
-          <div class="card-title">📐 Educational Content Review</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">6 core pedagogical milestones proving area maximization under fixed 24m perimeter:</p>
-          <a href="education.jpg" target="_blank">
-            <img src="education.jpg" alt="Educational Content Review" class="gallery-img" />
-          </a>
+          <div class="card-title">🎞️ 24-Frame Chronological Storyboard</div>
+          <a href="storyboard.jpg" target="_blank"><img src="storyboard.jpg" class="gallery-img" alt="Storyboard Sheet" /></a>
+        </div>
+
+        <!-- Motion Review Sheet -->
+        <div class="card">
+          <div class="card-title">🏃 Character Motion & Kinematics Burst Sheet</div>
+          <a href="motion.jpg" target="_blank"><img src="motion.jpg" class="gallery-img" alt="Motion Review Sheet" /></a>
         </div>
 
         <!-- Text Readability & Safe Zones -->
         <div class="card">
-          <div class="card-title">🔤 Text Readability & Platform Safe Zones</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">Full-resolution text elements mapped against YouTube Shorts & Reels overlay danger zones:</p>
-          <a href="text-review.jpg" target="_blank">
-            <img src="text-review.jpg" alt="Text Readability Review" class="gallery-img" />
-          </a>
+          <div class="card-title">📱 Text Readability & Platform Safe-Zone Overlays</div>
+          <a href="text-review.jpg" target="_blank"><img src="text-review.jpg" class="gallery-img" alt="Text Review Sheet" /></a>
         </div>
 
-        <!-- Previous vs. Current Comparison -->
+        <!-- Structured Scene Table -->
         <div class="card">
-          <div class="card-title">⚖️ Revision & Episode Comparison</div>
-          <p style="font-size:0.8rem; color:var(--text-muted);">Comparing current release with previous approved episode to verify visual standards:</p>
-          <a href="comparison.jpg" target="_blank">
-            <img src="comparison.jpg" alt="Comparison Sheet" class="gallery-img" />
-          </a>
-        </div>
-
-        <!-- Timestamped Scene Timeline -->
-        <div class="card">
-          <div class="card-title">🕒 Timestamped Scene Timeline (8 Acts)</div>
+          <div class="card-title">⏱️ Timestamped Scene Breakdown (Plain-HTML Summary)</div>
           <div style="overflow-x:auto;">
             <table>
               <thead>
                 <tr>
                   <th>Scene</th>
-                  <th>Time</th>
-                  <th>Title</th>
-                  <th>Displayed Text / Math</th>
-                  <th>Sound FX</th>
+                  <th>Timing</th>
+                  <th>Title & Purpose</th>
+                  <th>Displayed Text</th>
+                  <th>Character Action</th>
+                  <th>SFX Cues</th>
+                  <th>Inspect</th>
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td><code>SCENE_01</code></td>
-                  <td>0.0s - 5.0s</td>
-                  <td><strong>The 24m Wire Challenge & Arrival</strong></td>
-                  <td><code>24 METERS OF FENCE... HOW DO YOU GET THE MOST...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Robot sheep cute chirps (2.0s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_02</code></td>
-                  <td>5.0s - 10.0s</td>
-                  <td><strong>The Formula HUD & Invariant</strong></td>
-                  <td><code>FIXED PERIMETER: 2 × (L + W) = 24 m | AREA = ...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Pizzicato bass groove (5.0s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_03</code></td>
-                  <td>10.0s - 16.0s</td>
-                  <td><strong>Claustrophobic Corridor & Headbutt</strong></td>
-                  <td><code>⚠️ EXTREMELY CRAMPED CORRIDOR! (ONLY 11 m²)...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Headbutt bonk & spring recoil (14.5s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_04</code></td>
-                  <td>16.0s - 22.0s</td>
-                  <td><strong>Widening Experiment to 9m x 3m</strong></td>
-                  <td><code>🔄 WIDENING... GAINED +16 m² (+145%) | AREA = ...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Laser fence servo hum (16.5s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_05</code></td>
-                  <td>22.0s - 29.0s</td>
-                  <td><strong>The Square Breakthrough (6m x 6m Optimal)</strong></td>
-                  <td><code>🏆 OPTIMAL SHAPE: SQUARE (MAXIMUM 36 m² ENCLOS...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Triumphant brass fanfare chord (23.0s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_06</code></td>
-                  <td>29.0s - 35.0s</td>
-                  <td><strong>The Greed / Slingshot Snap Payoff</strong></td>
-                  <td><code>⚠️ TENSION OVERLOAD! ⚠️...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Ascending slide whistle (29.5s), Elastic rubber-band snap twang (32.2s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_07</code></td>
-                  <td>35.0s - 41.0s</td>
-                  <td><strong>Educational Comparison Matrix Card</strong></td>
-                  <td><code>SAME PERIMETER ≠ SAME AREA! A SQUARE ALWAYS M...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Rhythmic educational theme (35.0s)</span></td>
-                </tr>
-                <tr>
-                  <td><code>SCENE_08</code></td>
-                  <td>41.0s - 44.0s</td>
-                  <td><strong>Channel Outro & Sleeping Robotic Sheep</strong></td>
-                  <td><code>MATH MAYHEM — Subscribe for More Mathematical...</code></td>
-                  <td><span style="color:var(--text-muted); font-size:0.75rem;">Soft cartoon outro resolved cadence (41.0s)</span></td>
-                </tr>
+                
+            <tr>
+              <td><strong>SCENE_01</strong></td>
+              <td>0.0s – 3.5s (3.5s)</td>
+              <td><strong>Immediate Escape Hook & 24m Wire Challenge</strong><br><small style="color:var(--text-muted)">Establish energetic curiosity within 0.5s: sheep darting to escape; intercepted by 24m fence</small></td>
+              <td><code>24 m OF FENCE. HOW MUCH SPACE CAN YOU MAKE?</code></td>
+              <td>Bipedal entrance with fencing remote; deploys perimeter posts to intercept sheep</td>
+              <td><small>Sheep skitter escape sound, Fence deployment activation hum</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_02</strong></td>
+              <td>3.5s – 7.5s (4.0s)</td>
+              <td><strong>Persistent Indicator & 'Longer = Bigger?'</strong><br><small style="color:var(--text-muted)">Introduce persistent FENCE: 24 m indicator & protagonist misconception</small></td>
+              <td><code>FENCE: 24 m | Thought: 'LONGER = BIGGER?'</code></td>
+              <td>Protagonist ponders; thought bubble pops up: 'LONGER = BIGGER?'</td>
+              <td><small>Pizzicato cartoon groove</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene2.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_03</strong></td>
+              <td>7.5s – 14.5s (7.0s)</td>
+              <td><strong>11m x 1m Cell Illumination & Sheep Headbutt</strong><br><small style="color:var(--text-muted)">Demonstrate area as 11 individual 1m² cells; sheep cramped; comedic headbutt payoff</small></td>
+              <td><code>FENCE: 24 m | AREA = 11 m² | 11 m x 1 m</code></td>
+              <td>Cells illuminate 1..11; sheep fuming, lowers head, charges; protagonist recoils</td>
+              <td><small>11 sequential cell reveal chimes, Charge whoosh & knee impact thud</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_04</strong></td>
+              <td>14.5s – 21.5s (7.0s)</td>
+              <td><strong>Widening Experiment: 9m x 3m (27 m²)</strong><br><small style="color:var(--text-muted)">Protagonist adjusts fence; 24 boundary nodes smoothly redistribute; 27 cells illuminate</small></td>
+              <td><code>FENCE: 24 m | AREA = 27 m² | 9 m x 3 m</code></td>
+              <td>Thought bubble: 'SAME FENCE... MORE SPACE?'; slides remote; sheep trots relieved</td>
+              <td><small>Fence servo expansion hum</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_05</strong></td>
+              <td>21.5s – 29.5s (8.0s)</td>
+              <td><strong>The Square Breakthrough: 6m x 6m (36 m²)</strong><br><small style="color:var(--text-muted)">Epiphany! 36 radiant green cells illuminate; sheep celebrates joyfully</small></td>
+              <td><code>FENCE: 24 m | AREA = 36 m² | 6 m x 6 m</code></td>
+              <td>Thought: Lightbulb ➔ Square; proud celebration pose; sheep bounces happily</td>
+              <td><small>Triumphant brass fanfare chord</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_06</strong></td>
+              <td>29.5s – 37.0s (7.5s)</td>
+              <td><strong>Greed / Slingshot Tension Overload Gag</strong><br><small style="color:var(--text-muted)">Protagonist tries to pull corner beyond 24m limit; wire snaps; slingshots him into air</small></td>
+              <td><code>Thought: 'EVEN BIGGER?' | LIMIT: 24m!</code></td>
+              <td>Strains wire; tension meter in RED alert; wire snaps; parabolic flight & rump landing</td>
+              <td><small>Ascending tension slide whistle, Elastic wire snap twang & landing thump</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_07</strong></td>
+              <td>37.0s – 44.0s (7.0s)</td>
+              <td><strong>Visual Educational Recap Card</strong><br><small style="color:var(--text-muted)">Clean 3-row recap at identical physical scale with illuminated cells & precise wording</small></td>
+              <td><code>ALL THREE USE 24 m OF FENCE | SAME PERIMETER ≠ SAME AREA | For rectangles, a square gives the most area.</code></td>
+              <td>Protagonist peeks with crooked glasses and smiles</td>
+              <td><small>Rhythmic educational resolving cadence</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
+            <tr>
+              <td><strong>SCENE_08</strong></td>
+              <td>44.0s – 46.5s (2.5s)</td>
+              <td><strong>Math Mishaps Branding & Peaceful Closure</strong><br><small style="color:var(--text-muted)">Narrative closure: robotic sheep sleeping peacefully in 36 m² square pen</small></td>
+              <td><code>MATH MISHAPS — Subscribe for More Mathematical Mishaps!</code></td>
+              <td>Protagonist sits resting nearby with glasses straightened; sheep sleeps with digital Zs</td>
+              <td><small>Soft cartoon outro resolved cadence</small></td>
+              <td><a href="https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg" target="_blank" class="btn btn-secondary" style="padding:0.25rem 0.5rem;font-size:0.75rem;">View Frame</a></td>
+            </tr>
+            
               </tbody>
             </table>
           </div>
-          <div style="margin-top:0.75rem; text-align:right;">
-            <a href="timeline.json" target="_blank" style="color:var(--accent-cyan); font-size:0.8rem; text-decoration:none;">Inspect timeline.json ↗</a>
+        </div>
+
+        <!-- Endpoints Directory -->
+        <div class="card">
+          <div class="card-title">🌐 Permanent Standard Endpoints Directory</div>
+          <div style="overflow-x:auto;">
+            <table>
+              <thead>
+                <tr><th>Endpoint</th><th>Format</th><th>Description</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><a href="health.txt" target="_blank"><code>/health.txt</code></a></td><td>Plain Text</td><td>Deployment freshness and health check</td></tr>
+                <tr><td><a href="manifest.json" target="_blank"><code>/manifest.json</code></a></td><td>JSON</td><td>Machine-readable episode metadata</td></tr>
+                <tr><td><a href="latest.jpg" target="_blank"><code>/latest.jpg</code></a></td><td>JPEG</td><td>Hero representative 1080x1920 frame</td></tr>
+                <tr><td><a href="latest.mp4" target="_blank"><code>/latest.mp4</code></a></td><td>MP4</td><td>Web-optimized preview video (faststart enabled)</td></tr>
+                <tr><td><a href="storyboard.jpg" target="_blank"><code>/storyboard.jpg</code></a></td><td>JPEG</td><td>24-frame chronological contact sheet</td></tr>
+                <tr><td><a href="motion.jpg" target="_blank"><code>/motion.jpg</code></a></td><td>JPEG</td><td>Kinematic burst sheet</td></tr>
+                <tr><td><a href="education.jpg" target="_blank"><code>/education.jpg</code></a></td><td>JPEG</td><td>Pedagogical progression sheet</td></tr>
+                <tr><td><a href="text-review.jpg" target="_blank"><code>/text-review.jpg</code></a></td><td>JPEG</td><td>Text safe-zone montage</td></tr>
+                <tr><td><a href="comparison.jpg" target="_blank"><code>/comparison.jpg</code></a></td><td>JPEG</td><td>Revision 1 vs Revision 2 visual diff</td></tr>
+                <tr><td><a href="timeline.json" target="_blank"><code>/timeline.json</code></a></td><td>JSON</td><td>Structured timestamped timeline</td></tr>
+                <tr><td><a href="qa-report.json" target="_blank"><code>/qa-report.json</code></a></td><td>JSON</td><td>Automated QA audit results</td></tr>
+                <tr><td><a href="review.txt" target="_blank"><code>/review.txt</code></a></td><td>Plain Text</td><td>Plain-text episode narrative and QA summary</td></tr>
+                <tr><td><a href="history.json" target="_blank"><code>/history.json</code></a></td><td>JSON</td><td>Episode and revision history</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
-
-        <!-- Standardized Endpoints Table -->
-        <div class="card">
-          <div class="card-title">🔗 Permanent Machine-Readable Endpoints</div>
-          <table>
-            <thead>
-              <tr><th>Endpoint</th><th>Purpose</th><th>Format</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><a href="manifest.json" style="color:var(--accent-cyan);">/manifest.json</a></td><td>Structured Episode Manifest</td><td>JSON</td></tr>
-              <tr><td><a href="health.txt" style="color:var(--accent-cyan);">/health.txt</a></td><td>Deployment Health & Freshness</td><td>Plain Text</td></tr>
-              <tr><td><a href="latest.jpg" style="color:var(--accent-cyan);">/latest.jpg</a></td><td>Hero Representative Image</td><td>JPEG (1080x1920)</td></tr>
-              <tr><td><a href="latest.mp4" style="color:var(--accent-cyan);">/latest.mp4</a></td><td>Complete Preview Video</td><td>H.264 MP4 (Web)</td></tr>
-              <tr><td><a href="storyboard.jpg" style="color:var(--accent-cyan);">/storyboard.jpg</a></td><td>24-Frame Storyboard Sheet</td><td>JPEG</td></tr>
-              <tr><td><a href="motion.jpg" style="color:var(--accent-cyan);">/motion.jpg</a></td><td>Character Motion Review Sheet</td><td>JPEG</td></tr>
-              <tr><td><a href="education.jpg" style="color:var(--accent-cyan);">/education.jpg</a></td><td>Educational Content Sheet</td><td>JPEG</td></tr>
-              <tr><td><a href="text-review.jpg" style="color:var(--accent-cyan);">/text-review.jpg</a></td><td>Text & Safe Zones Sheet</td><td>JPEG</td></tr>
-              <tr><td><a href="comparison.jpg" style="color:var(--accent-cyan);">/comparison.jpg</a></td><td>Revision Comparison Sheet</td><td>JPEG</td></tr>
-              <tr><td><a href="timeline.json" style="color:var(--accent-cyan);">/timeline.json</a></td><td>Scene & Audio Timeline</td><td>JSON</td></tr>
-              <tr><td><a href="qa-report.json" style="color:var(--accent-cyan);">/qa-report.json</a></td><td>Automated QA Results</td><td>JSON</td></tr>
-              <tr><td><a href="review.txt" style="color:var(--accent-cyan);">/review.txt</a></td><td>Plain-Text Review Package</td><td>Plain Text</td></tr>
-              <tr><td><a href="history.json" style="color:var(--accent-cyan);">/history.json</a></td><td>Episode History Archive</td><td>JSON</td></tr>
-            </tbody>
-          </table>
-        </div>
-
       </div>
     </div>
   </main>
-
-  <footer style="text-align:center; padding:2rem; font-size:0.8rem; color:var(--text-muted); border-top:1px solid var(--card-border); margin-top:2rem;">
-    Math Mishaps Automated QA Portal • Deployed: 2026-11-28T16:36:50.765178+00:00 • Pure Vector Cairo Engine
-  </footer>
-
 </body>
 </html>

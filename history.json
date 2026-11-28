@@ -1,15 +1,27 @@
 [
   {
     "episode_code": "EP021",
-    "revision": 1,
-    "title": "The Perimeter Fence Paradox",
+    "revision": 2,
+    "title": "The Perimeter Fence Paradox (Revision 2)",
     "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
     "status": "PREVIEW_READY",
-    "deployed_at": "2026-11-28T16:36:50.760928+00:00",
-    "duration": "44.0s",
-    "synopsis": "Same perimeter does not mean same area! Confining a robotic sheep with a 24m laser fence in an extreme 1x11m corridor yields only 11m\u00b2. Expanding to 3x9m yields 27m\u00b2, and squaring to 6x6m maximizes area to 36m\u00b2 (over 3x larger).",
+    "deployed_at": "2026-11-28T17:02:15.033061+00:00",
+    "duration": "46.5s",
+    "synopsis": "Revised production cut: Individual 1m\u00b2 grid cell illumination, consistent physical scale, persistent FENCE: 24 m indicator, tension overload slingshot ending replacing star shape, and rigorous wording: 'SAME PERIMETER \u2260 SAME AREA. For rectangles, a square gives the most area.'",
     "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
     "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP021",
+    "revision": 1,
+    "title": "The Perimeter Fence Paradox (Revision 1)",
+    "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
+    "status": "ARCHIVED",
+    "deployed_at": "2026-11-28T16:36:50Z",
+    "duration": "44.0s",
+    "synopsis": "Initial production cut with 24m laser fence, 4-tier matrix, and star shape ending.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev1_latest.jpg",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev1_storyboard.jpg"
   },
   {
     "episode_code": "EP020",
@@ -21,7 +33,7 @@
     "duration": "46.0s",
     "synopsis": "Slope as Rate of Change (m = Rise/Run = \u0394y/\u0394x). Adjusting an industrial ramp from shallow (m=0.25) to moderate (m=1.0) to steep (m=5.0) until zero run (\u0394x=0) triggers an UNDEFINED slope sheer 90\u00b0 drop.",
     "preview_url": "https://youtube.com/shorts/uCP6XEmRRBs",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
+    "storyboard_url": null
   },
   {
     "episode_code": "EP019",

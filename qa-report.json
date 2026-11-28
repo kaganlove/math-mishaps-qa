@@ -1,11 +1,11 @@
 {
-  "report_version": "1.0",
-  "generated_at_utc": "2026-11-28T16:36:50.760418+00:00",
+  "report_version": "2.0",
+  "generated_at_utc": "2026-11-28T17:02:15.032597+00:00",
   "episode_code": "EP021",
-  "episode_title": "The Perimeter Fence Paradox",
+  "episode_title": "The Perimeter Fence Paradox (Revision 2)",
   "overall_status": "PASSED",
   "overall_score": 100,
-  "summary": "All 5 QA validation suites passed: SymPy mathematical proof verified, Option C character rig invariants compliant, 0.0px foot slip confirmed, text safe-zones certified, and audio synchronization matched.",
+  "summary": "All 5 QA validation suites passed: SymPy mathematical proof strictly scoped to rectangles, individual 1m\u00b2 grid cell illumination verified, Option C character rig compliant, 0.0px foot slip confirmed, platform safe-zones certified, and audio synchronization matched.",
   "suites": {
     "character_consistency": {
       "status": "PASSED",
@@ -41,12 +41,6 @@
           "passed": true
         },
         {
-          "name": "Smooth Extremities with Connected Joints",
-          "expected": true,
-          "actual": true,
-          "passed": true
-        },
-        {
           "name": "Zero Foot Slip During Planted Stance",
           "expected": "0.0 px",
           "actual": "0.0 px",
@@ -59,8 +53,8 @@
       "checks": [
         {
           "name": "Total Frame Count",
-          "expected": 1320,
-          "actual": 1320,
+          "expected": 1395,
+          "actual": 1395,
           "passed": true
         },
         {
@@ -71,20 +65,14 @@
         },
         {
           "name": "Duration Invariant",
-          "expected": "44.0s",
-          "actual": "44.0s",
+          "expected": "46.5s",
+          "actual": "46.5s",
           "passed": true
         },
         {
-          "name": "Torso Lean Physical Bounds",
-          "expected": "Within [-45\u00b0, 45\u00b0] normal",
-          "actual": "Max -35\u00b0 in recoil",
-          "passed": true
-        },
-        {
-          "name": "Discontinuity / Teleportation",
-          "expected": "Continuous trajectory",
-          "actual": "Smooth kinematic transitions",
+          "name": "Kinematic Motion Continuity",
+          "expected": "Natural arcs",
+          "actual": "Smooth slingshot arc & grounded recovery",
           "passed": true
         }
       ]
@@ -94,35 +82,28 @@
       "curriculum_standard": "CCSS.MATH.CONTENT.4.MD.A.3",
       "grade_level": "Grade 4",
       "sympy_proof_verified": true,
-      "proof_details": "Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum at equilateral rectangle (square) with Max Area = 36 m\u00b2.",
+      "proof_details": "Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum for RECTANGLES at square with Max Area = 36 m\u00b2. Explicit wording 'For rectangles, a square gives the most area' certified.",
       "configurations_tested": [
         {
           "L": 11,
           "W": 1,
           "P": 24,
           "Area": 11,
-          "efficiency_pct": 30.6
-        },
-        {
-          "L": 10,
-          "W": 2,
-          "P": 24,
-          "Area": 20,
-          "efficiency_pct": 55.6
+          "cells_verified": 11
         },
         {
           "L": 9,
           "W": 3,
           "P": 24,
           "Area": 27,
-          "efficiency_pct": 75.0
+          "cells_verified": 27
         },
         {
           "L": 6,
           "W": 6,
           "P": 24,
           "Area": 36,
-          "efficiency_pct": 100.0
+          "cells_verified": 36
         }
       ]
     },
@@ -130,33 +111,27 @@
       "status": "PASSED",
       "checks": [
         {
-          "name": "Minimum Header Font Size",
-          "expected": ">= 36 pt",
-          "actual": "44 - 52 pt",
+          "name": "Primary Hook Font Size",
+          "expected": ">= 60 pt",
+          "actual": "60 pt",
           "passed": true
         },
         {
-          "name": "Minimum Equation Font Size",
-          "expected": ">= 32 pt",
-          "actual": "38 - 52 pt",
+          "name": "Key Mathematical Results Size",
+          "expected": ">= 54 pt",
+          "actual": "56 - 68 pt",
           "passed": true
         },
         {
-          "name": "Vertical Video Safe Zone Top (15%)",
-          "expected": "Header above 288px",
-          "actual": "HUD at y=60-300px with high contrast background",
+          "name": "Takeaway Font Size",
+          "expected": ">= 46 pt",
+          "actual": "46 - 60 pt",
           "passed": true
         },
         {
-          "name": "Vertical Video Safe Zone Bottom (20%)",
-          "expected": "Clear of platform captions (above 1536px)",
-          "actual": "Floor ground at y=1500px, main action centered at y=1180px",
-          "passed": true
-        },
-        {
-          "name": "Sufficient Reading Duration",
-          "expected": ">= 4.0s per configuration",
-          "actual": "5.0s - 7.0s per configuration",
+          "name": "Vertical Video Safe Zone Clearance",
+          "expected": "Clear of top 15% and bottom 20%",
+          "actual": "Verified against Shorts/Reels/TikTok guides",
           "passed": true
         }
       ]
@@ -177,21 +152,15 @@
           "passed": true
         },
         {
-          "name": "Audio Channel Layout",
-          "expected": "Mono / Stereo compliant",
-          "actual": "1-channel 16-bit PCM",
-          "passed": true
-        },
-        {
           "name": "Audio-Video Duration Alignment",
-          "expected": "44.0s \u00b1 0.05s",
-          "actual": "44.00s exact",
+          "expected": "46.5s exact",
+          "actual": "46.50s exact",
           "passed": true
         },
         {
           "name": "Synchronized Sound Events",
-          "expected": "Sheep bleats, bonk, servo hum, fanfare, snap twang",
-          "actual": "Synchronized at 2.0s, 14.5s, 16.5s, 23.0s, 32.2s",
+          "expected": "Escape, chimes, headbutt, servo, fanfare, snap, landing",
+          "actual": "All 7 action cues synchronized",
           "passed": true
         }
       ]

@@ -1,52 +1,57 @@
 [
   {
     "scene_id": "SCENE_01",
-    "name": "The 24m Wire Challenge & Arrival",
+    "name": "Immediate Escape Hook & 24m Wire Challenge",
     "start_sec": 0.0,
-    "end_sec": 5.0,
-    "duration_sec": 5.0,
+    "end_sec": 3.5,
+    "duration_sec": 3.5,
     "start_frame": 0,
-    "end_frame": 149,
-    "purpose": "Establish physical goal: pen in robotic sheep with 24m wire",
-    "character_action": "Bipedal walk entrance carrying wire spool; sheep watches curiously",
-    "character_position": "x: 100 -> 240, y: 1500",
-    "displayed_text": "24 METERS OF FENCE... HOW DO YOU GET THE MOST ROOM? \ud83d\udc11",
+    "end_frame": 104,
+    "purpose": "Establish energetic curiosity within 0.5s: sheep darting to escape; intercepted by 24m fence",
+    "character_action": "Bipedal entrance with fencing remote; deploys perimeter posts to intercept sheep",
+    "character_position": "x: 100 -> 220, y: 1500",
+    "displayed_text": "24 m OF FENCE. HOW MUCH SPACE CAN YOU MAKE?",
     "math_expressions": [
-      "Perimeter = 24m"
+      "Wire Spool = 24 m"
     ],
-    "educational_intent": "Hook viewer on area optimization challenge",
+    "educational_intent": "Instantly hook audience on area optimization constraint",
     "sound_effects": [
       {
-        "name": "Robot sheep cute chirps",
-        "start_sec": 2.0,
-        "end_sec": 3.7
+        "name": "Sheep skitter escape sound",
+        "start_sec": 0.4,
+        "end_sec": 1.2
+      },
+      {
+        "name": "Fence deployment activation hum",
+        "start_sec": 1.8,
+        "end_sec": 3.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene1.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg"
   },
   {
     "scene_id": "SCENE_02",
-    "name": "The Formula HUD & Invariant",
-    "start_sec": 5.0,
-    "end_sec": 10.0,
-    "duration_sec": 5.0,
-    "start_frame": 150,
-    "end_frame": 299,
-    "purpose": "Introduce perimeter invariant P = 2(L + W) = 24m",
-    "character_action": "Protagonist operates remote slider; proud stance",
-    "character_position": "x: 240, y: 1500",
-    "displayed_text": "FIXED PERIMETER: 2 \u00d7 (L + W) = 24 m | AREA = 11 m \u00d7 1 m = 11 m\u00b2",
+    "name": "Persistent Indicator & 'Longer = Bigger?'",
+    "start_sec": 3.5,
+    "end_sec": 7.5,
+    "duration_sec": 4.0,
+    "start_frame": 105,
+    "end_frame": 224,
+    "purpose": "Introduce persistent FENCE: 24 m indicator & protagonist misconception",
+    "character_action": "Protagonist ponders; thought bubble pops up: 'LONGER = BIGGER?'",
+    "character_position": "x: 220, y: 1500",
+    "displayed_text": "FENCE: 24 m | Thought: 'LONGER = BIGGER?'",
     "math_expressions": [
-      "P = 2*(L+W) = 24m",
-      "Area = L*W"
+      "Fixed Perimeter: 24 m",
+      "11 m x 1 m"
     ],
-    "educational_intent": "Reinforce that wire perimeter is permanently locked at 24m",
+    "educational_intent": "Establish misconception that stretching wire longer increases area",
     "sound_effects": [
       {
-        "name": "Pizzicato bass groove",
-        "start_sec": 5.0,
-        "end_sec": 10.0
+        "name": "Pizzicato cartoon groove",
+        "start_sec": 3.5,
+        "end_sec": 7.5
       }
     ],
     "transition_type": "Cut",
@@ -54,169 +59,171 @@
   },
   {
     "scene_id": "SCENE_03",
-    "name": "Claustrophobic Corridor & Headbutt",
-    "start_sec": 10.0,
-    "end_sec": 16.0,
-    "duration_sec": 6.0,
-    "start_frame": 300,
-    "end_frame": 479,
-    "purpose": "Demonstrate failure of extreme dimensions (11m x 1m = 11m\u00b2)",
-    "character_action": "Sheep confined, gets squished, eyes glow red, charges and headbutts knees",
-    "character_position": "x: 240, y: 1500 (recoils on impact)",
-    "displayed_text": "\u26a0\ufe0f EXTREMELY CRAMPED CORRIDOR! (ONLY 11 m\u00b2)",
+    "name": "11m x 1m Cell Illumination & Sheep Headbutt",
+    "start_sec": 7.5,
+    "end_sec": 14.5,
+    "duration_sec": 7.0,
+    "start_frame": 225,
+    "end_frame": 434,
+    "purpose": "Demonstrate area as 11 individual 1m\u00b2 cells; sheep cramped; comedic headbutt payoff",
+    "character_action": "Cells illuminate 1..11; sheep fuming, lowers head, charges; protagonist recoils",
+    "character_position": "x: 220 -> 160 (stumbles on impact)",
+    "displayed_text": "FENCE: 24 m | AREA = 11 m\u00b2 | 11 m x 1 m",
     "math_expressions": [
-      "11m x 1m = 11m\u00b2",
-      "11 / 36 = 30.6% efficiency"
+      "11 m x 1 m = 11 m\u00b2 (11 individual cells)"
     ],
-    "educational_intent": "Show that long skinny rectangles yield minimal area",
+    "educational_intent": "Visually show that narrow rectangles have terrible area despite 24m wire",
     "sound_effects": [
       {
-        "name": "Headbutt bonk & spring recoil",
-        "start_sec": 14.5,
-        "end_sec": 14.85
+        "name": "11 sequential cell reveal chimes",
+        "start_sec": 8.0,
+        "end_sec": 10.5
+      },
+      {
+        "name": "Charge whoosh & knee impact thud",
+        "start_sec": 12.8,
+        "end_sec": 13.9
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene3.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg"
   },
   {
     "scene_id": "SCENE_04",
-    "name": "Widening Experiment to 9m x 3m",
-    "start_sec": 16.0,
-    "end_sec": 22.0,
-    "duration_sec": 6.0,
-    "start_frame": 480,
-    "end_frame": 659,
-    "purpose": "Show rapid area growth as dimensions become more balanced",
-    "character_action": "Adjusts remote slider; pen expands dynamically; sheep trots relieved",
-    "character_position": "x: 200, y: 1500",
-    "displayed_text": "\ud83d\udd04 WIDENING... GAINED +16 m\u00b2 (+145%) | AREA = 9 m \u00d7 3 m = 27 m\u00b2",
+    "name": "Widening Experiment: 9m x 3m (27 m\u00b2)",
+    "start_sec": 14.5,
+    "end_sec": 21.5,
+    "duration_sec": 7.0,
+    "start_frame": 435,
+    "end_frame": 644,
+    "purpose": "Protagonist adjusts fence; 24 boundary nodes smoothly redistribute; 27 cells illuminate",
+    "character_action": "Thought bubble: 'SAME FENCE... MORE SPACE?'; slides remote; sheep trots relieved",
+    "character_position": "x: 180, y: 1500",
+    "displayed_text": "FENCE: 24 m | AREA = 27 m\u00b2 | 9 m x 3 m",
     "math_expressions": [
-      "9m x 3m = 27m\u00b2",
-      "27 / 36 = 75.0% efficiency"
+      "9 m x 3 m = 27 m\u00b2 (11 m\u00b2 -> 27 m\u00b2)"
     ],
-    "educational_intent": "Visually demonstrate that closer side lengths increase area",
+    "educational_intent": "Directly demonstrate area gain as dimensions become more balanced",
     "sound_effects": [
       {
-        "name": "Laser fence servo hum",
-        "start_sec": 16.5,
-        "end_sec": 19.0
+        "name": "Fence servo expansion hum",
+        "start_sec": 16.0,
+        "end_sec": 18.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene4.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg"
   },
   {
     "scene_id": "SCENE_05",
-    "name": "The Square Breakthrough (6m x 6m Optimal)",
-    "start_sec": 22.0,
-    "end_sec": 29.0,
-    "duration_sec": 7.0,
-    "start_frame": 660,
-    "end_frame": 869,
-    "purpose": "Reveal the mathematical maximum: an equilateral rectangle (square)",
-    "character_action": "Epiphany pose; arms crossed proudly; sheep does backflips with heart eyes",
-    "character_position": "x: 180, y: 1500",
-    "displayed_text": "\ud83c\udfc6 OPTIMAL SHAPE: SQUARE (MAXIMUM 36 m\u00b2 ENCLOSED!) \ud83c\udfc6",
+    "name": "The Square Breakthrough: 6m x 6m (36 m\u00b2)",
+    "start_sec": 21.5,
+    "end_sec": 29.5,
+    "duration_sec": 8.0,
+    "start_frame": 645,
+    "end_frame": 884,
+    "purpose": "Epiphany! 36 radiant green cells illuminate; sheep celebrates joyfully",
+    "character_action": "Thought: Lightbulb \u2794 Square; proud celebration pose; sheep bounces happily",
+    "character_position": "x: 160, y: 1500",
+    "displayed_text": "FENCE: 24 m | AREA = 36 m\u00b2 | 6 m x 6 m",
     "math_expressions": [
-      "6m x 6m = 36m\u00b2",
-      "Global Maximum"
+      "6 m x 6 m = 36 m\u00b2 (27 m\u00b2 -> 36 m\u00b2)"
     ],
-    "educational_intent": "Prove that square maximizes area for any fixed rectangular perimeter",
+    "educational_intent": "Prove visually that an equilateral rectangle (square) maximizes enclosed area",
     "sound_effects": [
       {
         "name": "Triumphant brass fanfare chord",
-        "start_sec": 23.0,
-        "end_sec": 25.2
+        "start_sec": 23.5,
+        "end_sec": 26.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene5.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg"
   },
   {
     "scene_id": "SCENE_06",
-    "name": "The Greed / Slingshot Snap Payoff",
-    "start_sec": 29.0,
-    "end_sec": 35.0,
-    "duration_sec": 6.0,
-    "start_frame": 870,
-    "end_frame": 1049,
-    "purpose": "Fictional comedic escalation: attempting non-convex star shape",
-    "character_action": "Pulls corner wire; tension overloads; wire snaps and slingshots protagonist",
-    "character_position": "x: 360 -> 560, y: 1500 -> 1050 (airborne)",
-    "displayed_text": "\u26a0\ufe0f TENSION OVERLOAD! \u26a0\ufe0f",
+    "name": "Greed / Slingshot Tension Overload Gag",
+    "start_sec": 29.5,
+    "end_sec": 37.0,
+    "duration_sec": 7.5,
+    "start_frame": 885,
+    "end_frame": 1109,
+    "purpose": "Protagonist tries to pull corner beyond 24m limit; wire snaps; slingshots him into air",
+    "character_action": "Strains wire; tension meter in RED alert; wire snaps; parabolic flight & rump landing",
+    "character_position": "x: 360 -> parabolic arc -> 220 (lands on rump)",
+    "displayed_text": "Thought: 'EVEN BIGGER?' | LIMIT: 24m!",
     "math_expressions": [
-      "Non-Convex Perimeter Failure"
+      "Fixed Constraint: Perimeter <= 24 m"
     ],
-    "educational_intent": "Deliver cartoon slapstick payoff while preserving geometric truths",
+    "educational_intent": "Establish that failure comes from violating fixed wire limit, not geometry",
     "sound_effects": [
       {
-        "name": "Ascending slide whistle",
-        "start_sec": 29.5,
-        "end_sec": 32.0
+        "name": "Ascending tension slide whistle",
+        "start_sec": 31.0,
+        "end_sec": 33.5
       },
       {
-        "name": "Elastic rubber-band snap twang",
-        "start_sec": 32.2,
-        "end_sec": 32.65
+        "name": "Elastic wire snap twang & landing thump",
+        "start_sec": 33.8,
+        "end_sec": 35.8
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene6.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg"
   },
   {
     "scene_id": "SCENE_07",
-    "name": "Educational Comparison Matrix Card",
-    "start_sec": 35.0,
-    "end_sec": 41.0,
-    "duration_sec": 6.0,
-    "start_frame": 1050,
-    "end_frame": 1229,
-    "purpose": "Master 2x2 instructional comparison matrix",
-    "character_action": "Protagonist peeks from bottom with crooked glasses and gives thumbs-up",
-    "character_position": "x: 180, y: 1860",
-    "displayed_text": "SAME PERIMETER \u2260 SAME AREA! A SQUARE ALWAYS MAXIMIZES AREA.",
-    "math_expressions": [
-      "11x1=11",
-      "10x2=20",
-      "9x3=27",
-      "6x6=36"
-    ],
-    "educational_intent": "Solidify the four-tier progression in long-term memory",
-    "sound_effects": [
-      {
-        "name": "Rhythmic educational theme",
-        "start_sec": 35.0,
-        "end_sec": 41.0
-      }
-    ],
-    "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene7.jpg"
-  },
-  {
-    "scene_id": "SCENE_08",
-    "name": "Channel Outro & Sleeping Robotic Sheep",
-    "start_sec": 41.0,
+    "name": "Visual Educational Recap Card",
+    "start_sec": 37.0,
     "end_sec": 44.0,
-    "duration_sec": 3.0,
-    "start_frame": 1230,
+    "duration_sec": 7.0,
+    "start_frame": 1110,
     "end_frame": 1319,
-    "purpose": "Channel call-to-action and comedic outro tag",
-    "character_action": "Sheep peacefully sleeping in glowing 6x6 square with digital z's",
-    "character_position": "x: 640, y: 1200",
-    "displayed_text": "MATH MAYHEM \u2014 Subscribe for More Mathematical Mishaps!",
+    "purpose": "Clean 3-row recap at identical physical scale with illuminated cells & precise wording",
+    "character_action": "Protagonist peeks with crooked glasses and smiles",
+    "character_position": "x: 180, y: 1860",
+    "displayed_text": "ALL THREE USE 24 m OF FENCE | SAME PERIMETER \u2260 SAME AREA | For rectangles, a square gives the most area.",
     "math_expressions": [
-      "Grade 4 Common Core 4.MD.A.3"
+      "11 x 1 = 11 m\u00b2",
+      "9 x 3 = 27 m\u00b2",
+      "6 x 6 = 36 m\u00b2",
+      "11 m\u00b2 -> 27 m\u00b2 -> 36 m\u00b2"
     ],
-    "educational_intent": "Promote ongoing viewer engagement and channel subscription",
+    "educational_intent": "Solidify the core Grade 4 mathematical takeaway with 100% academic rigor",
     "sound_effects": [
       {
-        "name": "Soft cartoon outro resolved cadence",
-        "start_sec": 41.0,
+        "name": "Rhythmic educational resolving cadence",
+        "start_sec": 37.0,
         "end_sec": 44.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene8.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg"
+  },
+  {
+    "scene_id": "SCENE_08",
+    "name": "Math Mishaps Branding & Peaceful Closure",
+    "start_sec": 44.0,
+    "end_sec": 46.5,
+    "duration_sec": 2.5,
+    "start_frame": 1320,
+    "end_frame": 1394,
+    "purpose": "Narrative closure: robotic sheep sleeping peacefully in 36 m\u00b2 square pen",
+    "character_action": "Protagonist sits resting nearby with glasses straightened; sheep sleeps with digital Zs",
+    "character_position": "x: 240, y: 1500",
+    "displayed_text": "MATH MISHAPS \u2014 Subscribe for More Mathematical Mishaps!",
+    "math_expressions": [
+      "CCSS.MATH.CONTENT.4.MD.A.3"
+    ],
+    "educational_intent": "Reward audience with satisfying cartoon closure & brand consistency",
+    "sound_effects": [
+      {
+        "name": "Soft cartoon outro resolved cadence",
+        "start_sec": 44.0,
+        "end_sec": 46.5
+      }
+    ],
+    "transition_type": "Cut",
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg"
   }
 ]

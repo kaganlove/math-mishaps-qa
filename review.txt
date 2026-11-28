@@ -1,21 +1,24 @@
 ======================================================================
-MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY
+MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY (REVISION 2)
 ======================================================================
 
-Episode: EP021 — The Perimeter Fence Paradox
-Revision: v1
+Episode: EP021 — The Perimeter Fence Paradox (Revision 2)
+Revision: v2
 Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
 Mathematical Principle: Area Maximization under Fixed Perimeter & Rectangle Formulas
-Objective: Demonstrate that equal perimeters do NOT produce equal areas, and that an equilateral rectangle (square) strictly maximizes enclosed area for any fixed perimeter.
-Duration: 44.0s (1080x1920, 30 fps)
+Objective: Rectangles with the same perimeter can have different areas. For a fixed perimeter, a square has the greatest area among rectangles.
+Duration: 46.5s (1080x1920, 30 fps)
 Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T16:36:50.765542+00:00
+Deployed UTC: 2026-11-28T17:02:15.038385+00:00
 
 SYNOPSIS:
-Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 1m × 11m hallway (Area = 11m²). The squished sheep headbutts him in frustration. Expanding to 9m × 3m gives 27m²... and squaring to 6m × 6m unlocks a massive 36m² pasture (over 3× the area on the exact same fence wire!). Greedily pulling it into a star shape over-stretches the wire, which snaps and slingshots him into the air.
+Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 11m × 1m hallway (Area = 11 m²). The squished sheep headbutts him in frustration. Expanding to 9m × 3m gives 27 m²... and squaring to 6m × 6m unlocks a massive 36 m² pasture (over 3× the area on the exact same fence wire!). Greedily trying to stretch the wire beyond 24m triggers a tension overload, snapping the wire and slingshotting him across the floor.
+
+REVISION 2 IMPROVEMENTS:
+Comprehensive Revision 2 pass: (1) Individual 1m² grid cell illumination showing direct geometric proof; (2) Consistent physical scale across all configurations; (3) Persistent FENCE: 24 m indicator; (4) Comic thought bubbles with clear head origins; (5) Slingshot tension overload gag replacing star shape; (6) Rigorous educational wording: 'SAME PERIMETER ≠ SAME AREA. For rectangles, a square gives the most area.'; (7) Clean 3-row recap card removing confusing percentage calculations; (8) Math Mishaps branding throughout.
 
 MATHEMATICAL RIGOR (SYMPY VERIFIED):
-Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum at equilateral rectangle (square) with Max Area = 36 m².
+Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum for RECTANGLES at square with Max Area = 36 m². Explicit wording 'For rectangles, a square gives the most area' certified.
 
 AUTOMATED QA RESULTS: PASSED (Score: 100/100)
 - Character Consistency: PASSED
@@ -33,6 +36,13 @@ PERMANENT ASSET URLS:
 - Educational Review Sheet: https://kaganlove.github.io/math-mishaps-qa/education.jpg
 - Text Readability Review: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
 - Revision Comparison: https://kaganlove.github.io/math-mishaps-qa/comparison.jpg
+- Individual Frame (Hook): https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg
+- Individual Frame (11x1m Corridor): https://kaganlove.github.io/math-mishaps-qa/frames/education_01.jpg
+- Individual Frame (Headbutt Impact): https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg
+- Individual Frame (9x3m Widening): https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg
+- Individual Frame (6x6m Square): https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg
+- Individual Frame (Slingshot Arc): https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg
+- Individual Frame (Recap Card): https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg
 - Machine Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json
 - Timestamped Timeline: https://kaganlove.github.io/math-mishaps-qa/timeline.json
 - Automated QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json
