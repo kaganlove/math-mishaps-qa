@@ -9,7 +9,7 @@
   "episode_synopsis": "Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 11m \u00d7 1m hallway (Area = 11 m\u00b2). The squished sheep headbutts him in frustration. Expanding to 9m \u00d7 3m gives 27 m\u00b2... and squaring to 6m \u00d7 6m unlocks a massive 36 m\u00b2 pasture (over 3\u00d7 the area on the exact same fence wire!). Greedily trying to stretch the wire beyond 24m triggers a tension overload, snapping the wire and slingshotting him across the floor.",
   "revision_number": 3,
   "render_identifier": "ep021_v3_08903836e073",
-  "production_status": "PREVIEW_READY",
+  "production_status": "APPROVED_AND_SCHEDULED",
   "render_timestamp_utc": "2026-11-28T17:48:01.069995+00:00",
   "deployment_timestamp_utc": "2026-11-28T17:48:01.070002+00:00",
   "video_duration": "46.5s",
@@ -61,5 +61,7 @@
     "passed": 5,
     "failed": 0,
     "status": "100% GREEN"
-  }
+  },
+  "scheduled_release_time_cst": "Saturday, Nov 28, 2026 @ 8:00 PM CST",
+  "youtube_shorts_url": "https://youtube.com/shorts/ZG1g71Pvbys"
 }
