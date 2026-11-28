@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP021 — The Perimeter Fence Paradox (Revision 2)
-Revision: v2
+Episode: EP021 — The Perimeter Fence Paradox (Revision 3)
+Revision: v3
 Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
-Render ID: ep021_v2_557871222c9d
+Render ID: ep021_v3_08903836e073
 Duration: 46.5s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-28T17:02:15.038385+00:00
+Timestamp UTC: 2026-11-28T17:48:01.070333+00:00
 Status: Active Verified Public

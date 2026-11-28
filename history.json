@@ -1,15 +1,27 @@
 [
   {
     "episode_code": "EP021",
+    "revision": 3,
+    "title": "The Perimeter Fence Paradox (Revision 3)",
+    "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-28T17:48:01.065307+00:00",
+    "duration": "46.5s",
+    "synopsis": "Revision 3 comprehensive pass: 100% strict continuous mathematical consistency (hidden intermediate morph values preventing rounding artifacts), illuminated observation wall behind protagonist with rim lighting for high mobile contrast, grounded paddock with vertical stanchion posts and floor contact shadows, head-anchored thought bubbles, grounded slingshot stunt with visible rump landing, and streamlined 3-row recap card.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP021",
     "revision": 2,
     "title": "The Perimeter Fence Paradox (Revision 2)",
     "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
-    "status": "PREVIEW_READY",
-    "deployed_at": "2026-11-28T17:02:15.033061+00:00",
+    "status": "ARCHIVED",
+    "deployed_at": "2026-11-28T17:02:00Z",
     "duration": "46.5s",
     "synopsis": "Revised production cut: Individual 1m\u00b2 grid cell illumination, consistent physical scale, persistent FENCE: 24 m indicator, tension overload slingshot ending replacing star shape, and rigorous wording: 'SAME PERIMETER \u2260 SAME AREA. For rectangles, a square gives the most area.'",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev2_latest.jpg",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
   },
   {
     "episode_code": "EP021",
