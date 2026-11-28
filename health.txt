@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP022 — The Hydraulic Power Controller (Revision 5: Visual & Animation Polish)
-Revision: v5
-Standard: CCSS.MATH.CONTENT.8.EE.A.1 (Grade 8)
-Render ID: ep022_v5_7a7003f4a0a6
-Duration: 52.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-28T21:26:08.211692+00:00
+Episode: EP023 — The 3D Cube Packing Crunch (Volume & Cubic Scaling)
+Revision: v1
+Standard: CCSS.MATH.CONTENT.5.MD.C.5 & 8.G.C.9 (Grade 5 / Grade 8)
+Render ID: ep023_v1_259e1fc81bce
+Duration: 50.0s @ 30 fps (1080x1920)
+Timestamp UTC: 2026-11-28T21:47:05.900860+00:00
 Status: Active Verified Public
