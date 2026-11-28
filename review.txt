@@ -1,0 +1,41 @@
+======================================================================
+MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY
+======================================================================
+
+Episode: EP021 — The Perimeter Fence Paradox
+Revision: v1
+Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
+Mathematical Principle: Area Maximization under Fixed Perimeter & Rectangle Formulas
+Objective: Demonstrate that equal perimeters do NOT produce equal areas, and that an equilateral rectangle (square) strictly maximizes enclosed area for any fixed perimeter.
+Duration: 44.0s (1080x1920, 30 fps)
+Status: PREVIEW_READY
+Deployed UTC: 2026-11-28T16:36:50.765542+00:00
+
+SYNOPSIS:
+Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 1m × 11m hallway (Area = 11m²). The squished sheep headbutts him in frustration. Expanding to 9m × 3m gives 27m²... and squaring to 6m × 6m unlocks a massive 36m² pasture (over 3× the area on the exact same fence wire!). Greedily pulling it into a star shape over-stretches the wire, which snaps and slingshots him into the air.
+
+MATHEMATICAL RIGOR (SYMPY VERIFIED):
+Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum at equilateral rectangle (square) with Max Area = 36 m².
+
+AUTOMATED QA RESULTS: PASSED (Score: 100/100)
+- Character Consistency: PASSED
+- Animation Quality: PASSED
+- Educational Quality: PASSED
+- Text & Safe Zones: PASSED
+- Audio & Timing: PASSED
+
+PERMANENT ASSET URLS:
+- Review Dashboard: https://kaganlove.github.io/math-mishaps-qa/
+- Episode Preview Video: https://kaganlove.github.io/math-mishaps-qa/latest.mp4
+- Representative Image: https://kaganlove.github.io/math-mishaps-qa/latest.jpg
+- Chronological Storyboard: https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg
+- Character Motion Review: https://kaganlove.github.io/math-mishaps-qa/motion.jpg
+- Educational Review Sheet: https://kaganlove.github.io/math-mishaps-qa/education.jpg
+- Text Readability Review: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
+- Revision Comparison: https://kaganlove.github.io/math-mishaps-qa/comparison.jpg
+- Machine Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json
+- Timestamped Timeline: https://kaganlove.github.io/math-mishaps-qa/timeline.json
+- Automated QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json
+- Health Status: https://kaganlove.github.io/math-mishaps-qa/health.txt
+
+======================================================================

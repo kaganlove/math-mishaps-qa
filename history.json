@@ -1,0 +1,38 @@
+[
+  {
+    "episode_code": "EP021",
+    "revision": 1,
+    "title": "The Perimeter Fence Paradox",
+    "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-28T16:36:50.760928+00:00",
+    "duration": "44.0s",
+    "synopsis": "Same perimeter does not mean same area! Confining a robotic sheep with a 24m laser fence in an extreme 1x11m corridor yields only 11m\u00b2. Expanding to 3x9m yields 27m\u00b2, and squaring to 6x6m maximizes area to 36m\u00b2 (over 3x larger).",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP020",
+    "revision": 2,
+    "title": "The Runaway Slope Escalator",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.5 & 8.EE.6",
+    "status": "APPROVED & PUBLISHED",
+    "deployed_at": "2026-11-28T03:52:00Z",
+    "duration": "46.0s",
+    "synopsis": "Slope as Rate of Change (m = Rise/Run = \u0394y/\u0394x). Adjusting an industrial ramp from shallow (m=0.25) to moderate (m=1.0) to steep (m=5.0) until zero run (\u0394x=0) triggers an UNDEFINED slope sheer 90\u00b0 drop.",
+    "preview_url": "https://youtube.com/shorts/uCP6XEmRRBs",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
+  },
+  {
+    "episode_code": "EP019",
+    "revision": 1,
+    "title": "The Pizza Partition Disaster",
+    "standard": "Grade 3 \u2022 CCSS.MATH.CONTENT.3.NF.3b & 4.NF.1",
+    "status": "APPROVED & PUBLISHED",
+    "deployed_at": "2026-11-28T02:00:00Z",
+    "duration": "42.0s",
+    "synopsis": "Equivalent Fractions (1/2 = 2/4 = 4/8 = 16/32). Precision laser slicing multiplies piece count without changing total mass or pizza quantity.",
+    "preview_url": "https://youtube.com/shorts/f500e9TwExw",
+    "storyboard_url": null
+  }
+]
