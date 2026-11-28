@@ -2,24 +2,24 @@
 MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY (REVISION 2)
 ======================================================================
 
-Episode: EP023 — The 3D Cube Packing Crunch (Volume & Cubic Scaling)
-Revision: v1
+Episode: EP023 — The 3D Cube Packing Crunch (Revision 2: Visual & Animation Polish)
+Revision: v2
 Standard: CCSS.MATH.CONTENT.5.MD.C.5 & 8.G.C.9 (Grade 5 / Grade 8)
 Mathematical Principle: Cubic Volume Scaling and Doubling Misconceptions
-Objective: Doubling all linear dimensions of a 3D object multiplies its volume by 2³ = 8, not 2. To actually double the volume, only one dimension should be doubled (2 × 2 × 4 = 16 m³ vs 2 × 2 × 2 = 8 m³).
-Duration: 50.0s (1080x1920, 30 fps)
+Objective: Doubling all linear dimensions of a 3D object multiplies its volume by 2³ = 8, not 2. To actually double the volume, only one dimension should be doubled (4m × 2m × 2m = 16 m³ vs 2m × 2m × 2m = 8 m³).
+Duration: 52.0s (1080x1920, 30 fps)
 Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T21:47:05.900860+00:00
+Deployed UTC: 2026-11-28T22:15:01.906523+00:00
 
 SYNOPSIS:
-In a high-tech robotic warehouse, our protagonist needs to pack twice the volume of cargo. Thinking 'double the cargo means double the box size', he orders a 4m × 4m × 4m container instead of a 2m × 2m × 2m one. When the overhead automated hopper dispenses the shipment, a monstrous avalanche of 64 unit cubes spills over, burying the warehouse floor! He climbs out, realizes that doubling all three sides multiplies capacity by 2³ = 8, and demonstrates the correct doubling method (2m × 2m × 4m = 16 m³ = 2 × 8 m³).
+In a high-tech robotic warehouse, our protagonist needs to pack 16 glowing unit energy cubes. The baseline 2m × 2m × 2m container holds only 8 cubes. Thinking 'doubling every dimension doubles capacity', he expands the container to 4m × 4m × 4m. When the automated dispenser triggers, it fills all 64 cubes—an 8× capacity explosion! Discovering that the 4m box holds 8 original 2×2×2 blocks (2³ = 8), he adjusts the container to an exact 4m × 2m × 2m rectangular prism, packing the 16 cubes perfectly. He turns, spots the mountain of 48 leftover wasted cubes, and shrugs: 'Now what do I do with these?'
 
 REVISION 2 IMPROVEMENTS:
-Initial Master Preview of Episode 023 (The 3D Cube Packing Crunch): Pure 2D vector Cairo isometric rendering engine, Option C character rig with zero foot slip, Option A orchestral cartoon adaptive audio, SymPy verified cubic scaling proof (2³ = 8x volume growth), and 8 documented narrative scenes.
+Comprehensive Revision 2: (1) Rebuilt thought bubbles with single-contour continuous Bézier outer silhouette, dark charcoal text, generous padding, and zero internal seams; (2) Auto-grounded Option C character rig with dark ambient floor shadow and direct foot contact shadows (zero foot slip, natural bipedal stance); (3) Added localized industrial rim lighting behind character for crisp contrast; (4) Maintained constant 56 px/m world-space scale across all containers; (5) Added 8 sub-blocks 2×2×2 visual proof; (6) Added exact physical solution: 4m × 2m × 2m rectangular prism with ORDER COMPLETE (16/16) badge; (7) Comedic payoff: 48 wasted cubes pile with protagonist breaking 4th wall; (8) 100% automated test coverage green (6/6).
 
 MATHEMATICAL RIGOR (SYMPY & ALL-FRAME TEST VERIFIED):
-SymPy algebraic proof: (k*s)^3 / s^3 == k^3. For scale factor k=2: 2^3 = 8. Baseline 2m cube = 8 m^3; Doubled 4m cube = 64 m^3 = 8 * 8. Single dimension doubling (2x2x4) = 16 m^3.
-Continuous Consistency: 1500/1500 frames verified 100% consistent (V(s) = s^3 continuously across all frames).
+SymPy algebraic proof: (k*s)^3 / s^3 == k^3. For scale factor k=2: 2^3 = 8. Baseline 2m cube = 8 m^3; Doubled 4m cube = 64 m^3 = 8 * 8. Single dimension doubling (4x2x2) = 16 m^3.
+Continuous Consistency: 1560/1560 frames verified 100% consistent (V(s) = s^3 continuously across all frames).
 
 AUTOMATED QA RESULTS: PASSED (Score: 100/100)
 - Character Consistency: PASSED
@@ -43,13 +43,14 @@ PERMANENT ASSET URLS:
 - Health Status: https://kaganlove.github.io/math-mishaps-qa/health.txt
 
 12 INDIVIDUAL KEY FRAME ASSETS:
-- frame_scene1: https://kaganlove.github.io/math-mishaps-qa/frames/scene1_baseline_2m_cube.jpg
-- frame_scene2: https://kaganlove.github.io/math-mishaps-qa/frames/scene2_double_misconception.jpg
-- frame_scene3: https://kaganlove.github.io/math-mishaps-qa/frames/scene3_doubled_container_4m.jpg
-- frame_scene4: https://kaganlove.github.io/math-mishaps-qa/frames/scene4_hopper_delivery.jpg
-- frame_scene5: https://kaganlove.github.io/math-mishaps-qa/frames/scene5_cube_avalanche.jpg
-- frame_scene6: https://kaganlove.github.io/math-mishaps-qa/frames/scene6_pop_out_realization.jpg
-- frame_scene7: https://kaganlove.github.io/math-mishaps-qa/frames/scene7_side_by_side_proof.jpg
-- frame_scene8: https://kaganlove.github.io/math-mishaps-qa/frames/scene8_final_volume_rule.jpg
+- frame_hook: https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg
+- frame_baseline_8_cubes: https://kaganlove.github.io/math-mishaps-qa/frames/baseline_8_cubes_01.jpg
+- frame_thought_cloud_double: https://kaganlove.github.io/math-mishaps-qa/frames/thought_cloud_double_01.jpg
+- frame_dialing_4m_bay: https://kaganlove.github.io/math-mishaps-qa/frames/dialing_4m_bay_01.jpg
+- frame_capacity_overload: https://kaganlove.github.io/math-mishaps-qa/frames/capacity_overload_01.jpg
+- frame_sub_blocks_scaling_proof: https://kaganlove.github.io/math-mishaps-qa/frames/sub_blocks_scaling_proof_01.jpg
+- frame_exact_solution_4x2x2: https://kaganlove.github.io/math-mishaps-qa/frames/exact_solution_4x2x2_01.jpg
+- frame_wasted_cubes_pile: https://kaganlove.github.io/math-mishaps-qa/frames/wasted_cubes_pile_01.jpg
+- frame_golden_scaling_law: https://kaganlove.github.io/math-mishaps-qa/frames/golden_scaling_law_01.jpg
 
 ======================================================================

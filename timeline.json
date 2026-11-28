@@ -1,25 +1,25 @@
 [
   {
     "scene_id": "SCENE_01",
-    "name": "The Target Dilemma (16 Cubes)",
+    "name": "The Packing Challenge: Fit 16 Cubes",
     "start_sec": 0.0,
-    "end_sec": 5.0,
-    "duration_sec": 5.0,
+    "end_sec": 4.0,
+    "duration_sec": 4.0,
     "start_frame": 0,
-    "end_frame": 149,
-    "purpose": "Establish target problem: 16 glowing cubes to store.",
-    "character_action": "Examines energy cubes and glass cargo bay.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "TARGET: PACK 16 CUBES (1 m\u00b3 EACH)",
+    "end_frame": 119,
+    "purpose": "Establish target problem: pack 16 unit energy cubes (1 m\u00b3 each).",
+    "character_action": "Holds clipboard, inspects glowing cubes; single-contour cloud thought bubble: 'I need room for 16 cubes!'.",
+    "character_position": "x: 260, y: 1490 (Grounded with dark contact shadows)",
+    "displayed_text": "THE PACKING CHALLENGE \u2022 CAN YOU FIT 16 CUBES?",
     "math_expressions": [
       "Target Volume = 16 m\u00b3"
     ],
     "educational_intent": "Set clear numerical target so viewer can compare subsequent container capacities.",
     "sound_effects": [
       {
-        "name": "Robotic warehouse ambient hum and energy chime",
+        "name": "Robotic warehouse ambient hum and mission objective chime",
         "start_sec": 0.5,
-        "end_sec": 3.0
+        "end_sec": 2.5
       }
     ],
     "transition_type": "Cut",
@@ -27,24 +27,24 @@
   },
   {
     "scene_id": "SCENE_02",
-    "name": "Baseline Capacity (2\u00d72\u00d72 = 8)",
-    "start_sec": 5.0,
-    "end_sec": 11.0,
+    "name": "Baseline Capacity: 2m \u00d7 2m \u00d7 2m = 8 m\u00b3",
+    "start_sec": 4.0,
+    "end_sec": 10.0,
     "duration_sec": 6.0,
-    "start_frame": 150,
-    "end_frame": 329,
-    "purpose": "Demonstrate container fills at 8 cubes.",
-    "character_action": "Watches 8 cubes drop neatly into 2m cube.",
+    "start_frame": 120,
+    "end_frame": 299,
+    "purpose": "Demonstrate baseline 2m cube container fills to capacity at 8 cubes in 2 distinct layers of 4.",
+    "character_action": "Points and counts cubes dropping into 2m cube; alert badge 'ONLY ROOM FOR 8!'.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "V = 2 \u00d7 2 \u00d7 2 = 8 m\u00b3 (HOLDS 8 CUBES)",
+    "displayed_text": "BASELINE CONTAINER: 2m \u00d7 2m \u00d7 2m \u2022 2 \u00d7 2 \u00d7 2 = 8 m\u00b3",
     "math_expressions": [
-      "V = 2\u00b3 = 8 m\u00b3 (Baseline)"
+      "V = 2\u00b3 = 8 m\u00b3 (Layer 1: 4 + Layer 2: 4 = 8)"
     ],
-    "educational_intent": "Establish baseline cube capacity: side 2m holds 8 unit cubes.",
+    "educational_intent": "Establish baseline cube capacity: side 2m holds exactly 8 unit cubes.",
     "sound_effects": [
       {
-        "name": "Pneumatic drop clicks and baseline capacity chime",
-        "start_sec": 5.5,
+        "name": "Pneumatic drops and baseline capacity chime",
+        "start_sec": 4.5,
         "end_sec": 9.0
       }
     ],
@@ -54,24 +54,24 @@
   {
     "scene_id": "SCENE_03",
     "name": "The Flawed Hypothesis",
-    "start_sec": 11.0,
-    "end_sec": 17.0,
-    "duration_sec": 6.0,
-    "start_frame": 330,
-    "end_frame": 509,
-    "purpose": "Introduce common misconception: double sides = double capacity?",
-    "character_action": "Proud eureka gesture with thought cloud.",
+    "start_sec": 10.0,
+    "end_sec": 15.0,
+    "duration_sec": 5.0,
+    "start_frame": 300,
+    "end_frame": 449,
+    "purpose": "Introduce common misconception: double every side to double capacity?",
+    "character_action": "Eureka chin scratch; pillowy single-contour cloud thought bubble: 'Double every side? That should double it!'.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "DOUBLE TO 4m = DOUBLE CAPACITY (16)?",
+    "displayed_text": "THE FLAWED HYPOTHESIS \u2022 DOUBLE EVERY SIDE?",
     "math_expressions": [
       "2 \u00d7 8 = 16? If side = 2m \u00d7 2 = 4m?"
     ],
-    "educational_intent": "Highlight the common misconception that doubling linear dimensions doubles volume.",
+    "educational_intent": "Highlight the intuitive misconception that doubling linear dimensions doubles volume.",
     "sound_effects": [
       {
-        "name": "Thought bubble bloom and inquisitive pizzicato",
-        "start_sec": 11.5,
-        "end_sec": 14.5
+        "name": "Thought cloud bloom and inquisitive pizzicato",
+        "start_sec": 10.5,
+        "end_sec": 14.0
       }
     ],
     "transition_type": "Cut",
@@ -79,25 +79,25 @@
   },
   {
     "scene_id": "SCENE_04",
-    "name": "Dialing 4m \u00d7 4m \u00d7 4m Bay",
-    "start_sec": 17.0,
-    "end_sec": 23.0,
+    "name": "Expanding Container: 4m \u00d7 4m \u00d7 4m",
+    "start_sec": 15.0,
+    "end_sec": 21.0,
     "duration_sec": 6.0,
-    "start_frame": 510,
-    "end_frame": 689,
-    "purpose": "Expand container to 4x4x4.",
-    "character_action": "Activates laser dimension calipers.",
+    "start_frame": 450,
+    "end_frame": 629,
+    "purpose": "Expand container to 4x4x4 in world space (constant 56px/m scale); prominent L=4m, W=4m, H=4m labels.",
+    "character_action": "Turns console resizing dial; container frame expands smoothly along all 3 axes.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "V = 4 \u00d7 4 \u00d7 4 = 64 m\u00b3",
+    "displayed_text": "EXPANDING TO: 4m \u00d7 4m \u00d7 4m \u2022 L = 4m \u2022 W = 4m \u2022 H = 4m",
     "math_expressions": [
       "V = 4\u00b3 = 64 m\u00b3"
     ],
-    "educational_intent": "Show linear dimensions doubling on all three axes (x, y, z).",
+    "educational_intent": "Show linear dimensions doubling on all three axes (length, width, height) in consistent world space.",
     "sound_effects": [
       {
-        "name": "Mechanical servo whir and caliper measurement lock",
-        "start_sec": 17.5,
-        "end_sec": 21.0
+        "name": "Mechanical servo whir and dimension lock chime",
+        "start_sec": 15.5,
+        "end_sec": 19.5
       }
     ],
     "transition_type": "Cut",
@@ -105,104 +105,131 @@
   },
   {
     "scene_id": "SCENE_05",
-    "name": "The 64-Cube Avalanche Spill",
-    "start_sec": 23.0,
-    "end_sec": 31.0,
-    "duration_sec": 8.0,
-    "start_frame": 690,
-    "end_frame": 929,
-    "purpose": "Visual climax: 64 cubes dump from overhead chute.",
-    "character_action": "Panicked retreat as cubes flood the bay.",
+    "name": "Capacity Overload: Dispensing 64 Cubes!",
+    "start_sec": 21.0,
+    "end_sec": 30.0,
+    "duration_sec": 9.0,
+    "start_frame": 630,
+    "end_frame": 899,
+    "purpose": "Visual climax: 4 layers of 16 cubes fill the 64-cube container; character panics at 48 extra cubes.",
+    "character_action": "Recoils in shock with hands up; thought cloud: 'Wait... SIXTY-FOUR?!'.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "OVERLOAD! V = 4\u00b3 = 64 CUBES (NOT 16!)",
+    "displayed_text": "CAPACITY OVERLOAD! \u2022 4 \u00d7 4 \u00d7 4 = 64 CUBES!",
     "math_expressions": [
-      "4\u00b3 = 64 = 8 \u00d7 8 (8\u00d7 Volume Explosion!)"
+      "4\u00b3 = 64 = 8 \u00d7 8 (8\u00d7 Capacity Explosion!)"
     ],
-    "educational_intent": "Visually demonstrate that 64 cubes is 8 times the 8-cube capacity, burying the space.",
+    "educational_intent": "Visually demonstrate that 64 cubes is 8 times the 8-cube capacity, creating massive overload.",
     "sound_effects": [
       {
-        "name": "Hopper klaxon siren and tumbling cube clatter cascade",
-        "start_sec": 23.5,
-        "end_sec": 29.5
+        "name": "Overhead hopper klaxon siren and tumbling cube clatter cascade",
+        "start_sec": 21.5,
+        "end_sec": 28.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/avalanche_chute_dump_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/capacity_overload_01.jpg"
   },
   {
     "scene_id": "SCENE_06",
-    "name": "Comedic Lab Overload",
-    "start_sec": 31.0,
-    "end_sec": 38.0,
+    "name": "Mathematical Discovery: Why 8\u00d7? (Sub-Blocks)",
+    "start_sec": 30.0,
+    "end_sec": 37.0,
     "duration_sec": 7.0,
-    "start_frame": 930,
-    "end_frame": 1139,
-    "purpose": "Punchline: buried up to chest in 64 cubes.",
-    "character_action": "Pokes head out of cube sea with confused expression.",
-    "character_position": "x: 260, y: 1580",
-    "displayed_text": "8 CUBES \u00d7 8 = 64 CUBES! (8\u00d7 EXPLOSION)",
+    "start_frame": 900,
+    "end_frame": 1109,
+    "purpose": "Sub-block breakdown: 8 original 2x2x2 blocks illuminated inside the 4x4x4 cube (2 along L \u00d7 2 along W \u00d7 2 along H = 8 blocks).",
+    "character_action": "Points toward container; thought cloud: 'Only double ONE side!'.",
+    "character_position": "x: 260, y: 1490",
+    "displayed_text": "WHY DID CAPACITY INCREASE 8\u00d7? \u2022 2 \u00d7 2 \u00d7 2 = 8 ORIGINAL BLOCKS!",
     "math_expressions": [
-      "Volume Scaling Factor = 2\u00b3 = 8"
+      "Volume Scaling Factor = 2\u00b3 = 8",
+      "8 blocks of 8 cubes = 64 cubes"
     ],
-    "educational_intent": "Pantomime realization that doubling 3 dimensions multiplies volume by 2 \u00d7 2 \u00d7 2.",
+    "educational_intent": "Make cubic scaling intuitive by physically dissecting the 4x4x4 container into 8 baseline 2x2x2 blocks.",
     "sound_effects": [
       {
-        "name": "Single tumbling cube thud and confused slide whistle",
-        "start_sec": 31.5,
+        "name": "Sub-block illumination chime and mathematical realization fanfare",
+        "start_sec": 30.5,
         "end_sec": 35.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/lab_overflow_chaos_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/sub_blocks_scaling_proof_01.jpg"
   },
   {
     "scene_id": "SCENE_07",
-    "name": "Side-by-Side Proof & 16-Cube Rule",
-    "start_sec": 38.0,
+    "name": "The Exact Physical Solution: Rectangular Prism 4m \u00d7 2m \u00d7 2m",
+    "start_sec": 37.0,
     "end_sec": 45.0,
-    "duration_sec": 7.0,
-    "start_frame": 1140,
+    "duration_sec": 8.0,
+    "start_frame": 1110,
     "end_frame": 1349,
-    "purpose": "Pedagogical comparison: 2^3=8 vs 4^3=64, double ONE side: 2x2x4=16.",
-    "character_action": "Points to mathematical comparison card.",
+    "purpose": "Adjust container to 4m x 2m x 2m rectangular prism; load exactly 16 cubes; 'ORDER COMPLETE (16/16)' badge.",
+    "character_action": "Proud stance watching 16 green glowing energy cubes load perfectly; thought cloud: 'Much better!'.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "SCALE FACTOR k=2 -> 2\u00b3 = 8\u00d7 CAPACITY",
+    "displayed_text": "THE EXACT PHYSICAL SOLUTION \u2022 4m \u00d7 2m \u00d7 2m = 16 m\u00b3",
     "math_expressions": [
-      "2 \u00d7 2 \u00d7 4 = 16 m\u00b3 (Double ONE dimension to double volume!)"
+      "4 \u00d7 2 \u00d7 2 = 16 m\u00b3 (Double ONE dimension only!)"
     ],
-    "educational_intent": "Clear side-by-side pedagogical breakdown of volume vs linear scaling.",
+    "educational_intent": "Demonstrate the proper way to double volume: double only one dimension (length), keeping width and height constant.",
     "sound_effects": [
       {
-        "name": "Mathematical discovery fanfare and comparison chime",
-        "start_sec": 38.5,
-        "end_sec": 43.0
+        "name": "Precision pneumatic loading and mission success chime",
+        "start_sec": 38.0,
+        "end_sec": 43.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/side_by_side_proof_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/exact_solution_4x2x2_01.jpg"
   },
   {
     "scene_id": "SCENE_08",
-    "name": "The Cubic Scaling Law Banner",
+    "name": "The Comedic Payoff: 48 Wasted Cubes Pile",
     "start_sec": 45.0,
-    "end_sec": 50.0,
-    "duration_sec": 5.0,
+    "end_sec": 49.0,
+    "duration_sec": 4.0,
     "start_frame": 1350,
-    "end_frame": 1499,
-    "purpose": "Authoritative golden rule summary.",
-    "character_action": "Proud stance under golden law banner.",
+    "end_frame": 1469,
+    "purpose": "Deliver character comedy: looks from completed 16-cube box to mountain of 48 leftover cubes; thought cloud: 'Now what do I do with these?'.",
+    "character_action": "Shrugs at audience with palms out, breaking 4th wall in front of massive waste pile.",
     "character_position": "x: 260, y: 1490",
-    "displayed_text": "V_scaled = k\u00b3 \u00b7 V_original",
+    "displayed_text": "ORDER COMPLETE... BUT WAIT! \u2022 16 PACKED... 48 WASTED CUBES!",
     "math_expressions": [
-      "V_scaled = k\u00b3 \u00b7 V_base",
-      "CCSS.MATH.CONTENT.5.MD.5 & 8.G.9"
+      "64 - 16 = 48 Wasted Cubes"
     ],
-    "educational_intent": "Universal rule memorization and channel tag.",
+    "educational_intent": "Reinforce the cost of the mathematical mistake through character comedy.",
     "sound_effects": [
       {
-        "name": "Resolving cartoon orchestral theme and channel tag chime",
+        "name": "Comic slide whistle and puzzled cartoon trombone",
         "start_sec": 45.5,
-        "end_sec": 49.5
+        "end_sec": 48.0
+      }
+    ],
+    "transition_type": "Cut",
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/wasted_cubes_pile_01.jpg"
+  },
+  {
+    "scene_id": "SCENE_09",
+    "name": "The Universal Golden Takeaway Banner",
+    "start_sec": 49.0,
+    "end_sec": 52.0,
+    "duration_sec": 3.0,
+    "start_frame": 1470,
+    "end_frame": 1559,
+    "purpose": "Authoritative golden law card: V_scaled = k\u00b3 \u00b7 V_original; thumbs up and channel tag.",
+    "character_action": "Gives confident thumbs-up celebration beside the golden law card.",
+    "character_position": "x: 260, y: 1490",
+    "displayed_text": "THE CUBIC SCALING LAW \u2022 V_scaled = k\u00b3 \u00b7 V_original",
+    "math_expressions": [
+      "V_scaled = k\u00b3 \u00b7 V_base",
+      "CCSS 5.MD.C.5 & 8.G.C.9"
+    ],
+    "educational_intent": "Formula memorization and curriculum standard reinforcement.",
+    "sound_effects": [
+      {
+        "name": "Grand resolving cartoon orchestral fanfare and subscribe tag chime",
+        "start_sec": 49.2,
+        "end_sec": 51.8
       }
     ],
     "transition_type": "Cut",
