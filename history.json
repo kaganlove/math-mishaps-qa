@@ -1,15 +1,27 @@
 [
   {
     "episode_code": "EP022",
-    "revision": 2,
-    "title": "The Hydraulic Power Controller (Revision 2)",
+    "revision": 4,
+    "title": "The Hydraulic Power Controller (Revision 4: Cinematic Simplification)",
     "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
     "status": "PREVIEW_READY",
-    "deployed_at": "2026-11-28T20:15:46.539618+00:00",
+    "deployed_at": "2026-11-28T20:51:11.436196+00:00",
     "duration": "52.0s",
-    "synopsis": "Comprehensive Revision 2: Physical animation becomes the mathematical explanation. Dynamic camera framing with guaranteed headroom (>190px clearance below top boundary at 8m peak elevation); canonical Option C character maintains 100% normal size throughout (no character shrinking!); deliberate reverse progression halving down through zero into negatives (8m -> 4m -> 2m -> 1m -> 1/2m -> 1/4m -> 1/8m); side-by-side refutation of 2\u207b\u00b3 = -8 vs 2\u207b\u00b3 = 1/8; and hilarious physical payoff taking one casual step off the 12.5cm platform: 'ALL THAT FOR ONE STEP?!'",
+    "synopsis": "Comprehensive Revision 4 visual simplification: (1) Completely removed persistent exponential graph, gridlines, miniature tables, and technical headings from regular scenes; physical animation is the explanation; (2) Cinematic floating typography (115-140px) replacing rectangular tech boxes, neon borders, and status strips; (3) Redesigned clean physical height axis on environmental scale with linear spacing and horizontal pointer line to deck walking surface, with ZERO boxes covering the scissor lift machinery; (4) Classic cartoon cloud thought bubbles (pure white cloud, clean dark outline, dark bold lettering, 3 trailing beads, zero facial intersection); (5) Enhanced camera framing at 8m peak elevation guaranteeing >270px headroom above character; (6) Clean 4-stage progressive reciprocal reveal (2\u207b\u00b3 \u2260 -8 -> 2\u207b\u00b3 = 1/2\u00b3 -> 1/8 -> a\u207b\u207f = 1/a\u207f); (7) Natural comedic step-off punchline from 12.5cm platform onto floor: 'ALL THAT FOR ONE STEP?!'.",
     "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
     "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP022",
+    "revision": 3,
+    "title": "The Hydraulic Power Controller (Revision 3)",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
+    "status": "ARCHIVED",
+    "deployed_at": "2026-11-28T20:15:00Z",
+    "duration": "52.0s",
+    "synopsis": "Revision 3 cut with arm mechanics validation and experimental exponential graph.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep022_rev3_latest.jpg",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
   },
   {
     "episode_code": "EP022",
