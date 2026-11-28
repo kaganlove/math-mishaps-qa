@@ -8,8 +8,8 @@ Standard: CCSS.MATH.CONTENT.8.EE.A.1 (Grade 8)
 Mathematical Principle: Integer Exponents and Reciprocal Powers
 Objective: A negative exponent does not make a number negative; decreasing an exponent by one repeatedly divides by the base: x^(-n) = 1/(x^n). Therefore 2^(-3) = 1/2^3 = 1/8.
 Duration: 52.0s (1080x1920, 30 fps)
-Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T21:22:52.207521+00:00
+Status: APPROVED_MASTER
+Deployed UTC: 2026-11-28T21:26:08.211692+00:00
 
 SYNOPSIS:
 Operating a high-tech hydraulic scissor lift, the protagonist begins by asking: DOES 2⁻³ MEAN −8? Setting the controller to 2⁰ establishes the 1-meter reference elevation. Increasing the exponent repeatedly multiplies height by two (2¹ = 2m, 2² = 4m, 2³ = 8m), with dynamic camera framing maintaining ample headroom at the rafters. Reversing the dial, the lift demonstrates repeated division by two: 8m -> 4m -> 2m -> 1m. Continuing below zero, the lift halves repeatedly without ever drilling underground: 1/2m (50cm) -> 1/4m (25cm) -> 1/8m (12.5cm). The character remains normal-sized throughout! Peering down at the 12.5cm gap, he casually takes one effortless step off onto the concrete floor: 'ALL THAT MACHINERY FOR ONE STEP?!' Concluding with direct progressive reveal: 2⁻³ ≠ −8; 2⁻³ = 1/8.
