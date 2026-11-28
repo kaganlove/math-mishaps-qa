@@ -1,17 +1,27 @@
 [
   {
+    "episode_code": "EP022",
+    "revision": 1,
+    "title": "The Negative Exponent Inverter (Revision 1)",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-28T18:58:50.009473+00:00",
+    "duration": "46.5s",
+    "synopsis": "Initial production preview for EP022: Integer exponents and reciprocal powers. The protagonist operates a power-driven scissor lift expecting negative powers to drill downward into negative territory, only to discover that negative powers create fractional reciprocals, shrinking him to 1/8 scale under a scientific magnifying loupe.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
     "episode_code": "EP021",
     "revision": 3,
-    "title": "The Perimeter Fence Paradox (Revision 3)",
+    "title": "The Perimeter Fence Paradox (Release Master)",
     "standard": "Grade 4 \u2022 CCSS.MATH.CONTENT.4.MD.A.3",
-    "status": "APPROVED_AND_SCHEDULED",
-    "deployed_at": "2026-11-28T17:48:01.065307+00:00",
+    "status": "APPROVED & SCHEDULED",
+    "deployed_at": "2026-11-28T17:45:00Z",
     "duration": "46.5s",
-    "synopsis": "Revision 3 comprehensive pass: 100% strict continuous mathematical consistency (hidden intermediate morph values preventing rounding artifacts), illuminated observation wall behind protagonist with rim lighting for high mobile contrast, grounded paddock with vertical stanchion posts and floor contact shadows, head-anchored thought bubbles, grounded slingshot stunt with visible rump landing, and streamlined 3-row recap card.",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg",
-    "scheduled_for": "Saturday, Nov 28, 2026 @ 8:00 PM CST",
-    "youtube_shorts_url": "https://youtube.com/shorts/ZG1g71Pvbys"
+    "synopsis": "Approved release master cut scheduled on YouTube Shorts: 100% strict continuous mathematical consistency, illuminated observation wall with rim lighting, grounded paddock with vertical stanchion posts, and streamlined 3-row recap card.",
+    "preview_url": "https://youtube.com/shorts/ZG1g71Pvbys",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev3_storyboard.jpg"
   },
   {
     "episode_code": "EP021",
@@ -21,7 +31,7 @@
     "status": "ARCHIVED",
     "deployed_at": "2026-11-28T17:02:00Z",
     "duration": "46.5s",
-    "synopsis": "Revised production cut: Individual 1m\u00b2 grid cell illumination, consistent physical scale, persistent FENCE: 24 m indicator, tension overload slingshot ending replacing star shape, and rigorous wording: 'SAME PERIMETER \u2260 SAME AREA. For rectangles, a square gives the most area.'",
+    "synopsis": "Revised production cut: Individual 1m\u00b2 grid cell illumination, consistent physical scale, persistent FENCE: 24 m indicator, tension overload slingshot ending replacing star shape.",
     "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep021_rev2_latest.jpg",
     "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
   },
@@ -45,7 +55,7 @@
     "status": "APPROVED & PUBLISHED",
     "deployed_at": "2026-11-28T03:52:00Z",
     "duration": "46.0s",
-    "synopsis": "Slope as Rate of Change (m = Rise/Run = \u0394y/\u0394x). Adjusting an industrial ramp from shallow (m=0.25) to moderate (m=1.0) to steep (m=5.0) until zero run (\u0394x=0) triggers an UNDEFINED slope sheer 90\u00b0 drop.",
+    "synopsis": "Slope as Rate of Change (m = Rise/Run = \u0394y/\u0394x). Adjusting an industrial ramp from shallow to steep until zero run triggers an UNDEFINED slope sheer 90\u00b0 drop.",
     "preview_url": "https://youtube.com/shorts/uCP6XEmRRBs",
     "storyboard_url": null
   },

@@ -1,25 +1,25 @@
 ======================================================================
-MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY (REVISION 3)
+MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY
 ======================================================================
 
-Episode: EP021 — The Perimeter Fence Paradox (Revision 3)
-Revision: v3
-Standard: CCSS.MATH.CONTENT.4.MD.A.3 (Grade 4)
-Mathematical Principle: Area Maximization under Fixed Perimeter & Rectangle Formulas
-Objective: Rectangles with the same perimeter can have different areas. For a fixed perimeter, a square has the greatest area among rectangles.
+Episode: EP022 — The Negative Exponent Inverter (Revision 1)
+Revision: v1
+Standard: CCSS.MATH.CONTENT.8.EE.A.1 (Grade 8)
+Mathematical Principle: Integer Exponents and Reciprocal Powers
+Objective: A negative exponent does not make a number negative; it represents repeated division, creating a reciprocal fraction: x^(-n) = 1/(x^n). Therefore 2^(-3) = 1/2^3 = 1/8.
 Duration: 46.5s (1080x1920, 30 fps)
 Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T17:48:01.070333+00:00
+Deployed UTC: 2026-11-28T18:58:50.013606+00:00
 
 SYNOPSIS:
-Armed with a 24-meter flexible laser fence wire, the protagonist tries to pen in a hyperactive robotic sheep. Thinking longer means bigger, he stretches it into an agonizingly cramped 11m × 1m hallway (Area = 11 m²). The squished sheep headbutts him in frustration. Expanding to 9m × 3m gives 27 m²... and squaring to 6m × 6m unlocks a massive 36 m² pasture (over 3× the area on the exact same fence wire!). Greedily trying to stretch the wire beyond 24m triggers a tension overload, snapping the wire and slingshotting him across the floor.
+Operating a laboratory power-driven scissor lift, the protagonist tests power settings: 2⁰ = 1m baseline, 2¹ = 2m, 2² = 4m, and 2³ = 8m at the ceiling. Spotting negative settings (-1, -2, -3), he mistakenly dreams of drilling deep underground to -8m. Eagerly cranking the dial to 2⁻³, the lift unexpectedly collapses flat, scale inverts, and he shrinks to 1/8 scale (0.125m)! A scientific magnifying loupe reveals him standing at a positive fraction, cementing that negative exponents divide rather than create negative numbers.
 
-REVISION 3 IMPROVEMENTS:
-Comprehensive Revision 3 pass: (1) 100% strict continuous mathematical consistency across all 1,395 frames, hiding numerical readouts during morphing to eliminate rounding discrepancies; (2) Overhauled character visibility with an illuminated lab observation wall and rim lighting (>4:1 contrast ratio); (3) Paddock grounded on arena floor plane (y=1440) with physical vertical stanchion posts, universal 56 px/m scale, and floor contact shadows; (4) Strict vertical safe-zone layout with thought bubbles anchored to head; (5) High-energy comedic slingshot with visible rump landing on grounded floor; (6) Simplified 3-row recap card (11x1, 9x3, 6x6) under 'SAME 24 m OF FENCE' with rigorous wording: 'SAME PERIMETER ≠ SAME AREA. For rectangles, a square gives the most area.'
+PRODUCTION & REVISION SUMMARY:
+Initial production cut for EP022: (1) Deterministic Cairo vector scissor lift rig with dynamic pantograph linkages and laboratory elevation ladder; (2) Strict mathematical consistency with hidden intermediate labels during morphing; (3) Exquisite comedic scale inversion shrinking the protagonist to 0.125x (1/8) scale under a scientific magnifying loupe; (4) Option C canonical character invariants strictly preserved (1:3.4 proportion, 0.0px foot slip); (5) Two-column educational synthesis card clearly contrasting positive multiplication vs negative reciprocal division.
 
 MATHEMATICAL RIGOR (SYMPY & ALL-FRAME TEST VERIFIED):
-Perimeter invariant 2*(L + W) == 24 => W = 12 - L. Area A(L) = L*(12 - L) = 12L - L^2. First derivative A'(L) = 12 - 2L = 0 => L = 6, W = 6. Second derivative A''(L) = -2 < 0 strictly verifies global maximum for RECTANGLES at square with Max Area = 36 m². Explicit wording 'For rectangles, a square gives the most area' certified.
-Continuous Consistency: 1395/1395 frames verified 100% consistent (P=24m, Area=L*W; hidden intermediate labels during morphing)
+SymPy algebraic proof: x^(-n) - 1/(x^n) == 0. For base 2: 2^(-3) = 1/2^3 = 1/8 = 0.125 > 0. Strict refutation of student misconception 2^(-3) = -8.
+Continuous Consistency: 1395/1395 frames verified 100% consistent (Hidden intermediate labels during morphing, zero rounding discrepancies).
 
 AUTOMATED QA RESULTS: PASSED (Score: 100/100)
 - Character Consistency: PASSED
@@ -42,18 +42,18 @@ PERMANENT ASSET URLS:
 - Automated QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json
 - Health Status: https://kaganlove.github.io/math-mishaps-qa/health.txt
 
-12 INDIVIDUAL KEY FRAME ASSETS:
-- 1. Hook: https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg
-- 2. Character Visibility: https://kaganlove.github.io/math-mishaps-qa/frames/character_visibility_01.jpg
-- 3. Narrow 11x1 Enclosure: https://kaganlove.github.io/math-mishaps-qa/frames/narrow_enclosure_01.jpg
-- 4. Intermediate 9x3 Enclosure: https://kaganlove.github.io/math-mishaps-qa/frames/intermediate_enclosure_01.jpg
-- 5. Square 6x6 Enclosure: https://kaganlove.github.io/math-mishaps-qa/frames/square_enclosure_01.jpg
-- 6. Thought Bubble: https://kaganlove.github.io/math-mishaps-qa/frames/thought_bubble_01.jpg
-- 7. Fence Manipulation: https://kaganlove.github.io/math-mishaps-qa/frames/fence_manipulation_01.jpg
-- 8. Tension Buildup: https://kaganlove.github.io/math-mishaps-qa/frames/tension_buildup_01.jpg
-- 9. Slingshot Release: https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_release_01.jpg
-- 10. Landing Impact: https://kaganlove.github.io/math-mishaps-qa/frames/landing_01.jpg
-- 11. Educational Recap Card: https://kaganlove.github.io/math-mishaps-qa/frames/recap_card_01.jpg
-- 12. Peaceful Outro: https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg
+INDIVIDUAL KEY FRAME ASSETS:
+- frame_hook: https://kaganlove.github.io/math-mishaps-qa/frames/hook_01.jpg
+- frame_elevation_2m: https://kaganlove.github.io/math-mishaps-qa/frames/elevation_2m_01.jpg
+- frame_elevation_4m: https://kaganlove.github.io/math-mishaps-qa/frames/elevation_4m_01.jpg
+- frame_elevation_8m: https://kaganlove.github.io/math-mishaps-qa/frames/elevation_8m_01.jpg
+- frame_thought_bubble: https://kaganlove.github.io/math-mishaps-qa/frames/thought_bubble_01.jpg
+- frame_dial_turn: https://kaganlove.github.io/math-mishaps-qa/frames/dial_turn_01.jpg
+- frame_collapse: https://kaganlove.github.io/math-mishaps-qa/frames/collapse_01.jpg
+- frame_inversion_micro: https://kaganlove.github.io/math-mishaps-qa/frames/inversion_micro_01.jpg
+- frame_micro_magnifying: https://kaganlove.github.io/math-mishaps-qa/frames/micro_magnifying_01.jpg
+- frame_micro_reaction: https://kaganlove.github.io/math-mishaps-qa/frames/micro_reaction_01.jpg
+- frame_recap_card: https://kaganlove.github.io/math-mishaps-qa/frames/recap_card_01.jpg
+- frame_outro: https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg
 
 ======================================================================

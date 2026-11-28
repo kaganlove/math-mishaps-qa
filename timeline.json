@@ -1,30 +1,25 @@
 [
   {
     "scene_id": "SCENE_01",
-    "name": "Immediate Escape Hook & 24m Wire Challenge",
+    "name": "Scissor Lift Setup & 2\u2070 = 1 m Baseline",
     "start_sec": 0.0,
-    "end_sec": 3.5,
-    "duration_sec": 3.5,
+    "end_sec": 4.5,
+    "duration_sec": 4.5,
     "start_frame": 0,
-    "end_frame": 104,
-    "purpose": "Establish energetic curiosity within 0.5s: sheep darting to escape; intercepted by 24m fence",
-    "character_action": "Bipedal entrance with fencing remote; deploys perimeter posts to intercept sheep",
-    "character_position": "x: 100 -> 220, y: 1500",
-    "displayed_text": "24 m OF FENCE. HOW MUCH SPACE CAN YOU MAKE?",
+    "end_frame": 134,
+    "purpose": "Introduce laboratory lift chamber, wall measurement ladder, and circular power dial console set to 2\u2070 = 1 m baseline.",
+    "character_action": "Protagonist enters on scissor lift platform, inspects control console, glances at wall height markers.",
+    "character_position": "x: 540, y: 1540 (deck at y: 1620)",
+    "displayed_text": "POWER LIFT: 2\u2070 = 1 m",
     "math_expressions": [
-      "Wire Spool = 24 m"
+      "2\u2070 = 1 m (Zero Exponent Law: any non-zero number to power 0 equals 1)"
     ],
-    "educational_intent": "Instantly hook audience on area optimization constraint",
+    "educational_intent": "Establish physical height scale and baseline power: 2\u2070 = 1.",
     "sound_effects": [
       {
-        "name": "Sheep skitter escape sound",
-        "start_sec": 0.4,
-        "end_sec": 1.2
-      },
-      {
-        "name": "Fence deployment activation hum",
-        "start_sec": 1.8,
-        "end_sec": 3.0
+        "name": "Mechanical click and hydraulic power hum",
+        "start_sec": 0.5,
+        "end_sec": 2.0
       }
     ],
     "transition_type": "Cut",
@@ -32,198 +27,192 @@
   },
   {
     "scene_id": "SCENE_02",
-    "name": "Persistent Indicator & 'Longer = Bigger?'",
-    "start_sec": 3.5,
-    "end_sec": 7.5,
-    "duration_sec": 4.0,
-    "start_frame": 105,
-    "end_frame": 224,
-    "purpose": "Introduce persistent FENCE: 24 m indicator & protagonist misconception",
-    "character_action": "Protagonist ponders; thought bubble pops up: 'LONGER = BIGGER?'",
-    "character_position": "x: 220, y: 1500",
-    "displayed_text": "FENCE: 24 m | Thought: 'LONGER = BIGGER?'",
+    "name": "Positive Powers Expansion: 2\u00b9 = 2 m & 2\u00b2 = 4 m",
+    "start_sec": 4.5,
+    "end_sec": 11.5,
+    "duration_sec": 7.0,
+    "start_frame": 135,
+    "end_frame": 344,
+    "purpose": "Demonstrate positive integer powers doubling elevation from 1m to 2m, then 2m to 4m.",
+    "character_action": "Protagonist turns dial to 2\u00b9, platform rises smoothly to 2m marker. Turns dial to 2\u00b2, rises to 4m marker.",
+    "character_position": "x: 540, y: 1540 -> y: 1410 -> y: 1150",
+    "displayed_text": "2\u00b9 = 2 m -> 2\u00b2 = 4 m",
     "math_expressions": [
-      "Fixed Perimeter: 24 m",
-      "11 m x 1 m"
+      "2\u00b9 = 2 m",
+      "2\u00b2 = 2 x 2 = 4 m"
     ],
-    "educational_intent": "Establish misconception that stretching wire longer increases area",
+    "educational_intent": "Visually demonstrate repeated multiplication by base 2.",
     "sound_effects": [
       {
-        "name": "Pizzicato cartoon groove",
-        "start_sec": 3.5,
-        "end_sec": 7.5
+        "name": "Smooth scissor pantograph extension whir",
+        "start_sec": 5.0,
+        "end_sec": 7.0
+      },
+      {
+        "name": "Console click and chime",
+        "start_sec": 8.5,
+        "end_sec": 10.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/inspection_frames/scene2.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/elevation_2m_01.jpg"
   },
   {
     "scene_id": "SCENE_03",
-    "name": "11m x 1m Cell Illumination & Sheep Headbutt",
-    "start_sec": 7.5,
-    "end_sec": 14.5,
-    "duration_sec": 7.0,
-    "start_frame": 225,
-    "end_frame": 434,
-    "purpose": "Demonstrate area as 11 individual 1m\u00b2 cells; sheep cramped; comedic headbutt payoff",
-    "character_action": "Cells illuminate 1..11; sheep fuming, lowers head, charges; protagonist recoils",
-    "character_position": "x: 220 -> 160 (stumbles on impact)",
-    "displayed_text": "FENCE: 24 m | AREA = 11 m\u00b2 | 11 m x 1 m",
+    "name": "Reaching the Ceiling: 2\u00b3 = 8 m Peak Elevation",
+    "start_sec": 11.5,
+    "end_sec": 16.5,
+    "duration_sec": 5.0,
+    "start_frame": 345,
+    "end_frame": 494,
+    "purpose": "Ascend to maximum positive exponent: 2\u00b3 = 8 m at the chamber ceiling.",
+    "character_action": "Protagonist turns dial to 2\u00b3, pantograph extends to full 8m height, strikes proud pose at the ceiling.",
+    "character_position": "x: 540, y: 630 (deck at y: 710)",
+    "displayed_text": "2\u00b3 = 2 x 2 x 2 = 8 m",
     "math_expressions": [
-      "11 m x 1 m = 11 m\u00b2 (11 individual cells)"
+      "2\u00b3 = 8 m (Maximum Chamber Height)"
     ],
-    "educational_intent": "Visually show that narrow rectangles have terrible area despite 24m wire",
+    "educational_intent": "Peak of positive exponential growth: 8 meters.",
     "sound_effects": [
       {
-        "name": "11 sequential cell reveal chimes",
-        "start_sec": 8.0,
-        "end_sec": 10.5
-      },
-      {
-        "name": "Charge whoosh & knee impact thud",
-        "start_sec": 12.8,
-        "end_sec": 13.9
+        "name": "Triumphant cartoon brass fanfare",
+        "start_sec": 13.0,
+        "end_sec": 15.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/headbutt_02.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/elevation_8m_01.jpg"
   },
   {
     "scene_id": "SCENE_04",
-    "name": "Widening Experiment: 9m x 3m (27 m\u00b2)",
-    "start_sec": 14.5,
-    "end_sec": 21.5,
-    "duration_sec": 7.0,
-    "start_frame": 435,
-    "end_frame": 644,
-    "purpose": "Protagonist adjusts fence; 24 boundary nodes smoothly redistribute; 27 cells illuminate",
-    "character_action": "Thought bubble: 'SAME FENCE... MORE SPACE?'; slides remote; sheep trots relieved",
-    "character_position": "x: 180, y: 1500",
-    "displayed_text": "FENCE: 24 m | AREA = 27 m\u00b2 | 9 m x 3 m",
+    "name": "Negative Power Misconception: 2\u207b\u00b3 = -8 m Sub-Basement Drill?",
+    "start_sec": 16.5,
+    "end_sec": 22.0,
+    "duration_sec": 5.5,
+    "start_frame": 495,
+    "end_frame": 659,
+    "purpose": "Introduce common misconception: if 2\u00b3 = +8m, does 2\u207b\u00b3 mean drilling down to -8m underground?",
+    "character_action": "Protagonist notices negative settings on dial (-1, -2, -3). Thought bubble appears showing lift drilling through bedrock into sub-basement at -8m.",
+    "character_position": "x: 540, y: 630",
+    "displayed_text": "Thought: 2\u207b\u00b3 = -8 m? DRILL INTO SUB-BASEMENT!",
     "math_expressions": [
-      "9 m x 3 m = 27 m\u00b2 (11 m\u00b2 -> 27 m\u00b2)"
+      "Misconception: x\u207b\u207f = -x\u207f (FALSE!)"
     ],
-    "educational_intent": "Directly demonstrate area gain as dimensions become more balanced",
+    "educational_intent": "Directly address and expose the #1 student misconception about negative exponents.",
     "sound_effects": [
       {
-        "name": "Fence servo expansion hum",
-        "start_sec": 16.0,
-        "end_sec": 18.5
+        "name": "Comic thinking harp arpeggio and drill rattle",
+        "start_sec": 17.5,
+        "end_sec": 20.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_02.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/thought_bubble_01.jpg"
   },
   {
     "scene_id": "SCENE_05",
-    "name": "The Square Breakthrough: 6m x 6m (36 m\u00b2)",
-    "start_sec": 21.5,
-    "end_sec": 29.5,
-    "duration_sec": 8.0,
-    "start_frame": 645,
-    "end_frame": 884,
-    "purpose": "Epiphany! 36 radiant green cells illuminate; sheep celebrates joyfully",
-    "character_action": "Thought: Lightbulb \u2794 Square; proud celebration pose; sheep bounces happily",
-    "character_position": "x: 160, y: 1500",
-    "displayed_text": "FENCE: 24 m | AREA = 36 m\u00b2 | 6 m x 6 m",
+    "name": "Power Dial Reversal & Rapid Descent",
+    "start_sec": 22.0,
+    "end_sec": 26.5,
+    "duration_sec": 4.5,
+    "start_frame": 660,
+    "end_frame": 794,
+    "purpose": "Rapid descent passing through positive powers back down to 2\u2070 and entering negative dial range.",
+    "character_action": "Protagonist cranks dial backwards with excitement, platform descends rapidly past 4m, 2m, to 1m, then dial clicks past zero to -1, -2, -3.",
+    "character_position": "x: 540, y: 630 -> y: 1540",
+    "displayed_text": "DIAL REVERSAL: 2\u00b3 -> 2\u00b2 -> 2\u00b9 -> 2\u2070 -> 2\u207b\u00b3",
     "math_expressions": [
-      "6 m x 6 m = 36 m\u00b2 (27 m\u00b2 -> 36 m\u00b2)"
+      "Repeated division by 2: 8 -> 4 -> 2 -> 1 -> 1/2 -> 1/4 -> 1/8"
     ],
-    "educational_intent": "Prove visually that an equilateral rectangle (square) maximizes enclosed area",
+    "educational_intent": "Show that moving left on the exponent line divides by the base at each step.",
     "sound_effects": [
       {
-        "name": "Triumphant brass fanfare chord",
-        "start_sec": 23.5,
-        "end_sec": 26.0
+        "name": "Descending slide whistle and rapid ratchet click",
+        "start_sec": 22.5,
+        "end_sec": 25.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_03.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/dial_turn_01.jpg"
   },
   {
     "scene_id": "SCENE_06",
-    "name": "Greed / Slingshot Tension Overload Gag",
-    "start_sec": 29.5,
-    "end_sec": 37.0,
-    "duration_sec": 7.5,
-    "start_frame": 885,
-    "end_frame": 1109,
-    "purpose": "Protagonist tries to pull corner beyond 24m limit; wire snaps; slingshots him into air",
-    "character_action": "Strains wire; tension meter in RED alert; wire snaps; parabolic flight & rump landing",
-    "character_position": "x: 360 -> parabolic arc -> 220 (lands on rump)",
-    "displayed_text": "Thought: 'EVEN BIGGER?' | LIMIT: 24m!",
+    "name": "The Inversion Crunch: Platform Collapses & Scale Inverts",
+    "start_sec": 26.5,
+    "end_sec": 32.0,
+    "duration_sec": 5.5,
+    "start_frame": 795,
+    "end_frame": 959,
+    "purpose": "The comedic climax: rather than drilling underground, the platform collapses flat and inverts scale, shrinking the protagonist.",
+    "character_action": "Alarm beacon flashes amber. Scissor platform folds flat to floor. Pneumatic puff of air. Protagonist scales down to 0.125x micro-scale.",
+    "character_position": "x: 540, y: 1775, scale: 0.125x",
+    "displayed_text": "SCALE INVERSION: 2\u207b\u00b3 = 1/2\u00b3 = 1/8 m (0.125 m)",
     "math_expressions": [
-      "Fixed Constraint: Perimeter <= 24 m"
+      "2\u207b\u00b3 = 1 / 2\u00b3 = 1/8 = 0.125 > 0"
     ],
-    "educational_intent": "Establish that failure comes from violating fixed wire limit, not geometry",
+    "educational_intent": "Deliver unforgettable visual metaphor: negative exponents shrink (divide) rather than going negative.",
     "sound_effects": [
       {
-        "name": "Ascending tension slide whistle",
-        "start_sec": 31.0,
-        "end_sec": 33.5
-      },
-      {
-        "name": "Elastic wire snap twang & landing thump",
-        "start_sec": 33.8,
-        "end_sec": 35.8
+        "name": "Alarm buzz, pneumatic whoosh, and comic shrink pop",
+        "start_sec": 27.0,
+        "end_sec": 30.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/slingshot_02.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/collapse_01.jpg"
   },
   {
     "scene_id": "SCENE_07",
-    "name": "Visual Educational Recap Card",
-    "start_sec": 37.0,
-    "end_sec": 44.0,
-    "duration_sec": 7.0,
-    "start_frame": 1110,
-    "end_frame": 1319,
-    "purpose": "Clean 3-row recap at identical physical scale with illuminated cells & precise wording",
-    "character_action": "Protagonist peeks with crooked glasses and smiles",
-    "character_position": "x: 180, y: 1860",
-    "displayed_text": "ALL THREE USE 24 m OF FENCE | SAME PERIMETER \u2260 SAME AREA | For rectangles, a square gives the most area.",
+    "name": "Microscopic Protagonist & The Loupe Reveal: 2\u207b\u00b3 = 1/8 m",
+    "start_sec": 32.0,
+    "end_sec": 38.0,
+    "duration_sec": 6.0,
+    "start_frame": 960,
+    "end_frame": 1139,
+    "purpose": "Detailed inspection of shrunken protagonist under scientific magnifying lens at exact 1/8 scale.",
+    "character_action": "Large brass magnifying loupe slides over shrunken protagonist. Protagonist looks up through lens, blinks confused, then smiles sheepishly.",
+    "character_position": "x: 540, y: 1775, scale: 0.125x (magnified in lens circular viewport)",
+    "displayed_text": "2\u207b\u00b3 = 1/8 m (0.125 m) | POSITIVE FRACTION!",
     "math_expressions": [
-      "11 x 1 = 11 m\u00b2",
-      "9 x 3 = 27 m\u00b2",
-      "6 x 6 = 36 m\u00b2",
-      "11 m\u00b2 -> 27 m\u00b2 -> 36 m\u00b2"
+      "2\u207b\u00b3 = 1/8 > 0 (Never Negative!)"
     ],
-    "educational_intent": "Solidify the core Grade 4 mathematical takeaway with 100% academic rigor",
+    "educational_intent": "Clear physical proof that 2\u207b\u00b3 is a positive fractional height (12.5 cm / 0.125 m).",
     "sound_effects": [
       {
-        "name": "Rhythmic educational resolving cadence",
-        "start_sec": 37.0,
-        "end_sec": 44.0
+        "name": "Magnifying glass slide whoosh and gentle pizzicato twinkle",
+        "start_sec": 32.5,
+        "end_sec": 36.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/education_04.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/micro_magnifying_01.jpg"
   },
   {
     "scene_id": "SCENE_08",
-    "name": "Math Mishaps Branding & Peaceful Closure",
-    "start_sec": 44.0,
+    "name": "Educational Synthesis & The Reciprocal Law",
+    "start_sec": 38.0,
     "end_sec": 46.5,
-    "duration_sec": 2.5,
-    "start_frame": 1320,
+    "duration_sec": 8.5,
+    "start_frame": 1140,
     "end_frame": 1394,
-    "purpose": "Narrative closure: robotic sheep sleeping peacefully in 36 m\u00b2 square pen",
-    "character_action": "Protagonist sits resting nearby with glasses straightened; sheep sleeps with digital Zs",
-    "character_position": "x: 240, y: 1500",
-    "displayed_text": "MATH MISHAPS \u2014 Subscribe for More Mathematical Mishaps!",
+    "purpose": "Formal educational recap card proving the rule: Negative Exponents \u2260 Negative Numbers. Negative powers create fractions.",
+    "character_action": "2-column educational summary card compares Positive Powers (multiplication) vs Negative Powers (division/fractions), with micro-protagonist waving from lens.",
+    "character_position": "Recap card centered; micro-character at bottom right",
+    "displayed_text": "NEGATIVE EXPONENTS \u2260 NEGATIVE NUMBERS. Negative powers turn numbers into fractions: 2\u207b\u00b3 = 1/2\u00b3 = 1/8",
     "math_expressions": [
-      "CCSS.MATH.CONTENT.4.MD.A.3"
+      "x\u207b\u207f = 1 / x\u207f",
+      "2\u207b\u00b3 = 1/2\u00b3 = 1/8",
+      "CCSS.MATH.CONTENT.8.EE.A.1"
     ],
-    "educational_intent": "Reward audience with satisfying cartoon closure & brand consistency",
+    "educational_intent": "Cement Grade 8 Common Core standard with 100% mathematical precision and humor.",
     "sound_effects": [
       {
-        "name": "Soft cartoon outro resolved cadence",
-        "start_sec": 44.0,
+        "name": "Resolving cartoon orchestral theme and channel outro tag",
+        "start_sec": 38.5,
         "end_sec": 46.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/recap_card_01.jpg"
   }
 ]
