@@ -2,20 +2,20 @@
 MATH MISHAPS — AUTOMATED QA & EPISODE REVIEW SUMMARY (REVISION 2)
 ======================================================================
 
-Episode: EP022 — The Hydraulic Power Controller (Revision 4: Cinematic Simplification)
-Revision: v4
+Episode: EP022 — The Hydraulic Power Controller (Revision 5: Visual & Animation Polish)
+Revision: v5
 Standard: CCSS.MATH.CONTENT.8.EE.A.1 (Grade 8)
 Mathematical Principle: Integer Exponents and Reciprocal Powers
 Objective: A negative exponent does not make a number negative; decreasing an exponent by one repeatedly divides by the base: x^(-n) = 1/(x^n). Therefore 2^(-3) = 1/2^3 = 1/8.
 Duration: 52.0s (1080x1920, 30 fps)
 Status: PREVIEW_READY
-Deployed UTC: 2026-11-28T20:51:11.442532+00:00
+Deployed UTC: 2026-11-28T21:22:52.207521+00:00
 
 SYNOPSIS:
 Operating a high-tech hydraulic scissor lift, the protagonist begins by asking: DOES 2⁻³ MEAN −8? Setting the controller to 2⁰ establishes the 1-meter reference elevation. Increasing the exponent repeatedly multiplies height by two (2¹ = 2m, 2² = 4m, 2³ = 8m), with dynamic camera framing maintaining ample headroom at the rafters. Reversing the dial, the lift demonstrates repeated division by two: 8m -> 4m -> 2m -> 1m. Continuing below zero, the lift halves repeatedly without ever drilling underground: 1/2m (50cm) -> 1/4m (25cm) -> 1/8m (12.5cm). The character remains normal-sized throughout! Peering down at the 12.5cm gap, he casually takes one effortless step off onto the concrete floor: 'ALL THAT MACHINERY FOR ONE STEP?!' Concluding with direct progressive reveal: 2⁻³ ≠ −8; 2⁻³ = 1/8.
 
 REVISION 2 IMPROVEMENTS:
-Comprehensive Revision 4 visual simplification: (1) Completely removed persistent exponential graph, gridlines, miniature tables, and technical headings from regular scenes; physical animation is the explanation; (2) Cinematic floating typography (115-140px) replacing rectangular tech boxes, neon borders, and status strips; (3) Redesigned clean physical height axis on environmental scale with linear spacing and horizontal pointer line to deck walking surface, with ZERO boxes covering the scissor lift machinery; (4) Classic cartoon cloud thought bubbles (pure white cloud, clean dark outline, dark bold lettering, 3 trailing beads, zero facial intersection); (5) Enhanced camera framing at 8m peak elevation guaranteeing >270px headroom above character; (6) Clean 4-stage progressive reciprocal reveal (2⁻³ ≠ -8 -> 2⁻³ = 1/2³ -> 1/8 -> a⁻ⁿ = 1/aⁿ); (7) Natural comedic step-off punchline from 12.5cm platform onto floor: 'ALL THAT FOR ONE STEP?!'.
+Comprehensive Revision 5 polish: (1) Moved final takeaway banner in Scene 8 to the top of the frame (y=65px) leaving the entire lower screen 100% visible with the character standing next to the collapsed 12.5cm platform on the floor; (2) Replaced thought bubbles with 12-arc fluffy cartoon cloud outlines with dark ink stroke, dynamically sized to snugly fit text; (3) Scootched left y-axis/measurement ladder and brackets 100px to the right (x=215px) for clear margin and legibility; (4) Grounded camera in Scenes 5-6 (px_per_m=120) so the scissor lift visibly contracts downward toward the floor as fractions decrease (1m -> 50cm -> 25cm -> 12.5cm); (5) Added cartoon magnifying glass overlay with brass bezel, mahogany handle, and precision reticle showing incremental decreases; (6) Replaced unicode superscript glyphs with custom ASCII superscript renderer eliminating missing glyph symbol boxes across all scenes; (7) Automated QA test suite expanded to 10/10 green tests.
 
 MATHEMATICAL RIGOR (SYMPY & ALL-FRAME TEST VERIFIED):
 SymPy algebraic proof: x^(-n) - 1/(x^n) == 0. For base 2: 2^(-3) = 1/2^3 = 1/8 = 0.125 > 0. Strict refutation of student misconception 2^(-3) = -8.

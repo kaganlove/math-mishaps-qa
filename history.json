@@ -1,15 +1,27 @@
 [
   {
     "episode_code": "EP022",
+    "revision": 5,
+    "title": "The Hydraulic Power Controller (Revision 5: Visual & Animation Polish)",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-28T21:22:52.201207+00:00",
+    "duration": "52.0s",
+    "synopsis": "Comprehensive Revision 5 polish: (1) Final takeaway banner positioned at top of frame (y=65px) unblocking lower screen and collapsed platform; (2) Pillowy 12-arc cartoon cloud thought bubbles with dark ink outlines dynamically fitted to text; (3) Left measurement ladder and brackets scootched right to x=215px for clean readability; (4) Grounded downward camera (px_per_m=120) showing lift contracting down toward floor as fractions decrease; (5) Magnifying glass with brass bezel, handle, and reticle highlighting fractional platform gap (50cm -> 25cm -> 12.5cm); (6) Clean ASCII superscripts replacing missing font glyph symbols; (7) 10/10 automated tests green.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
+    "episode_code": "EP022",
     "revision": 4,
     "title": "The Hydraulic Power Controller (Revision 4: Cinematic Simplification)",
     "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.EE.A.1",
-    "status": "PREVIEW_READY",
-    "deployed_at": "2026-11-28T20:51:11.436196+00:00",
+    "status": "ARCHIVED",
+    "deployed_at": "2026-11-28T21:00:00Z",
     "duration": "52.0s",
-    "synopsis": "Comprehensive Revision 4 visual simplification: (1) Completely removed persistent exponential graph, gridlines, miniature tables, and technical headings from regular scenes; physical animation is the explanation; (2) Cinematic floating typography (115-140px) replacing rectangular tech boxes, neon borders, and status strips; (3) Redesigned clean physical height axis on environmental scale with linear spacing and horizontal pointer line to deck walking surface, with ZERO boxes covering the scissor lift machinery; (4) Classic cartoon cloud thought bubbles (pure white cloud, clean dark outline, dark bold lettering, 3 trailing beads, zero facial intersection); (5) Enhanced camera framing at 8m peak elevation guaranteeing >270px headroom above character; (6) Clean 4-stage progressive reciprocal reveal (2\u207b\u00b3 \u2260 -8 -> 2\u207b\u00b3 = 1/2\u00b3 -> 1/8 -> a\u207b\u207f = 1/a\u207f); (7) Natural comedic step-off punchline from 12.5cm platform onto floor: 'ALL THAT FOR ONE STEP?!'.",
-    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
-    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+    "synopsis": "Comprehensive Revision 4 visual simplification: removed persistent graphs, cinematic typography, clean physical height axis.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep022_rev4_latest.jpg",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/previous.jpg"
   },
   {
     "episode_code": "EP022",

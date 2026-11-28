@@ -1,22 +1,22 @@
 {
   "channel_name": "Math Mishaps",
   "episode_number": "EP022",
-  "episode_title": "The Hydraulic Power Controller (Revision 4: Cinematic Simplification)",
+  "episode_title": "The Hydraulic Power Controller (Revision 5: Visual & Animation Polish)",
   "mathematical_topic": "Integer Exponents and Reciprocal Powers",
   "intended_learning_objective": "A negative exponent does not make a number negative; decreasing an exponent by one repeatedly divides by the base: x^(-n) = 1/(x^n). Therefore 2^(-3) = 1/2^3 = 1/8.",
   "common_core_standard": "CCSS.MATH.CONTENT.8.EE.A.1",
   "grade_level": "Grade 8",
   "episode_synopsis": "Operating a high-tech hydraulic scissor lift, the protagonist begins by asking: DOES 2\u207b\u00b3 MEAN \u22128? Setting the controller to 2\u2070 establishes the 1-meter reference elevation. Increasing the exponent repeatedly multiplies height by two (2\u00b9 = 2m, 2\u00b2 = 4m, 2\u00b3 = 8m), with dynamic camera framing maintaining ample headroom at the rafters. Reversing the dial, the lift demonstrates repeated division by two: 8m -> 4m -> 2m -> 1m. Continuing below zero, the lift halves repeatedly without ever drilling underground: 1/2m (50cm) -> 1/4m (25cm) -> 1/8m (12.5cm). The character remains normal-sized throughout! Peering down at the 12.5cm gap, he casually takes one effortless step off onto the concrete floor: 'ALL THAT MACHINERY FOR ONE STEP?!' Concluding with direct progressive reveal: 2\u207b\u00b3 \u2260 \u22128; 2\u207b\u00b3 = 1/8.",
-  "revision_number": 4,
-  "render_identifier": "ep022_v4_9858d5485649",
+  "revision_number": 5,
+  "render_identifier": "ep022_v5_7a7003f4a0a6",
   "production_status": "PREVIEW_READY",
-  "render_timestamp_utc": "2026-11-28T20:51:11.442225+00:00",
-  "deployment_timestamp_utc": "2026-11-28T20:51:11.442230+00:00",
+  "render_timestamp_utc": "2026-11-28T21:22:52.207215+00:00",
+  "deployment_timestamp_utc": "2026-11-28T21:22:52.207221+00:00",
   "video_duration": "52.0s",
   "resolution": "1080x1920",
   "frame_rate": "30 fps",
   "aspect_ratio": "9:16",
-  "video_sha256": "9858d548564900a5d6b305104c6f62dafa3655433b6e2b72a4842748f4f3a594",
+  "video_sha256": "7a7003f4a0a63b78ab0894cd5521660544b40c0d64046e09e2cb877f9c936e8f",
   "endpoints": {
     "dashboard_url": "https://kaganlove.github.io/math-mishaps-qa/",
     "health_url": "https://kaganlove.github.io/math-mishaps-qa/health.txt",
@@ -47,18 +47,18 @@
     "frame_outro": "https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg"
   },
   "previous_revision": {
-    "identifier": "EP022_v3",
+    "identifier": "EP022_v4",
     "episode_code": "EP022",
-    "title": "The Hydraulic Power Controller (Revision 3)",
+    "title": "The Hydraulic Power Controller (Revision 4)",
     "status": "ARCHIVED",
-    "representative_image": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep022_rev3_latest.jpg"
+    "representative_image": "https://kaganlove.github.io/math-mishaps-qa/previous_versions/ep022_rev4_latest.jpg"
   },
-  "revision_change_summary": "Comprehensive Revision 4 visual simplification: (1) Completely removed persistent exponential graph, gridlines, miniature tables, and technical headings from regular scenes; physical animation is the explanation; (2) Cinematic floating typography (115-140px) replacing rectangular tech boxes, neon borders, and status strips; (3) Redesigned clean physical height axis on environmental scale with linear spacing and horizontal pointer line to deck walking surface, with ZERO boxes covering the scissor lift machinery; (4) Classic cartoon cloud thought bubbles (pure white cloud, clean dark outline, dark bold lettering, 3 trailing beads, zero facial intersection); (5) Enhanced camera framing at 8m peak elevation guaranteeing >270px headroom above character; (6) Clean 4-stage progressive reciprocal reveal (2\u207b\u00b3 \u2260 -8 -> 2\u207b\u00b3 = 1/2\u00b3 -> 1/8 -> a\u207b\u207f = 1/a\u207f); (7) Natural comedic step-off punchline from 12.5cm platform onto floor: 'ALL THAT FOR ONE STEP?!'.",
+  "revision_change_summary": "Comprehensive Revision 5 polish: (1) Moved final takeaway banner in Scene 8 to the top of the frame (y=65px) leaving the entire lower screen 100% visible with the character standing next to the collapsed 12.5cm platform on the floor; (2) Replaced thought bubbles with 12-arc fluffy cartoon cloud outlines with dark ink stroke, dynamically sized to snugly fit text; (3) Scootched left y-axis/measurement ladder and brackets 100px to the right (x=215px) for clear margin and legibility; (4) Grounded camera in Scenes 5-6 (px_per_m=120) so the scissor lift visibly contracts downward toward the floor as fractions decrease (1m -> 50cm -> 25cm -> 12.5cm); (5) Added cartoon magnifying glass overlay with brass bezel, mahogany handle, and precision reticle showing incremental decreases; (6) Replaced unicode superscript glyphs with custom ASCII superscript renderer eliminating missing glyph symbol boxes across all scenes; (7) Automated QA test suite expanded to 10/10 green tests.",
   "known_unresolved_issues": [],
   "relevant_automated_test_results": {
     "test_suite": "tests/test_episode022_quality.py",
-    "total_tests": 9,
-    "passed": 9,
+    "total_tests": 10,
+    "passed": 10,
     "failed": 0,
     "status": "100% GREEN"
   }
