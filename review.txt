@@ -1,8 +1,8 @@
 ======================================================================
-MATH MISHAPS AUTOMATED QA REVIEW SUMMARY — EP024 v1
+MATH MISHAPS AUTOMATED QA REVIEW SUMMARY — EP024 v2
 ======================================================================
 
-Episode: EP024 — The Unrolling Wheel of Pi
+Episode: EP024 — The Circumference Challenge (Revision 2: Active Character Animation & Visual Polish)
 Curriculum Standard: CCSS.MATH.CONTENT.7.G.4 (Grade 7)
 Topic: Circumference of a Circle and the Geometric Definition of Pi
 Learning Objective: The circumference of a circle is not 3 times its diameter. Unrolling a circle of diameter d yields C = π · d ≈ 3.14159...d (3 diameters plus an endless, non-repeating sliver of ~0.14159d). Therefore, π = C / d.

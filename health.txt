@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP024 — The Unrolling Wheel of Pi
-Revision: v1
+Episode: EP024 — The Circumference Challenge (Revision 2: Active Character Animation & Visual Polish)
+Revision: v2
 Standard: CCSS.MATH.CONTENT.7.G.4 (Grade 7)
-Render ID: ep024_v1_8fcd873e4135
+Render ID: ep024_v2_187731cc2918
 Duration: 50.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-29T01:21:43.534945+00:00
+Timestamp UTC: 2026-11-29T02:58:00.146848+00:00
 Status: Active Verified Public
