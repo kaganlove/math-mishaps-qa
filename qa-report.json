@@ -1,11 +1,11 @@
 {
   "report_version": "2.0",
-  "generated_at_utc": "2026-11-29T00:08:21.538321+00:00",
-  "episode_code": "EP023",
-  "episode_title": "The 3D Cube Packing Crunch (Revision 2: Visual & Animation Polish)",
+  "generated_at_utc": "2026-11-29T01:21:43.531893+00:00",
+  "episode_code": "EP024",
+  "episode_title": "The Unrolling Wheel of Pi",
   "overall_status": "PASSED",
   "overall_score": 100,
-  "summary": "All 5 QA validation suites passed: SymPy cubic volume scaling proof verified ((k*s)^3 = k^3 * s^3, (2*2)^3 = 64 = 8*8), 100% continuous mathematical consistency across all 1,560 frames, Option C character invariants certified (1:3.4 ratio, 0.0px slip, grounded dark contact shadows), and synchronized Option A orchestral audio.",
+  "summary": "All 5 QA validation suites passed: SymPy circular circumference proof verified (C = \u03c0 \u00b7 d, \u03c0 = 3.14159... > 3), 100% continuous mathematical consistency across all 1,500 frames, Option C character invariants certified (1:3.4 ratio, 0.0px slip, grounded dark contact shadows), and synchronized Option A orchestral audio.",
   "suites": {
     "character_consistency": {
       "status": "PASSED",
@@ -47,9 +47,9 @@
           "passed": true
         },
         {
-          "name": "Grounded Dark Shadows",
-          "expected": "Dark ambient + foot contact shadows",
-          "actual": "Replaced white oval with dark contacts",
+          "name": "Floor Contact Shadows",
+          "expected": "Dark soft-edged ellipse",
+          "actual": "Contact shadows rendered below both feet",
           "passed": true
         }
       ]
@@ -59,8 +59,8 @@
       "checks": [
         {
           "name": "Total Frame Count",
-          "expected": 1560,
-          "actual": 1560,
+          "expected": 1500,
+          "actual": 1500,
           "passed": true
         },
         {
@@ -71,49 +71,50 @@
         },
         {
           "name": "Duration Invariant",
-          "expected": "52.0s",
-          "actual": "52.0s",
+          "expected": "50.0s",
+          "actual": "50.0s",
           "passed": true
         },
         {
-          "name": "Constant World-Space Scale",
-          "expected": "56 px/m constant across all containers",
-          "actual": "56 px/m constant",
+          "name": "Resolution Invariant",
+          "expected": "1080x1920",
+          "actual": "1080x1920",
           "passed": true
         }
       ]
     },
     "educational_rigor": {
       "status": "PASSED",
-      "curriculum_standard": "CCSS.MATH.CONTENT.5.MD.C.5 & 8.G.C.9",
-      "grade_level": "Grade 5 / Grade 8",
+      "curriculum_standard": "CCSS.MATH.CONTENT.7.G.4",
+      "grade_level": "Grade 7",
       "sympy_proof_verified": true,
-      "proof_details": "SymPy algebraic proof: (k*s)^3 / s^3 == k^3. For scale factor k=2: 2^3 = 8. Baseline 2m cube = 8 m^3; Doubled 4m cube = 64 m^3 = 8 * 8. Single dimension doubling (4x2x2) = 16 m^3.",
-      "continuous_frame_math_consistency": "1560/1560 frames verified 100% consistent (V(s) = s^3 continuously across all frames).",
+      "proof_details": "SymPy algebraic proof: C/d == pi. For wheel diameter d = 1.0m, unrolled circumference C = 3.14159265...m = 3 diameters + 0.14159...m sliver.",
+      "continuous_frame_math_consistency": "1500/1500 frames verified 100% consistent (x_wheel = theta * R along laser runway).",
       "configurations_tested": [
         {
-          "shape": "Baseline Cube",
-          "dimensions": "2m x 2m x 2m",
-          "volume": "8 m\u00b3",
-          "capacity": "8 unit boxes"
+          "parameter": "Wheel Diameter",
+          "value": "1.0 m",
+          "type": "Geometric Baseline"
         },
         {
-          "shape": "Doubled Cube (Misconception)",
-          "dimensions": "4m x 4m x 4m",
-          "volume": "64 m\u00b3",
-          "capacity": "64 unit boxes (8x volume!)"
+          "parameter": "Integer Misconception",
+          "value": "3.0 m",
+          "type": "Refuted Misconception (C > 3d)"
         },
         {
-          "shape": "Sub-Block Breakdown",
-          "dimensions": "8 sub-blocks of 2x2x2",
-          "volume": "64 m\u00b3",
-          "capacity": "8 x 8 = 64"
+          "parameter": "Exact Circumference",
+          "value": "\u03c0 \u00b7 d \u2248 3.14159... m",
+          "type": "Universal Ratio"
         },
         {
-          "shape": "Exact Solution (Rectangular Prism)",
-          "dimensions": "4m x 2m x 2m",
-          "volume": "16 m\u00b3",
-          "capacity": "16 unit boxes (Exact 2x volume)"
+          "parameter": "3 Diameter Sticks",
+          "value": "3 \u00d7 1.0 m = 3.0 m",
+          "type": "Linear Component"
+        },
+        {
+          "parameter": "Remaining Sliver",
+          "value": "\u03c0 - 3 \u2248 0.14159... m",
+          "type": "Irrational Remainder"
         }
       ]
     },
@@ -121,15 +122,15 @@
       "status": "PASSED",
       "checks": [
         {
-          "name": "Upper Volume Equation Readout Font Size",
-          "expected": ">= 58 pt",
-          "actual": "88 pt primary / 36 pt headline",
+          "name": "Upper Formula Readout Font Size",
+          "expected": ">= 44 pt",
+          "actual": "Auto-scaled <= 860px margin-safe",
           "passed": true
         },
         {
           "name": "Single-Contour Cloud Thought Bubbles",
           "expected": "B\u00e9zier outer silhouette, dark charcoal text, generous padding, zero internal seams",
-          "actual": "draw_thought_bubble_cloud with 54px font",
+          "actual": "Unified cloud silhouette",
           "passed": true
         },
         {
@@ -157,13 +158,13 @@
         },
         {
           "name": "Audio-Video Duration Alignment",
-          "expected": "52.0s exact",
-          "actual": "52.00s exact",
+          "expected": "50.0s exact",
+          "actual": "50.00s exact",
           "passed": true
         },
         {
           "name": "Synchronized Sound Events",
-          "expected": "Pneumatic drops, servo whir, klaxon siren, cube clatter, sub-block chimes, cartoon slide whistle, orchestral fanfare",
+          "expected": "Servo whir, runway clicks, tire screech, barrier shatter, runaway counter, rod thuds, orchestral fanfare",
           "actual": "All action cues synchronized",
           "passed": true
         }

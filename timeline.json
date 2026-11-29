@@ -1,25 +1,26 @@
 [
   {
     "scene_id": "SCENE_01",
-    "name": "The Packing Challenge: Fit 16 Cubes",
+    "name": "The 1-Meter Wheel Dilemma",
     "start_sec": 0.0,
-    "end_sec": 4.0,
-    "duration_sec": 4.0,
+    "end_sec": 5.0,
+    "duration_sec": 5.0,
     "start_frame": 0,
-    "end_frame": 119,
-    "purpose": "Establish target problem: pack 16 unit energy cubes (1 m\u00b3 each).",
-    "character_action": "Holds clipboard, inspects glowing cubes; single-contour cloud thought bubble: 'I need room for 16 cubes!'.",
-    "character_position": "x: 260, y: 1490 (Grounded with dark contact shadows)",
-    "displayed_text": "THE PACKING CHALLENGE \u2022 CAN YOU FIT 16 CUBES?",
+    "end_frame": 149,
+    "purpose": "Introduce 1-meter wheel diameter and question how long its rolled-out circumference will be.",
+    "character_action": "Kneels inspecting wheel spoke, scratches chin, thought cloud: 'If diameter is 1m... is circumference 3m?'.",
+    "character_position": "x: 320, y: 1490 (Grounded Option C rig)",
+    "displayed_text": "THE UNROLLING WHEEL OF PI \u2022 DIAMETER = 1.0 m",
     "math_expressions": [
-      "Target Volume = 16 m\u00b3"
+      "d = 1.0 m",
+      "C = ?"
     ],
-    "educational_intent": "Set clear numerical target so viewer can compare subsequent container capacities.",
+    "educational_intent": "Establish circle diameter clearly so viewers understand what is being compared.",
     "sound_effects": [
       {
-        "name": "Robotic warehouse ambient hum and mission objective chime",
+        "name": "Robotic warehouse hum and mechanical caliper click",
         "start_sec": 0.5,
-        "end_sec": 2.5
+        "end_sec": 3.0
       }
     ],
     "transition_type": "Cut",
@@ -27,212 +28,185 @@
   },
   {
     "scene_id": "SCENE_02",
-    "name": "Baseline Capacity: 2m \u00d7 2m \u00d7 2m = 8 m\u00b3",
-    "start_sec": 4.0,
+    "name": "The Laser Runway Setup",
+    "start_sec": 5.0,
     "end_sec": 10.0,
-    "duration_sec": 6.0,
-    "start_frame": 120,
+    "duration_sec": 5.0,
+    "start_frame": 150,
     "end_frame": 299,
-    "purpose": "Demonstrate baseline 2m cube container fills to capacity at 8 cubes in 2 distinct layers of 4.",
-    "character_action": "Points and counts cubes dropping into 2m cube; alert badge 'ONLY ROOM FOR 8!'.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "BASELINE CONTAINER: 2m \u00d7 2m \u00d7 2m \u2022 2 \u00d7 2 \u00d7 2 = 8 m\u00b3",
+    "purpose": "Activate precision laser metric runway with 1m, 2m, 3m interval lines and finish barrier.",
+    "character_action": "Points to starting line, clamps cyan tread ribbon to bottom contact point of wheel.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "METRIC LASER RUNWAY \u2022 TARGET: 3.0 m",
     "math_expressions": [
-      "V = 2\u00b3 = 8 m\u00b3 (Layer 1: 4 + Layer 2: 4 = 8)"
+      "Runway Marks: 1.0m, 2.0m, 3.0m Barrier"
     ],
-    "educational_intent": "Establish baseline cube capacity: side 2m holds exactly 8 unit cubes.",
+    "educational_intent": "Establish standard linear ruler along the ground to measure the curved ribbon.",
     "sound_effects": [
       {
-        "name": "Pneumatic drops and baseline capacity chime",
-        "start_sec": 4.5,
-        "end_sec": 9.0
+        "name": "Laser hum activation and clamp snap",
+        "start_sec": 5.5,
+        "end_sec": 8.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/baseline_8_cubes_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/laser_runway_01.jpg"
   },
   {
     "scene_id": "SCENE_03",
-    "name": "The Flawed Hypothesis",
+    "name": "The Unrolling Tread: Passing 1m & 2m",
     "start_sec": 10.0,
-    "end_sec": 15.0,
-    "duration_sec": 5.0,
+    "end_sec": 19.0,
+    "duration_sec": 9.0,
     "start_frame": 300,
-    "end_frame": 449,
-    "purpose": "Introduce common misconception: double every side to double capacity?",
-    "character_action": "Eureka chin scratch; pillowy single-contour cloud thought bubble: 'Double every side? That should double it!'.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "THE FLAWED HYPOTHESIS \u2022 DOUBLE EVERY SIDE?",
+    "end_frame": 569,
+    "purpose": "Roll wheel forward without slip, laying cyan tread ribbon past 1.0m and 2.0m marks.",
+    "character_action": "Trots alongside wheel, nodding as distance counter increases smoothly.",
+    "character_position": "Dynamic tracking x: 260 -> 480, y: 1490",
+    "displayed_text": "UNROLLING ONE ROTATION \u2022 PASSING 1m & 2m",
     "math_expressions": [
-      "2 \u00d7 8 = 16? If side = 2m \u00d7 2 = 4m?"
+      "x(t) unrolling continuously: 1.0m -> 2.0m"
     ],
-    "educational_intent": "Highlight the intuitive misconception that doubling linear dimensions doubles volume.",
+    "educational_intent": "Show physical transformation of 2D circle perimeter into straight line segment.",
     "sound_effects": [
       {
-        "name": "Thought cloud bloom and inquisitive pizzicato",
+        "name": "Smooth rolling servo whir and runway tick pings",
         "start_sec": 10.5,
-        "end_sec": 14.0
+        "end_sec": 18.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/thought_cloud_double_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/rolling_midway_01.jpg"
   },
   {
     "scene_id": "SCENE_04",
-    "name": "Expanding Container: 4m \u00d7 4m \u00d7 4m",
-    "start_sec": 15.0,
-    "end_sec": 21.0,
-    "duration_sec": 6.0,
-    "start_frame": 450,
-    "end_frame": 629,
-    "purpose": "Expand container to 4x4x4 in world space (constant 56px/m scale); prominent L=4m, W=4m, H=4m labels.",
-    "character_action": "Turns console resizing dial; container frame expands smoothly along all 3 axes.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "EXPANDING TO: 4m \u00d7 4m \u00d7 4m \u2022 L = 4m \u2022 W = 4m \u2022 H = 4m",
+    "name": "The 3.0m Misconception & Barrier Crash",
+    "start_sec": 19.0,
+    "end_sec": 24.0,
+    "duration_sec": 5.0,
+    "start_frame": 570,
+    "end_frame": 719,
+    "purpose": "Protagonist expects wheel to stop exactly at 3.0m, but wheel smashes right through the foam barrier!",
+    "character_action": "Sprint stop, eyes widen in shock, thought cloud: 'Wait... it's longer than 3?!'.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "BARRIER BREACH! \u2022 C IS GREATER THAN 3 DIAMETERS!",
     "math_expressions": [
-      "V = 4\u00b3 = 64 m\u00b3"
+      "C > 3.0 m (Refuting C = 3d misconception)"
     ],
-    "educational_intent": "Show linear dimensions doubling on all three axes (length, width, height) in consistent world space.",
+    "educational_intent": "Deliver comedic surprise to permanently debunk the misconception that circumference is 3 diameters.",
     "sound_effects": [
       {
-        "name": "Mechanical servo whir and dimension lock chime",
-        "start_sec": 15.5,
-        "end_sec": 19.5
+        "name": "Cartoon tire screech and barrier crash splinter",
+        "start_sec": 22.0,
+        "end_sec": 23.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/dialing_4m_bay_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/barrier_breach_01.jpg"
   },
   {
     "scene_id": "SCENE_05",
-    "name": "Capacity Overload: Dispensing 64 Cubes!",
-    "start_sec": 21.0,
+    "name": "The Runaway Decimal Counter to 3.14159...",
+    "start_sec": 24.0,
     "end_sec": 30.0,
-    "duration_sec": 9.0,
-    "start_frame": 630,
+    "duration_sec": 6.0,
+    "start_frame": 720,
     "end_frame": 899,
-    "purpose": "Visual climax: 4 layers of 16 cubes fill the 64-cube container; character panics at 48 extra cubes.",
-    "character_action": "Recoils in shock with hands up; thought cloud: 'Wait... SIXTY-FOUR?!'.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "CAPACITY OVERLOAD! \u2022 4 \u00d7 4 \u00d7 4 = 64 CUBES!",
+    "purpose": "Digital counter spins wildly past 3.1... 3.14... 3.14159265... until emergency brake halts at ~3.14159m.",
+    "character_action": "Ducks flying numbers, peers through magnifying loupe at wheel contact point.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "DECIMAL OVERFLOW! \u2022 3.1415926535...",
     "math_expressions": [
-      "4\u00b3 = 64 = 8 \u00d7 8 (8\u00d7 Capacity Explosion!)"
+      "C \u2248 3.14159... m (Irrational decimal cascade)"
     ],
-    "educational_intent": "Visually demonstrate that 64 cubes is 8 times the 8-cube capacity, creating massive overload.",
+    "educational_intent": "Demonstrate that \u03c0 is an irrational, non-terminating ratio.",
     "sound_effects": [
       {
-        "name": "Overhead hopper klaxon siren and tumbling cube clatter cascade",
-        "start_sec": 21.5,
-        "end_sec": 28.5
+        "name": "Rapid electronic counter ticking and brake caliper clamp clack",
+        "start_sec": 24.5,
+        "end_sec": 28.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/capacity_overload_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/runaway_counter_01.jpg"
   },
   {
     "scene_id": "SCENE_06",
-    "name": "Mathematical Discovery: Why 8\u00d7? (Sub-Blocks)",
+    "name": "The Physical Proof: 3 Diameters + 1 Sliver",
     "start_sec": 30.0,
-    "end_sec": 37.0,
-    "duration_sec": 7.0,
+    "end_sec": 42.0,
+    "duration_sec": 12.0,
     "start_frame": 900,
-    "end_frame": 1109,
-    "purpose": "Sub-block breakdown: 8 original 2x2x2 blocks illuminated inside the 4x4x4 cube (2 along L \u00d7 2 along W \u00d7 2 along H = 8 blocks).",
-    "character_action": "Points toward container; thought cloud: 'Only double ONE side!'.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "WHY DID CAPACITY INCREASE 8\u00d7? \u2022 2 \u00d7 2 \u00d7 2 = 8 ORIGINAL BLOCKS!",
+    "end_frame": 1259,
+    "purpose": "Direct derivation card: character lays down 3 rigid 1m sticks end-to-end; points to remaining ~0.14159m sliver.",
+    "character_action": "Lays 1m rods onto ribbon: 1... 2... 3... and holds tiny glowing sliver with tweezers.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "THE PHYSICAL PROOF \u2022 3 DIAMETERS + 0.14159... SLIVER",
     "math_expressions": [
-      "Volume Scaling Factor = 2\u00b3 = 8",
-      "8 blocks of 8 cubes = 64 cubes"
+      "1d + 1d + 1d + 0.14159...d = 3.14159...d"
     ],
-    "educational_intent": "Make cubic scaling intuitive by physically dissecting the 4x4x4 container into 8 baseline 2x2x2 blocks.",
+    "educational_intent": "Make the definition of \u03c0 tangible: exactly 3 diameters plus a tiny endless remainder.",
     "sound_effects": [
       {
-        "name": "Sub-block illumination chime and mathematical realization fanfare",
-        "start_sec": 30.5,
-        "end_sec": 35.0
+        "name": "Resonant metallic rod thuds (1, 2, 3) and magic realization glockenspiel",
+        "start_sec": 31.0,
+        "end_sec": 40.0
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/sub_blocks_scaling_proof_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/three_sticks_proof_01.jpg"
   },
   {
     "scene_id": "SCENE_07",
-    "name": "The Exact Physical Solution: Rectangular Prism 4m \u00d7 2m \u00d7 2m",
-    "start_sec": 37.0,
-    "end_sec": 45.0,
-    "duration_sec": 8.0,
-    "start_frame": 1110,
-    "end_frame": 1349,
-    "purpose": "Adjust container to 4m x 2m x 2m rectangular prism; load exactly 16 cubes; 'ORDER COMPLETE (16/16)' badge.",
-    "character_action": "Proud stance watching 16 green glowing energy cubes load perfectly; thought cloud: 'Much better!'.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "THE EXACT PHYSICAL SOLUTION \u2022 4m \u00d7 2m \u00d7 2m = 16 m\u00b3",
+    "name": "The Universal Law: C = \u03c0 \u00b7 d",
+    "start_sec": 42.0,
+    "end_sec": 47.0,
+    "duration_sec": 5.0,
+    "start_frame": 1260,
+    "end_frame": 1409,
+    "purpose": "Reveal authoritative golden takeaway card: Circumference = \u03c0 \u00d7 diameter (always holds for any circle).",
+    "character_action": "Taps formula board authoritatively with pointer stick, proud posture.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "THE UNIVERSAL LAW \u2022 C = \u03c0 \u00b7 d",
     "math_expressions": [
-      "4 \u00d7 2 \u00d7 2 = 16 m\u00b3 (Double ONE dimension only!)"
+      "C = \u03c0 \u00b7 d",
+      "\u03c0 = C / d \u2248 3.14159..."
     ],
-    "educational_intent": "Demonstrate the proper way to double volume: double only one dimension (length), keeping width and height constant.",
+    "educational_intent": "Anchor the formula C = \u03c0 \u00b7 d as the universal geometric truth.",
     "sound_effects": [
       {
-        "name": "Precision pneumatic loading and mission success chime",
-        "start_sec": 38.0,
-        "end_sec": 43.5
+        "name": "Grand cartoon orchestral fanfare resolution",
+        "start_sec": 42.5,
+        "end_sec": 46.5
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/exact_solution_4x2x2_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/takeaway_banner_01.jpg"
   },
   {
     "scene_id": "SCENE_08",
-    "name": "The Comedic Payoff: 48 Wasted Cubes Pile",
-    "start_sec": 45.0,
-    "end_sec": 49.0,
-    "duration_sec": 4.0,
-    "start_frame": 1350,
-    "end_frame": 1469,
-    "purpose": "Deliver character comedy: looks from completed 16-cube box to mountain of 48 leftover cubes; thought cloud: 'Now what do I do with these?'.",
-    "character_action": "Shrugs at audience with palms out, breaking 4th wall in front of massive waste pile.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "ORDER COMPLETE... BUT WAIT! \u2022 16 PACKED... 48 WASTED CUBES!",
-    "math_expressions": [
-      "64 - 16 = 48 Wasted Cubes"
-    ],
-    "educational_intent": "Reinforce the cost of the mathematical mistake through character comedy.",
-    "sound_effects": [
-      {
-        "name": "Comic slide whistle and puzzled cartoon trombone",
-        "start_sec": 45.5,
-        "end_sec": 48.0
-      }
-    ],
-    "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/wasted_cubes_pile_01.jpg"
-  },
-  {
-    "scene_id": "SCENE_09",
-    "name": "The Universal Golden Takeaway Banner",
-    "start_sec": 49.0,
-    "end_sec": 52.0,
+    "name": "Outro & Character Celebration",
+    "start_sec": 47.0,
+    "end_sec": 50.0,
     "duration_sec": 3.0,
-    "start_frame": 1470,
-    "end_frame": 1559,
-    "purpose": "Authoritative golden law card: V_scaled = k\u00b3 \u00b7 V_original; thumbs up and channel tag.",
-    "character_action": "Gives confident thumbs-up celebration beside the golden law card.",
-    "character_position": "x: 260, y: 1490",
-    "displayed_text": "THE CUBIC SCALING LAW \u2022 V_scaled = k\u00b3 \u00b7 V_original",
+    "start_frame": 1410,
+    "end_frame": 1499,
+    "purpose": "Humorous payoff: wheel rolls away playfully; character gives thumbs-up and channel subscribe tag appears.",
+    "character_action": "Pockets sliver, gives confident double thumbs-up to camera.",
+    "character_position": "x: 320, y: 1490",
+    "displayed_text": "MATH MISHAPS \u2022 SUBSCRIBE FOR MORE MATH ADVENTURES!",
     "math_expressions": [
-      "V_scaled = k\u00b3 \u00b7 V_base",
-      "CCSS 5.MD.C.5 & 8.G.C.9"
+      "CCSS.MATH.CONTENT.7.G.4"
     ],
-    "educational_intent": "Formula memorization and curriculum standard reinforcement.",
+    "educational_intent": "Audience engagement and channel branding.",
     "sound_effects": [
       {
-        "name": "Grand resolving cartoon orchestral fanfare and subscribe tag chime",
-        "start_sec": 49.2,
-        "end_sec": 51.8
+        "name": "Playful cartoon whistle, chime, and fadeout",
+        "start_sec": 47.2,
+        "end_sec": 49.8
       }
     ],
     "transition_type": "Cut",
-    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/golden_scaling_law_01.jpg"
+    "key_frame_url": "https://kaganlove.github.io/math-mishaps-qa/frames/outro_01.jpg"
   }
 ]

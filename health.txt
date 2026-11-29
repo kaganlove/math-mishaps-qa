@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP023 — The 3D Cube Packing Crunch (Revision 2: Visual & Animation Polish)
-Revision: v2
-Standard: CCSS.MATH.CONTENT.5.MD.C.5 & 8.G.C.9 (Grade 5 / Grade 8)
-Render ID: ep023_v2_96c1cfe329ee
-Duration: 52.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-29T00:08:21.541841+00:00
+Episode: EP024 — The Unrolling Wheel of Pi
+Revision: v1
+Standard: CCSS.MATH.CONTENT.7.G.4 (Grade 7)
+Render ID: ep024_v1_8fcd873e4135
+Duration: 50.0s @ 30 fps (1080x1920)
+Timestamp UTC: 2026-11-29T01:21:43.534945+00:00
 Status: Active Verified Public
