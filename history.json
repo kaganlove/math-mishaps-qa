@@ -1,5 +1,17 @@
 [
   {
+    "episode_code": "EP026",
+    "revision": 1,
+    "title": "The Hypotenuse Shortcut Trap",
+    "standard": "Grade 8 \u2022 CCSS.MATH.CONTENT.8.G.B.6 & 8.G.B.7",
+    "status": "PREVIEW_READY",
+    "deployed_at": "2026-11-29T20:24:26.199573+00:00",
+    "duration": "50.0s",
+    "synopsis": "The Pythagorean Theorem (a\u00b2 + b\u00b2 = c\u00b2): Walking a 3m base and 4m scaffold (7m total), our hero orders a 7m diagonal girder assuming 3 + 4 = 7m. It overshoots by 2m, teeter-totters on the platform ledge, and catapults him into mid-air! Frozen in mid-air with disclaimer overlay, a\u00b2 (9 tiles) + b\u00b2 (16 tiles) slide together onto the hypotenuse to form c\u00b2 = 25 tiles (c = 5m). Dropping with an accordion squash onto a 5m ramp, he gives a proud thumbs-up.",
+    "preview_url": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
+    "storyboard_url": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg"
+  },
+  {
     "episode_code": "EP024",
     "revision": 1,
     "title": "The Unrolling Wheel of Pi",

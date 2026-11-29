@@ -1,28 +1,28 @@
-======================================================================
-MATH MISHAPS AUTOMATED QA REVIEW SUMMARY — EP025 v5
-======================================================================
+MATH MISHAPS REVIEW DOSSIER — EPISODE 026 (REVISION 1)
+================================================================================
+Episode: EP026 — The Hypotenuse Shortcut Trap
+Standard: CCSS.MATH.CONTENT.8.G.B.6 & 8.G.B.7 (Grade 8 Geometry — Pythagorean Theorem)
+Duration: 50.0s @ 30 FPS (1080x1920 vertical)
 
-Episode: EP025 — The 180° Triangle Trap (Comprehensive Revision 2: Geometry & Visual Polish)
-Curriculum Standard: CCSS.MATH.CONTENT.8.G.A.5 (Grade 8)
-Topic: Triangle Angle Sum Theorem (∠A + ∠B + ∠C = 180°)
-Learning Objective: The interior angles of ANY Euclidean triangle always sum to exactly 180 degrees (a flat straight line), regardless of shape, scale, or orientation. Snapping the three corners vertex-to-vertex always forms a straight angle.
-Production Status: PREVIEW_READY
+MATHEMATICAL VERIFICATION:
+• Verified with SymPy: a² + b² = c²
+• Leg a = 3m, Leg b = 4m ➔ Hypotenuse c = √(3² + 4²) = √(9 + 16) = √25 = 5m
+• Perimeter walk: 3m + 4m = 7m
+• Linear shortcut fallacy: 7m girder overshoots by 2m! (7m > 5m)
+• Area tiles: 3² (9 gold) + 4² (16 cyan) = 5² (25 tiles on hypotenuse)
 
-Synopsis:
-In a mechanical fabrication studio, our protagonist tries to forge a curved metal archway using triangular modular gussets. Testing an Equilateral (60°-60°-60°), Scalene Acute (80°-70°-30°), and wide Flat Obtuse (135°-25°-20°), he detaches the corners and aligns them on a magnetic jig—only to discover that they snap into a rigid 180° flat straight line every time. A parallel transversal proof demonstrates why alternate interior angles form a line. In a stubborn final try, he presses an extreme needle triangle (150°-15°-15°) into the jig, triggering a mousetrap recoil that flips a rubber mallet onto his head with comedic squeak SFX. Realizing that all triangles sum to 180°, he proudly strikes an akimbo hero pose beside the golden master takeaway banner.
+QA AUDIT RESULTS:
+• 8/8 Automated Quality Tests Passed (100% Green)
+• Canonical Option C rig with 0.0px foot slip
+• High contrast slate/navy workshop theme (#121721 / #1F2633)
+• Synchronized Option A orchestral cartoon score
 
-Automated QA Score: 100/100 (PASSED)
-Summary: All verification suites passed.
-
-Permanent QA Endpoints:
-- Dashboard: https://kaganlove.github.io/math-mishaps-qa/
-- Video (MP4): https://kaganlove.github.io/math-mishaps-qa/latest.mp4
-- Storyboard: https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg
-- Motion Review: https://kaganlove.github.io/math-mishaps-qa/motion.jpg
-- Educational Review: https://kaganlove.github.io/math-mishaps-qa/education.jpg
-- Safe Zone Text Review: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
-- Comparison Sheet: https://kaganlove.github.io/math-mishaps-qa/comparison.jpg
-- Machine Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json
-- Scene Timeline: https://kaganlove.github.io/math-mishaps-qa/timeline.json
-- QA Report: https://kaganlove.github.io/math-mishaps-qa/qa-report.json
-- Health Check: https://kaganlove.github.io/math-mishaps-qa/health.txt
+PUBLIC REVIEW ENDPOINTS:
+• Dashboard: https://kaganlove.github.io/math-mishaps-qa/
+• Full Video: https://kaganlove.github.io/math-mishaps-qa/latest.mp4
+• Hero Frame: https://kaganlove.github.io/math-mishaps-qa/latest.jpg
+• Storyboard: https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg
+• Motion Sheet: https://kaganlove.github.io/math-mishaps-qa/motion.jpg
+• Education Sheet: https://kaganlove.github.io/math-mishaps-qa/education.jpg
+• Text Safe-Zones: https://kaganlove.github.io/math-mishaps-qa/text-review.jpg
+• Manifest: https://kaganlove.github.io/math-mishaps-qa/manifest.json

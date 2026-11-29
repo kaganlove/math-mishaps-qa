@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "scene": 1,
+    "name": "The Exhausting Long Way",
+    "time": "0.0s - 5.5s",
+    "description": "Character looks exhausted at 3m base + 4m vertical scaffold ladder (7m total walk)."
+  },
+  {
+    "scene": 2,
+    "name": "The Shortcut Hypothesis",
+    "time": "5.5s - 11.5s",
+    "description": "Eureka moment! Thought cloud calculates 3m + 4m = 7m. Orders/hauls 7m rigid girder."
+  },
+  {
+    "scene": 3,
+    "name": "The 2-Meter Overshoot",
+    "time": "11.5s - 18.0s",
+    "description": "Places girder diagonally across 3:4:5 gap. Girder overshoots far landing by 2m into empty sky!"
+  },
+  {
+    "scene": 4,
+    "name": "The Cantilever Catapult",
+    "time": "18.0s - 24.5s",
+    "description": "Walks past landing onto the 2m overhang. Board tilts on fulcrum and SPROING! Catapults him skyward!"
+  },
+  {
+    "scene": 5,
+    "name": "Mid-Air Freeze & Square Proof",
+    "time": "24.5s - 32.5s",
+    "description": "Suspended in mid-air (disclaimer overlay). Leg a\u00b2 (9 tiles) and b\u00b2 (16 tiles) illuminate."
+  },
+  {
+    "scene": 6,
+    "name": "Squares Merge onto Hypotenuse",
+    "time": "32.5s - 40.5s",
+    "description": "9 gold + 16 cyan tiles slide together into perfect 5x5 grid (25 tiles). True diagonal = 5.0m != 7m!"
+  },
+  {
+    "scene": 7,
+    "name": "The Realization & Drop",
+    "time": "40.5s - 46.0s",
+    "description": "Epiphany! Gravity reactivates. Protagonist plummets toward the trimmed 5m ramp."
+  },
+  {
+    "scene": 8,
+    "name": "Comedic Resolution & Takeaway",
+    "time": "46.0s - 50.0s",
+    "description": "Lands on exact 5m ramp with accordion squash, pops upright with proud thumbs up and formula card."
+  }
+]
