@@ -1,5 +1,5 @@
 ======================================================================
-MATH MISHAPS AUTOMATED QA REVIEW SUMMARY — EP025 v3
+MATH MISHAPS AUTOMATED QA REVIEW SUMMARY — EP025 v5
 ======================================================================
 
 Episode: EP025 — The 180° Triangle Trap (Comprehensive Revision 2: Geometry & Visual Polish)

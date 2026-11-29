@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
 Episode: EP025 — The 180° Triangle Trap (Comprehensive Revision 2: Geometry & Visual Polish)
-Revision: v3
+Revision: v5
 Standard: CCSS.MATH.CONTENT.8.G.A.5 (Grade 8)
-Render ID: ep025_v3_ebde56c97010
+Render ID: ep025_v5_1188ec9255e6
 Duration: 50.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-29T18:56:00.466927+00:00
+Timestamp UTC: 2026-11-29T19:13:17.186036+00:00
 Status: Active Verified Public
