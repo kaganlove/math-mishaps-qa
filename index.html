@@ -3,101 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Math Mishaps QA — EP026: The Hypotenuse Shortcut Trap</title>
+  <title>Math Mayhem QA Portal — Episode 026: The Pythagorean Shortcut Trap</title>
   <style>
     :root {
-      --bg: #0c1017;
-      --card-bg: #141b24;
-      --border: #222e3d;
-      --text: #f0f4f8;
-      --text-muted: #8b9bb0;
-      --accent: #ffd700;
-      --cyan: #38bdf8;
-      --emerald: #34d399;
+      --bg: #0b0f17;
+      --card-bg: #141a24;
+      --card-border: #232c3d;
+      --accent: #38bdf8;
+      --gold: #f59e0b;
+      --green: #10b981;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
     }
     body {
+      margin: 0;
+      padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      margin: 0;
-      padding: 0;
-      line-height: 1.5;
     }
-    .header {
-      background: var(--card-bg);
-      border-bottom: 1px solid var(--border);
-      padding: 1.5rem 2rem;
+    header {
+      background: #0f172a;
+      border-bottom: 1px solid var(--card-border);
+      padding: 1.25rem 2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
     }
-    .header h1 { margin: 0; font-size: 1.5rem; color: var(--accent); }
     .badge {
       display: inline-block;
-      padding: 0.25rem 0.75rem;
+      padding: 0.25rem 0.6rem;
       border-radius: 9999px;
-      font-size: 0.85rem;
-      font-weight: bold;
-      background: rgba(52, 211, 153, 0.2);
-      color: var(--emerald);
-      border: 1px solid var(--emerald);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
     }
-    .container { max-width: 1400px; margin: 0 auto; padding: 2rem; }
-    .grid-2 { display: grid; grid-template-columns: 420px 1fr; gap: 2rem; }
-    @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+    .badge-approved {
+      background: rgba(16, 185, 129, 0.2);
+      color: var(--green);
+      border: 1px solid var(--green);
+    }
+    .container {
+      max-width: 1400px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    @media (max-width: 900px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
     .card {
       background: var(--card-bg);
-      border: 1px solid var(--border);
+      border: 1px solid var(--card-border);
       border-radius: 12px;
       padding: 1.5rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
     .card-title {
-      font-size: 1.15rem;
-      font-weight: bold;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-top: 0;
       margin-bottom: 1rem;
-      color: var(--cyan);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.5rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
     .video-wrap {
-      width: 100%;
-      aspect-ratio: 9/16;
+      position: relative;
+      padding-top: 177.77%;
       background: #000;
       border-radius: 8px;
       overflow: hidden;
-      border: 1px solid var(--border);
     }
-    video { width: 100%; height: 100%; object-fit: contain; }
+    .video-wrap video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+    th, td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      font-size: 0.95rem;
+    }
+    th {
+      color: var(--text-muted);
+      width: 35%;
+    }
     .btn {
       display: inline-block;
-      padding: 0.65rem 1rem;
+      padding: 0.6rem 1.2rem;
       border-radius: 6px;
+      font-weight: 600;
       text-decoration: none;
-      font-weight: bold;
-      font-size: 0.9rem;
+      cursor: pointer;
       text-align: center;
     }
-    .btn-primary { background: var(--accent); color: #000; }
-    .btn-secondary { background: #222e3d; color: var(--text); }
-    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
-    .gallery-item img { width: 100%; border-radius: 6px; border: 1px solid var(--border); }
-    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    th, td { padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); text-align: left; }
-    th { color: var(--text-muted); }
-    code { background: #1a2332; padding: 0.15rem 0.4rem; border-radius: 4px; font-family: monospace; color: var(--accent); }
+    .btn-primary {
+      background: #0284c7;
+      color: #fff;
+    }
+    .btn-secondary {
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid var(--card-border);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .gallery-item img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--card-border);
+      transition: transform 0.2s;
+    }
+    .gallery-item img:hover {
+      transform: scale(1.02);
+      border-color: var(--accent);
+    }
   </style>
 </head>
 <body>
-  <header class="header">
+  <header>
     <div>
-      <h1>Math Mishaps QA — Episode 026</h1>
-      <div style="color:var(--text-muted); font-size:0.9rem;">The Hypotenuse Shortcut Trap • Revision 1 (Initial Release Preview)</div>
+      <h1 style="margin:0; font-size:1.4rem;">Math Mayhem QA Review Portal</h1>
+      <p style="margin:0.25rem 0 0; color:var(--text-muted); font-size:0.9rem;">Episode 026: The Pythagorean Shortcut Trap (a² + b² = c²)</p>
     </div>
     <div>
-      <span class="badge">PREVIEW READY (8/8 TESTS PASSED)</span>
+      <span class="badge badge-approved">VERDICT: APPROVED (Master)</span>
     </div>
   </header>
 
@@ -125,7 +174,7 @@
             <tr><th>Duration</th><td>50.0 seconds (1500 frames @ 30 FPS)</td></tr>
             <tr><th>Resolution</th><td>1080 × 1920 (Vertical 9:16)</td></tr>
             <tr><th>Audio</th><td>Option A Orchestral Cartoon (44.1kHz)</td></tr>
-            <tr><th>Rig</th><td>Option C Canonical Rig (0.0px slip)</td></tr>
+            <tr><th>Rig</th><td>Option C Canonical Rig (0.0px foot slip)</td></tr>
           </table>
         </div>
       </div>
@@ -160,9 +209,9 @@
         <div class="card">
           <div class="card-title">📐 Mathematical Proof & Comedic Structure</div>
           <p><strong>The Premise:</strong> To avoid walking 3m across and climbing a 4m scaffold (7m total), the protagonist places a 7m diagonal girder assuming <code>3 + 4 = 7m</code>.</p>
-          <p><strong>The Mishap:</strong> In Euclidean right-triangle geometry, <code>c = √(3² + 4²) = 5m</code>. The 7m girder extends 2 meters past the platform ledge into thin air! When the character steps on the overhang, it pivots like a springboard and catapults him into the sky.</p>
-          <p><strong>The Proof:</strong> Suspended in mid-air, 9 square tiles on leg a and 16 square tiles on leg b slide together and assemble into a perfect <code>5 × 5 = 25</code> square on the hypotenuse. The diagonal is 5m, not 7m!</p>
-          <p><strong>Resolution:</strong> The girder is flush-mounted to 5m, and our hero lands with a satisfying cartoon accordion squash, springing back up with an enthusiastic thumbs up.</p>
+          <p><strong>The Mishap:</strong> In Euclidean right-triangle geometry, <code>c = √(3² + 4²) = 5m</code>. The 7m girder extends 2 meters past the platform ledge into thin air! When the character steps on the overhang, it teeters and wobbles, prompting a panicked scramble back to solid ground.</p>
+          <p><strong>The Proof:</strong> In the centered instructional demonstration, 9 square tiles on leg a and 16 square tiles on leg b glide together and assemble into a perfect <code>5 × 5 = 25</code> square on the hypotenuse. The diagonal is 5m, not 7m!</p>
+          <p><strong>Resolution:</strong> The girder is trimmed to 5m, and our hero runs up smoothly to the platform, notices the scaffold ladder was right there, and thinks <em>"Worth it."</em></p>
         </div>
       </div>
     </div>

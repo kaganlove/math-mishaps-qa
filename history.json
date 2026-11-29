@@ -1,5 +1,16 @@
 [
   {
+    "timestamp": "2026-11-29T20:46:22.833868+00:00",
+    "episode": "EP026",
+    "title": "The Pythagorean Shortcut Trap",
+    "standard": "CCSS.MATH.CONTENT.8.G.B.6 & 8.G.B.7",
+    "duration_sec": 50.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "status": "APPROVED",
+    "verdict": "Production-Ready Master"
+  },
+  {
     "episode_code": "EP026",
     "revision": 1,
     "title": "The Hypotenuse Shortcut Trap",

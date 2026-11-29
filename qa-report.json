@@ -1,7 +1,7 @@
 {
   "test_suite": "tests/test_episode026_quality.py",
-  "total_checks": 8,
-  "checks_passed": 8,
+  "total_checks": 9,
+  "checks_passed": 9,
   "failed_checks": 0,
   "score": 100,
   "verdict": "APPROVED",
@@ -13,12 +13,12 @@
     },
     {
       "name": "3:4:5 Geometry & Pixel Aspect Ratio",
-      "result": "dx=510px (3m), dy=680px (4m), hyp=850px (5m), ratio 4:3",
+      "result": "dx=450px (3m), dy=600px (4m), hyp=750px (5m), ratio 4:3",
       "passed": true
     },
     {
       "name": "Cantilever Overshoot Exactness",
-      "result": "7m girder (1190px) overshoots 5m hypotenuse (850px) by 2m (340px)",
+      "result": "7m girder (1050px) overshoots 5m hypotenuse (750px) by 2m (300px)",
       "passed": true
     },
     {
@@ -27,13 +27,18 @@
       "passed": true
     },
     {
+      "name": "100% Geometric Screen Containment",
+      "result": "All 3 squares contained in X in [100, 980], Y in [580, 1380]",
+      "passed": true
+    },
+    {
       "name": "Thought Bubble Clearance & Contrast",
-      "result": "Clearance > 60px above hair, white cloud with dark ink text",
+      "result": "Single-contour cloud > 60px above hair, white fill, dark ink",
       "passed": true
     },
     {
       "name": "Option C Character Rig & Footing",
-      "result": "0.0px foot slip during grounded walking",
+      "result": "0.0px foot slip during ground stance, natural neutral arms",
       "passed": true
     },
     {

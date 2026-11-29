@@ -1,50 +1,50 @@
 [
   {
     "scene": 1,
-    "name": "The Exhausting Long Way",
-    "time": "0.0s - 5.5s",
-    "description": "Character looks exhausted at 3m base + 4m vertical scaffold ladder (7m total walk)."
+    "name": "The Challenge",
+    "time": "0.0s - 5.0s",
+    "description": "Protagonist faces a 3m horizontal floor distance and 4m elevated scaffolding tower."
   },
   {
     "scene": 2,
-    "name": "The Shortcut Hypothesis",
-    "time": "5.5s - 11.5s",
-    "description": "Eureka moment! Thought cloud calculates 3m + 4m = 7m. Orders/hauls 7m rigid girder."
+    "name": "The Walking Route",
+    "time": "5.0s - 10.0s",
+    "description": "Illuminates perimeter route: 3m ground + 4m ladder = 7m total walk. Thinks: 'I'll use a 7 m beam!'"
   },
   {
     "scene": 3,
-    "name": "The 2-Meter Overshoot",
-    "time": "11.5s - 18.0s",
-    "description": "Places girder diagonally across 3:4:5 gap. Girder overshoots far landing by 2m into empty sky!"
+    "name": "Girder Selection & Winch",
+    "time": "10.0s - 16.0s",
+    "description": "Pulls winch control lever. Motorized crane lowers 7m diagonal steel girder into place."
   },
   {
     "scene": 4,
-    "name": "The Cantilever Catapult",
-    "time": "18.0s - 24.5s",
-    "description": "Walks past landing onto the 2m overhang. Board tilts on fulcrum and SPROING! Catapults him skyward!"
+    "name": "The 2m Overshoot & Wobble",
+    "time": "16.0s - 22.0s",
+    "description": "Girder overshoots platform by 2 meters! Character steps onto overhang, beam wobbles, panics and scrambles back down safely."
   },
   {
     "scene": 5,
-    "name": "Mid-Air Freeze & Square Proof",
-    "time": "24.5s - 32.5s",
-    "description": "Suspended in mid-air (disclaimer overlay). Leg a\u00b2 (9 tiles) and b\u00b2 (16 tiles) illuminate."
+    "name": "Right-Triangle Model",
+    "time": "22.0s - 28.5s",
+    "description": "Centered instructional proof fades in (a=3m, b=4m, c=?m). Large top formula card: a\u00b2 + b\u00b2 = c\u00b2."
   },
   {
     "scene": 6,
-    "name": "Squares Merge onto Hypotenuse",
-    "time": "32.5s - 40.5s",
-    "description": "9 gold + 16 cyan tiles slide together into perfect 5x5 grid (25 tiles). True diagonal = 5.0m != 7m!"
+    "name": "Three Squares & Tile Migration",
+    "time": "28.5s - 38.0s",
+    "description": "9 gold tiles (3\u00b2) and 16 cyan tiles (4\u00b2) glide smoothly and lock into 25 hypotenuse cells (9 + 16 = 25m\u00b2). 100% screen contained!"
   },
   {
     "scene": 7,
-    "name": "The Realization & Drop",
-    "time": "40.5s - 46.0s",
-    "description": "Epiphany! Gravity reactivates. Protagonist plummets toward the trimmed 5m ramp."
+    "name": "Square Root Solution",
+    "time": "38.0s - 44.0s",
+    "description": "Progressive equation reveal: c = \u221a(25m\u00b2) = 5.0m (NOT 7.0m!)."
   },
   {
     "scene": 8,
-    "name": "Comedic Resolution & Takeaway",
-    "time": "46.0s - 50.0s",
-    "description": "Lands on exact 5m ramp with accordion squash, pops upright with proud thumbs up and formula card."
+    "name": "Physical Resolution & Payoff",
+    "time": "44.0s - 50.0s",
+    "description": "Girder trimmed to exact 5m ramp. Character jogs up to platform, celebrates, spots ladder, thinks 'Worth it.' Unobstructed top takeaway."
   }
 ]
