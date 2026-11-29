@@ -1,9 +1,9 @@
 OK: Math Mishaps Automated QA Portal is healthy
 Channel: Math Mishaps
-Episode: EP024 — The Circumference Challenge (Revision 2: Active Character Animation & Visual Polish)
-Revision: v2
-Standard: CCSS.MATH.CONTENT.7.G.4 (Grade 7)
-Render ID: ep024_v2_187731cc2918
+Episode: EP025 — The 180° Triangle Trap (Initial Master Preview)
+Revision: v1
+Standard: CCSS.MATH.CONTENT.8.G.A.5 (Grade 8)
+Render ID: ep025_v1_1fd0de7b6513
 Duration: 50.0s @ 30 fps (1080x1920)
-Timestamp UTC: 2026-11-29T02:58:00.146848+00:00
+Timestamp UTC: 2026-11-29T05:31:22.068578+00:00
 Status: Active Verified Public
