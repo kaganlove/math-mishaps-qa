@@ -1,34 +1,19 @@
 {
-  "test_suite": "tests/test_episode026_quality.py",
-  "total_checks": 9,
-  "checks_passed": 9,
+  "test_suite": "tests/test_episode027_quality.py",
+  "total_checks": 6,
+  "checks_passed": 6,
   "failed_checks": 0,
   "score": 100,
   "verdict": "APPROVED",
   "checks": [
     {
       "name": "SymPy Mathematical Verification",
-      "result": "a\u00b2 + b\u00b2 = c\u00b2 (3\u00b2 + 4\u00b2 = 25 -> sqrt(25) = 5 != 7)",
+      "result": "\u222b[0,h] \u03c0(ry/h)\u00b2 dy == (1/3)\u03c0r\u00b2h (Strict 1:3 volume ratio)",
       "passed": true
     },
     {
-      "name": "3:4:5 Geometry & Pixel Aspect Ratio",
-      "result": "dx=450px (3m), dy=600px (4m), hyp=750px (5m), ratio 4:3",
-      "passed": true
-    },
-    {
-      "name": "Cantilever Overshoot Exactness",
-      "result": "7m girder (1050px) overshoots 5m hypotenuse (750px) by 2m (300px)",
-      "passed": true
-    },
-    {
-      "name": "Square Tile Grid Conservation",
-      "result": "3\u00b2 (9) + 4\u00b2 (16) = 5\u00b2 (25 tiles)",
-      "passed": true
-    },
-    {
-      "name": "100% Geometric Screen Containment",
-      "result": "All 3 squares contained in X in [100, 980], Y in [580, 1380]",
+      "name": "Glassware Geometry & Containment",
+      "result": "All glassware and models contained in X in [80, 1000], Y in [450, 1500]",
       "passed": true
     },
     {

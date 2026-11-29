@@ -1,50 +1,50 @@
 [
   {
     "scene": 1,
-    "name": "The Challenge",
+    "name": "The Juice Counter",
     "time": "0.0s - 5.0s",
-    "description": "Protagonist faces a 3m horizontal floor distance and 4m elevated scaffolding tower."
+    "description": "Customer orders 1 large cylindrical smoothie cup (h=30cm, d=20cm)."
   },
   {
     "scene": 2,
-    "name": "The Walking Route",
+    "name": "The Substitution Trap",
     "time": "5.0s - 10.0s",
-    "description": "Illuminates perimeter route: 3m ground + 4m ladder = 7m total walk. Thinks: 'I'll use a 7 m beam!'"
+    "description": "Cylinder cups run out. Character spots cone with equal height and rim diameter. Thinks: 'Same height & width = same size!'"
   },
   {
     "scene": 3,
-    "name": "Girder Selection & Winch",
+    "name": "The Blender Pour & 2/3 Overflow",
     "time": "10.0s - 16.0s",
-    "description": "Pulls winch control lever. Motorized crane lowers 7m diagonal steel girder into place."
+    "description": "Pours full cylinder blender into 1 cone. Cone fills in 2s; remaining 2/3 floods the counter into an expanding red puddle!"
   },
   {
     "scene": 4,
-    "name": "The 2m Overshoot & Wobble",
+    "name": "The Reverse Test",
     "time": "16.0s - 22.0s",
-    "description": "Girder overshoots platform by 2 meters! Character steps onto overhang, beam wobbles, panics and scrambles back down safely."
+    "description": "Grabs empty cylinder, pours 1 full cone into it. Liquid only reaches bottom 1/3 mark (10cm)! Character scratches head in confusion."
   },
   {
     "scene": 5,
-    "name": "Right-Triangle Model",
+    "name": "Geometric Model & Cross-Section",
     "time": "22.0s - 28.5s",
-    "description": "Centered instructional proof fades in (a=3m, b=4m, c=?m). Large top formula card: a\u00b2 + b\u00b2 = c\u00b2."
+    "description": "Workshop dims. Side-by-side transparent cross-sections reveal linear taper losing 2/3 volume. Step 1: V_cylinder = \u03c0 r\u00b2 h."
   },
   {
     "scene": 6,
-    "name": "Three Squares & Tile Migration",
+    "name": "The 3-Cone Pour Test",
     "time": "28.5s - 38.0s",
-    "description": "9 gold tiles (3\u00b2) and 16 cyan tiles (4\u00b2) glide smoothly and lock into 25 hypotenuse cells (9 + 16 = 25m\u00b2). 100% screen contained!"
+    "description": "3 colored cones (Blue, Gold, Green) pour sequentially into cylinder (1/3, 2/3, 3/3), reaching 100% flush rim. Step 2: V_cone = \u2153 \u03c0 r\u00b2 h."
   },
   {
     "scene": 7,
-    "name": "Square Root Solution",
+    "name": "Formula Derivation Reveal",
     "time": "38.0s - 44.0s",
-    "description": "Progressive equation reveal: c = \u221a(25m\u00b2) = 5.0m (NOT 7.0m!)."
+    "description": "Large readable equation reveal: V_cone = \u2153 \u03c0 r\u00b2 h = \u2153 V_cylinder. Ascending fanfare chime."
   },
   {
     "scene": 8,
     "name": "Physical Resolution & Payoff",
     "time": "44.0s - 50.0s",
-    "description": "Girder trimmed to exact 5m ramp. Character jogs up to platform, celebrates, spots ladder, thinks 'Worth it.' Unobstructed top takeaway."
+    "description": "Customer served 3 stacked cones on wooden tray with 3 straws. Customer sips all 3 at once happily. Golden takeaway banner."
   }
 ]

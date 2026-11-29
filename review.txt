@@ -1,37 +1,30 @@
 MATH MAYHEM — PRODUCTION QA REVIEW REPORT
-EPISODE 026: THE PYTHAGOREAN SHORTCUT TRAP
-Standard: CCSS.MATH.CONTENT.8.G.B.6 & 8.G.B.7 (The Pythagorean Theorem: a² + b² = c²)
-Date: 2026-11-29 20:46:22 UTC
-Status: APPROVED (Master Release Candidate)
+EPISODE 027: THE 1/3 CONE VOLUME OVERFLOW
+Standard: CCSS.MATH.CONTENT.8.G.C.9 (Volume of Cones & Cylinders: V_cone = 1/3 * pi * r² * h)
+Date: 2026-11-29 21:25:26 UTC
+Status: APPROVED (Preview Release)
 
 ================================================================================
 EXECUTIVE SUMMARY
 ================================================================================
-Episode 026 introduces the Pythagorean Theorem through a grounded, comedic construction premise:
-To avoid walking a 3-meter horizontal floor and climbing a 4-meter scaffold ladder (7 meters total),
-the protagonist attempts to install a direct diagonal shortcut girder.
+Episode 027 explores the fundamental geometric relationship between cones and cylinders:
+A cone with the same base radius r and height h holds strictly ONE-THIRD the volume of the cylinder.
 
-Assuming the diagonal equals the sum of the legs (3m + 4m = 7m), he orders and installs a 7m steel beam.
-However, because Euclidean right-triangle distance satisfies c = √(a² + b²) = √(3² + 4²) = 5.0m,
-the 7-meter beam overshoots the elevated platform by exactly 2 meters!
+The protagonist operates a smoothie counter. Running out of cylindrical cups, he spots cone cups of
+identical height (30cm) and rim diameter (20cm), assuming they hold the same volume. Pouring a full
+cylinder blender into one cone causes an instant 2/3 overflow flood!
 
-When testing the beam, he steps onto the 2m overhang; the girder teeters and wobbles, prompting a panicked
-scramble back to solid ground. In the centered mathematical model, 9 gold unit tiles (3²) and 16 cyan unit
-tiles (4²) glide seamlessly into the 25 cells of the hypotenuse square, proving that c² = 25m² and c = 5.0m!
-
-Returning to the workshop, the girder is trimmed to an exact 5.0m ramp. The character jogs up smoothly to
-celebrate on the platform, notices the scaffold ladder was right there the whole time, and thinks "Worth it."
+In the centered geometric model, the cross-sections demonstrate that a cone tapers linearly to an apex,
+losing 2/3 of its volume. A 3-cone pouring demonstration shows that exactly 3 full cones (Blue, Gold, Green)
+fill 1 cylinder to 100% flush. The episode resolves with the customer happily served 3 stacked cone cups
+on a wooden tray with 3 straws.
 
 ================================================================================
 PEDAGOGICAL & KINEMATIC INVARIANTS
 ================================================================================
-1. 100% Screen Containment: Right triangle and all 3 exterior squares (9 + 16 = 25) fit strictly within
-   X in [100, 980] and Y in [580, 1380], providing >100px margins and complete clearance for top headers.
-2. Natural Neutral Stance: Character stands upright with arms relaxed alongside thighs/hips, feet firmly
-   planted at 0.0px slip, eliminating legacy hands-on-hips idle posture.
-3. High-Contrast Illumination: Localized radial soft light (#3D4B5C) behind character provides sharp
-   visibility for charcoal limbs against slate background across 1080p, 540p, and 360p displays.
-4. Single-Contour Thought Cloud: 7-lobe smooth Bézier cloud with white fill and dark border, strictly
-   avoiding internal seam lines or character head occlusion.
-5. Unobstructed Top Takeaway: Golden theorem banner is positioned at y in [120, 360] in the top safe zone,
-   completely unobstructed by the character standing at y=820 on the scaffold platform.
+1. 100% Screen Containment: All glassware and demonstration models fit strictly within safe vertical boundaries.
+2. High-Contrast Illumination: Localized radial soft light (#3D4B5C) behind character provides sharp visibility
+   for charcoal limbs against slate background across all screen sizes.
+3. Single-Contour Thought Cloud: 7-lobe smooth Bézier cloud with white fill and dark border, strictly avoiding
+   internal seam lines or character head occlusion.
+4. Large 120px Readable Typography: Progressive derivation card displays V_cyl = pi r² h -> V_cone = 1/3 pi r² h.
