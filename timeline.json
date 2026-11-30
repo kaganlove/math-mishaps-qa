@@ -1,50 +1,42 @@
 [
   {
     "scene": 1,
-    "name": "The Juice Counter",
-    "time": "0.0s - 5.0s",
-    "description": "Customer orders 1 large cylindrical smoothie cup (h=30cm, d=20cm)."
+    "name": "The Coordinate Delivery Map",
+    "time": "0.0s - 5.0s"
   },
   {
     "scene": 2,
-    "name": "The Substitution Trap",
-    "time": "5.0s - 10.0s",
-    "description": "Cylinder cups run out. Character spots cone with equal height and rim diameter. Thinks: 'Same height & width = same size!'"
+    "name": "The 7-Block Street Count",
+    "time": "5.0s - 10.0s"
   },
   {
     "scene": 3,
-    "name": "The Blender Pour & 2/3 Overflow",
-    "time": "10.0s - 16.0s",
-    "description": "Pours full cylinder blender into 1 cone. Cone fills in 2s; remaining 2/3 floods the counter into an expanding red puddle!"
+    "name": "Dialing 7.0 Blocks Boost",
+    "time": "10.0s - 16.0s"
   },
   {
     "scene": 4,
-    "name": "The Reverse Test",
-    "time": "16.0s - 22.0s",
-    "description": "Grabs empty cylinder, pours 1 full cone into it. Liquid only reaches bottom 1/3 mark (10cm)! Character scratches head in confusion."
+    "name": "The 2-Block Overshoot Crash",
+    "time": "16.0s - 22.0s"
   },
   {
     "scene": 5,
-    "name": "Geometric Model & Cross-Section",
-    "time": "22.0s - 28.5s",
-    "description": "Workshop dims. Side-by-side transparent cross-sections reveal linear taper losing 2/3 volume. Step 1: V_cylinder = \u03c0 r\u00b2 h."
+    "name": "Coordinate Difference Triangle",
+    "time": "22.0s - 28.5s"
   },
   {
     "scene": 6,
-    "name": "The 3-Cone Pour Test",
-    "time": "28.5s - 38.0s",
-    "description": "3 colored cones (Blue, Gold, Green) pour sequentially into cylinder (1/3, 2/3, 3/3), reaching 100% flush rim. Step 2: V_cone = \u2153 \u03c0 r\u00b2 h."
+    "name": "Squaring Coordinate Differences",
+    "time": "28.5s - 38.0s"
   },
   {
     "scene": 7,
-    "name": "Formula Derivation Reveal",
-    "time": "38.0s - 44.0s",
-    "description": "Large readable equation reveal: V_cone = \u2153 \u03c0 r\u00b2 h = \u2153 V_cylinder. Ascending fanfare chime."
+    "name": "Exact Solution d = 5.0 Blocks",
+    "time": "38.0s - 44.0s"
   },
   {
     "scene": 8,
-    "name": "Physical Resolution & Payoff",
-    "time": "44.0s - 50.0s",
-    "description": "Customer served 3 stacked cones on wooden tray with 3 straws. Customer sips all 3 at once happily. Golden takeaway banner."
+    "name": "Calibrated 5-Block Delivery Payoff",
+    "time": "44.0s - 50.0s"
   }
 ]

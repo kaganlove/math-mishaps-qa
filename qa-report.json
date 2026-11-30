@@ -1,40 +1,8 @@
 {
-  "test_suite": "tests/test_episode027_quality.py",
+  "test_suite": "tests/test_episode028_quality.py",
   "total_checks": 6,
   "checks_passed": 6,
   "failed_checks": 0,
   "score": 100,
-  "verdict": "APPROVED",
-  "checks": [
-    {
-      "name": "SymPy Mathematical Verification",
-      "result": "\u222b[0,h] \u03c0(ry/h)\u00b2 dy == (1/3)\u03c0r\u00b2h (Strict 1:3 volume ratio)",
-      "passed": true
-    },
-    {
-      "name": "Glassware Geometry & Containment",
-      "result": "All glassware and models contained in X in [80, 1000], Y in [450, 1500]",
-      "passed": true
-    },
-    {
-      "name": "Thought Bubble Clearance & Contrast",
-      "result": "Single-contour cloud > 60px above hair, white fill, dark ink",
-      "passed": true
-    },
-    {
-      "name": "Option C Character Rig & Footing",
-      "result": "0.0px foot slip during ground stance, natural neutral arms",
-      "passed": true
-    },
-    {
-      "name": "All 8 Scenes Progression",
-      "result": "All 8 narrative scenes traversed across 1500 frames",
-      "passed": true
-    },
-    {
-      "name": "Option A Synchronized Audio Score",
-      "result": "50.00s exact alignment at 44.1kHz (4,410,044 bytes)",
-      "passed": true
-    }
-  ]
+  "verdict": "PREVIEW_READY"
 }

@@ -3,216 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Math Mayhem QA Portal — Episode 027: The 1/3 Cone Volume Overflow</title>
+  <title>Math Mayhem QA Portal — Episode 028: The Coordinate Grid Delivery Trap</title>
   <style>
-    :root {
-      --bg: #0b0f17;
-      --card-bg: #141a24;
-      --card-border: #232c3d;
-      --accent: #38bdf8;
-      --gold: #f59e0b;
-      --green: #10b981;
-      --text: #f1f5f9;
-      --text-muted: #94a3b8;
-    }
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-    }
-    header {
-      background: #0f172a;
-      border-bottom: 1px solid var(--card-border);
-      padding: 1.25rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-    .badge {
-      display: inline-block;
-      padding: 0.25rem 0.6rem;
-      border-radius: 9999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-    .badge-approved {
-      background: rgba(16, 185, 129, 0.2);
-      color: var(--green);
-      border: 1px solid var(--green);
-    }
-    .container {
-      max-width: 1400px;
-      margin: 2rem auto;
-      padding: 0 1.5rem;
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-    @media (max-width: 900px) {
-      .grid-2 { grid-template-columns: 1fr; }
-    }
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      margin-bottom: 1.5rem;
-    }
-    .card-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin-top: 0;
-      margin-bottom: 1rem;
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .video-wrap {
-      position: relative;
-      padding-top: 177.77%;
-      background: #000;
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    .video-wrap video {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 0.5rem;
-    }
-    th, td {
-      padding: 0.75rem 1rem;
-      text-align: left;
-      border-bottom: 1px solid var(--card-border);
-      font-size: 0.95rem;
-    }
-    th {
-      color: var(--text-muted);
-      width: 35%;
-    }
-    .btn {
-      display: inline-block;
-      padding: 0.6rem 1.2rem;
-      border-radius: 6px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      text-align: center;
-    }
-    .btn-primary {
-      background: #0284c7;
-      color: #fff;
-    }
-    .btn-secondary {
-      background: #1e293b;
-      color: #cbd5e1;
-      border: 1px solid var(--card-border);
-    }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-    }
-    .gallery-item img {
-      width: 100%;
-      border-radius: 6px;
-      border: 1px solid var(--card-border);
-      transition: transform 0.2s;
-    }
-    .gallery-item img:hover {
-      transform: scale(1.02);
-      border-color: var(--accent);
-    }
+    body { margin:0; font-family:Segoe UI,Roboto,Arial,sans-serif; background:#0b0f17; color:#f1f5f9; }
+    header { background:#0f172a; border-bottom:1px solid #232c3d; padding:1.2rem 2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .badge { padding:.3rem .75rem; border-radius:999px; background:rgba(56,189,248,.18); color:#38bdf8; border:1px solid #38bdf8; font-weight:700; font-size:.82rem; }
+    .container { max-width:1320px; margin:1.8rem auto; padding:0 1.5rem; display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    @media(max-width:900px){ .container { grid-template-columns:1fr; } }
+    .card { background:#141a24; border:1px solid #232c3d; border-radius:12px; padding:1.4rem; margin-bottom:1.2rem; }
+    .card h2 { margin:0 0 1rem; font-size:1.15rem; color:#fbbf24; }
+    video { width:100%; aspect-ratio:9/16; background:#000; border-radius:8px; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; }
+    .gallery img { width:100%; border-radius:6px; border:1px solid #232c3d; }
+    a { color:#38bdf8; }
   </style>
 </head>
 <body>
   <header>
     <div>
-      <h1 style="margin:0; font-size:1.4rem;">Math Mayhem QA Review Portal</h1>
-      <p style="margin:0.25rem 0 0; color:var(--text-muted); font-size:0.9rem;">Episode 027: The 1/3 Cone Volume Overflow (V = ⅓ π r² h)</p>
+      <h1 style="margin:0;font-size:1.35rem;">Math Mayhem QA Review Portal</h1>
+      <p style="margin:.25rem 0 0;color:#94a3b8;">Episode 028: The Coordinate Grid Delivery Trap — CCSS 8.G.B.8</p>
+    </div>
+    <span class="badge">PREVIEW READY FOR OWNER REVIEW</span>
+  </header>
+  <main class="container">
+    <div>
+      <div class="card">
+        <h2>Latest Episode Preview (50.0s)</h2>
+        <video controls playsinline poster="latest.jpg?v=1796080644" src="latest.mp4?v=1796080644"></video>
+        <p><a href="latest.mp4?v=1796080644" download>Download 1080x1920 MP4</a> &middot; <a href="manifest.json?v=1796080644">JSON Manifest</a></p>
+      </div>
     </div>
     <div>
-      <span class="badge badge-approved">VERDICT: APPROVED (Preview)</span>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="grid-2">
-      <div>
-        <div class="card">
-          <div class="card-title">🎬 Latest Episode Preview Video (50.0s)</div>
-          <div class="video-wrap">
-            <video controls poster="latest.jpg" playsinline preload="metadata">
-              <source src="latest.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div style="display:flex; gap:0.5rem; margin-top:1rem;">
-            <a href="latest.mp4" class="btn btn-primary" download style="flex:1;">⬇ Download MP4</a>
-            <a href="manifest.json" target="_blank" class="btn btn-secondary">JSON Manifest</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-title">📋 Episode Metadata</div>
-          <table>
-            <tr><th>Standard</th><td><code>CCSS.MATH.CONTENT.8.G.C.9</code></td></tr>
-            <tr><th>Topic</th><td>Volume of Cones & Cylinders (V = ⅓ π r² h)</td></tr>
-            <tr><th>Duration</th><td>50.0 seconds (1500 frames @ 30 FPS)</td></tr>
-            <tr><th>Resolution</th><td>1080 × 1920 (Vertical 9:16)</td></tr>
-            <tr><th>Audio</th><td>Option A Orchestral Cartoon (44.1kHz)</td></tr>
-            <tr><th>Rig</th><td>Option C Canonical Rig (0.0px foot slip)</td></tr>
-          </table>
+      <div class="card">
+        <h2>Inspection Contact Sheets</h2>
+        <div class="gallery">
+          <div><a href="storyboard.jpg?v=1796080644" target="_blank"><img src="storyboard.jpg?v=1796080644" alt="Storyboard"></a><div>24-Frame Storyboard</div></div>
+          <div><a href="education.jpg?v=1796080644" target="_blank"><img src="education.jpg?v=1796080644" alt="Education"></a><div>6-Panel Pedagogical Flow</div></div>
+          <div><a href="motion.jpg?v=1796080644" target="_blank"><img src="motion.jpg?v=1796080644" alt="Motion"></a><div>Action Bursts</div></div>
+          <div><a href="comparison.jpg?v=1796080644" target="_blank"><img src="comparison.jpg?v=1796080644" alt="Comparison"></a><div>EP027 vs EP028</div></div>
         </div>
       </div>
-
-      <div>
-        <div class="card">
-          <div class="card-title">🖼️ Inspection Contact Sheets</div>
-          <div class="gallery-grid">
-            <div class="gallery-item">
-              <a href="storyboard.jpg" target="_blank"><img src="storyboard.jpg" alt="Storyboard"></a>
-              <div style="margin-top:0.4rem; font-size:0.85rem; font-weight:bold;">24-Frame Storyboard</div>
-            </div>
-            <div class="gallery-item">
-              <a href="motion.jpg" target="_blank"><img src="motion.jpg" alt="Motion Burst"></a>
-              <div style="margin-top:0.4rem; font-size:0.85rem; font-weight:bold;">Kinematic Action Bursts</div>
-            </div>
-            <div class="gallery-item">
-              <a href="education.jpg" target="_blank"><img src="education.jpg" alt="Pedagogical Progression"></a>
-              <div style="margin-top:0.4rem; font-size:0.85rem; font-weight:bold;">Pedagogical 6-Panel Flow</div>
-            </div>
-            <div class="gallery-item">
-              <a href="text-review.jpg" target="_blank"><img src="text-review.jpg" alt="Text & Safe Zones"></a>
-              <div style="margin-top:0.4rem; font-size:0.85rem; font-weight:bold;">Safe-Zone Readability</div>
-            </div>
-            <div class="gallery-item">
-              <a href="comparison.jpg" target="_blank"><img src="comparison.jpg" alt="Revision Diff"></a>
-              <div style="margin-top:0.4rem; font-size:0.85rem; font-weight:bold;">EP026 vs EP027 Diff</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-title">📐 Mathematical Proof & Comedic Structure</div>
-          <p><strong>The Premise:</strong> Running out of cylindrical smoothie cups, the protagonist substitutes a cone cup with the exact same height (30cm) and rim diameter (20cm), assuming they hold equal volume.</p>
-          <p><strong>The Mishap:</strong> In three-dimensional Euclidean geometry, <code>V_cone = ⅓ π r² h</code> while <code>V_cylinder = π r² h</code>. Pouring a full cylinder blender into the cone causes an instant 2/3 overflow flood onto the counter!</p>
-          <p><strong>The Proof:</strong> In the centered geometric demonstration, 3 colorful cone cups (Blue, Gold, Green) pour sequentially into 1 cylinder, filling it to 1/3, 2/3, and exactly 3/3 (100% flush rim). Exactly 3 cones fill 1 cylinder!</p>
-          <p><strong>Resolution:</strong> One full cylinder smoothie batch serves three distinct customers on a walnut flight board—each happily sipping their own colorful cone smoothie!</p>
-        </div>
+      <div class="card">
+        <h2>Mathematical Premise & Payoff</h2>
+        <p><strong>Premise:</strong> From Bakery Launch <code>(1, 1)</code> to Customer Table <code>(5, 4)</code> is 4 blocks East + 3 blocks North = 7 street blocks.</p>
+        <p><strong>Mishap:</strong> Dialing 7.0 blocks of boost for a straight diagonal launches the cake rover +2 blocks past <code>(5, 4)</code> right into the plaza hedge!</p>
+        <p><strong>Proof & Payoff:</strong> Constructing <code>Δx = 5 - 1 = 4</code> and <code>Δy = 4 - 1 = 3</code> proves <code>d = √(4² + 3²) = √25 = 5.0</code> blocks. Recalibrated to 5.0, the rover stops right on <code>(5, 4)</code>!</p>
       </div>
     </div>
   </main>

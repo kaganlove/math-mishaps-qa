@@ -1,32 +1,13 @@
 {
   "series": "Math Mayhem",
-  "episode_code": "EP027",
-  "title": "The 1/3 Cone Volume Overflow",
-  "standard": "CCSS.MATH.CONTENT.8.G.C.9",
-  "concept": "Volume of Cones & Cylinders (V_cone = 1/3 * pi * r\u00b2 * h)",
+  "episode_code": "EP028",
+  "title": "The Coordinate Grid Delivery Trap",
+  "standard": "CCSS.MATH.CONTENT.8.G.B.8",
+  "concept": "Coordinate Distance Formula: d = sqrt((x2 - x1)^2 + (y2 - y1)^2)",
   "duration_seconds": 50.0,
   "frame_count": 1500,
   "fps": 30,
-  "resolution": {
-    "width": 1080,
-    "height": 1920,
-    "aspect_ratio": "9:16"
-  },
-  "sha256": "ffe949a4aeab09744f88fa90a970fb1ebeae3185c2a91ca950889f289087f790",
-  "published_at": "2026-11-30T22:42:20.583013+00:00",
-  "portal_url": "https://kaganlove.github.io/math-mishaps-qa",
-  "endpoints": {
-    "video": "https://kaganlove.github.io/math-mishaps-qa/latest.mp4",
-    "hero_image": "https://kaganlove.github.io/math-mishaps-qa/latest.jpg",
-    "storyboard": "https://kaganlove.github.io/math-mishaps-qa/storyboard.jpg",
-    "motion": "https://kaganlove.github.io/math-mishaps-qa/motion.jpg",
-    "education": "https://kaganlove.github.io/math-mishaps-qa/education.jpg",
-    "text_review": "https://kaganlove.github.io/math-mishaps-qa/text-review.jpg",
-    "comparison": "https://kaganlove.github.io/math-mishaps-qa/comparison.jpg",
-    "manifest": "https://kaganlove.github.io/math-mishaps-qa/manifest.json",
-    "timeline": "https://kaganlove.github.io/math-mishaps-qa/timeline.json",
-    "qa_report": "https://kaganlove.github.io/math-mishaps-qa/qa-report.json",
-    "review": "https://kaganlove.github.io/math-mishaps-qa/review.txt",
-    "health": "https://kaganlove.github.io/math-mishaps-qa/health.txt"
-  }
+  "sha256": "dda83b3ad1b4cc25811be161fa40bb02bb8578d286f5010725fca68595867ce6",
+  "published_at": "2026-11-30T23:17:24.445496+00:00",
+  "portal_url": "https://kaganlove.github.io/math-mishaps-qa"
 }
