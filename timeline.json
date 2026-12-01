@@ -2,71 +2,71 @@
   {
     "scene": 1,
     "shot": "A/B",
-    "name": "The Two 12-Day Payout Plans",
+    "name": "The Two-Dice Game Show Challenge",
     "time": "0.0s - 5.2s",
-    "math": "L(d)=100d vs E(d)=2^d (Day 1: $100 vs $2)"
+    "math": "Pick 2 sums (11 or 12) vs 1 sum (7) on two 6-sided dice"
   },
   {
     "scene": 2,
     "shot": "C",
-    "name": "Early-Days Illusion",
+    "name": "Label-Counting Trap",
     "time": "5.2s - 9.0s",
-    "math": "Day 3: $300 vs $8"
+    "math": "Mistake: counting 2 numbers > 1 number instead of ordered pairs"
   },
   {
     "scene": 3,
     "shot": "C",
-    "name": "Locking In +$100/Day",
+    "name": "Locking In '11 or 12'",
     "time": "9.0s - 13.0s",
-    "math": "Picks Linear L(d)=100d"
+    "math": "Bets on 11 or 12"
   },
   {
     "scene": 4,
     "shot": "D",
-    "name": "Days 4-9: Doubling Wakes Up",
+    "name": "Rolls 1 & 2 Hit 7!",
     "time": "13.0s - 18.6s",
-    "math": "Day 9: $900 vs $512"
+    "math": "(3,4)=7 and (5,2)=7"
   },
   {
     "scene": 5,
     "shot": "E",
-    "name": "Day 10 Crossover & Day 12 Shock",
+    "name": "Rolls 3 & 4 Hit 7 Too!",
     "time": "18.6s - 24.0s",
-    "math": "Day 10: $1,024 > $1,000; Day 12: $4,096 vs $1,200!"
+    "math": "(1,6)=7 and (6,1)=7 \u2014 4 different pairs already!"
   },
   {
     "scene": 6,
     "shot": "F",
-    "name": "Table & Growth Curve Proof",
+    "name": "6x6 = 36 Sample Space Grid",
     "time": "24.0s - 34.4s",
-    "math": "Constant +100 line vs Constant \u00d72 J-curve"
+    "math": "7 has 6 diagonal pairs (6/36); 11 or 12 has only 3 corner pairs (3/36)"
   },
   {
     "scene": 7,
     "shot": "G",
-    "name": "Final 4 Doublings",
+    "name": "Outcome Pyramid & 2x Probability",
     "time": "34.4s - 38.8s",
-    "math": "$512 -> $1,024 -> $2,048 -> $4,096"
+    "math": "P(7) = 6/36 = 1/6 = 2 * P(11 or 12)"
   },
   {
     "scene": 8,
     "shot": "H",
-    "name": "Round 2 Picks Exponential!",
+    "name": "Bonus Round Picks 7!",
     "time": "38.8s - 45.6s",
-    "math": "2^12 = $4,096"
+    "math": "Rolls (2,5)=7!"
   },
   {
     "scene": 9,
     "shot": "I",
-    "name": "$4,096 Payout Victory",
+    "name": "Gold Trophy Victory",
     "time": "45.6s - 49.0s",
-    "math": "+$2,896 more than Linear!"
+    "math": "6/36 = 16.7% beats 3/36 = 8.3%"
   },
   {
     "scene": 10,
     "shot": "A",
-    "name": "30-Day Contract Joke & Takeaway",
+    "name": "Impossible 'Sum = 1' Gag & Takeaway",
     "time": "49.0s - 52.5s",
-    "math": "2^12 = $4,096 > 100\u00d712 = $1,200"
+    "math": "P(1) = 0/36; minimum sum is 1+1 = 2"
   }
 ]

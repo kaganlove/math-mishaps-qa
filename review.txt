@@ -1,3 +1,3 @@
-EPISODE 032: THE DOUBLING WAGE TRAP — LINEAR VS. EXPONENTIAL GROWTH (CCSS F-LE.1 & F-LE.3)
-Commit: 83e1f22 | Rendered: 2026-12-01T16:41:27.959935+00:00 | Duration: 52.5s (1575 frames) | SHA256: b2571cfc020aca1b9d35cb6b0b8f06bee997c7496a0b74a2ec37861cb868fe70
-- Compares Linear L(d)=100d (+$100/day -> $1,200 at d=12) against Exponential E(d)=2^d ($1 doubled daily -> $1,024 at d=10, $4,096 at d=12).
+EPISODE 033: THE TWO-DICE JACKPOT TRAP — 6×6 SAMPLE SPACE (CCSS 7.SP.8a & 7.SP.8b)
+Commit: 83e1f22 | Rendered: 2026-12-01T20:30:04.476049+00:00 | Duration: 52.5s (1575 frames) | SHA256: abd9673bb498dff201bc1da7babe98dd28b2fcb72e0bee57cea9ce85af473fb0
+- Retro TV Game Show Stage: Compares picking 2 sums (11 or 12 -> 3/36 = 1/12) vs 1 sum (7 -> 6/36 = 1/6) across all 36 (Red, Blue) dice outcomes.
