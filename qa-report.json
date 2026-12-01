@@ -1,15 +1,15 @@
 {
   "episode_id": "EP031",
-  "revision_id": "EP031-r1",
+  "revision_id": "EP031-r2",
   "standards": [
     "CCSS.MATH.CONTENT.6.RP.A.2 (6.RP.2)",
     "CCSS.MATH.CONTENT.6.RP.A.3b (6.RP.3b)"
   ],
   "source_commit": "83e1f22",
-  "render_timestamp": "2026-12-01T06:30:01.305696+00:00",
-  "duration_seconds": 52.0,
-  "frame_count": 1560,
-  "video_sha256": "8875f374385cc77d9eb88be1410d753b07b2261e3e2445d5f3c0ee69556c23cc",
+  "render_timestamp": "2026-12-01T14:58:33.465216+00:00",
+  "duration_seconds": 52.5,
+  "frame_count": 1575,
+  "video_sha256": "6fdadaf832b26915d6ce6f4f307fd291f8c375608a4cb062b6017a5fb5be7e55",
   "test_suite": "tests/test_episode031_quality.py",
   "total_checks": 5,
   "checks_passed": 5,
