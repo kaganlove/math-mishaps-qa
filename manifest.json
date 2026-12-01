@@ -1,13 +1,13 @@
 {
   "series": "Math Mayhem",
-  "episode_code": "EP028",
-  "title": "The Coordinate Grid Delivery Trap",
-  "standard": "CCSS.MATH.CONTENT.8.G.B.8",
-  "concept": "Coordinate Distance Formula: d = sqrt((x2 - x1)^2 + (y2 - y1)^2)",
+  "episode_code": "EP029",
+  "title": "The Archimedes Sphere-in-Cylinder Crunch",
+  "standard": "CCSS.MATH.CONTENT.HSG-GMD.A.3 (G-GMD.3)",
+  "concept": "Archimedes 1:2:3 Volume Invariant: V_sphere = 4/3 pi r^3 = 2/3 V_cylinder",
   "duration_seconds": 50.0,
   "frame_count": 1500,
   "fps": 30,
-  "sha256": "dda83b3ad1b4cc25811be161fa40bb02bb8578d286f5010725fca68595867ce6",
-  "published_at": "2026-11-30T23:17:24.445496+00:00",
+  "sha256": "2375f277f5a3f4c7c7250e07b4764637f388ebebf4da3c30d28ed5875abbb449",
+  "published_at": "2026-12-01T00:22:35.723707+00:00",
   "portal_url": "https://kaganlove.github.io/math-mishaps-qa"
 }

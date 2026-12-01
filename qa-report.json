@@ -1,5 +1,5 @@
 {
-  "test_suite": "tests/test_episode028_quality.py",
+  "test_suite": "tests/test_episode029_quality.py",
   "total_checks": 6,
   "checks_passed": 6,
   "failed_checks": 0,

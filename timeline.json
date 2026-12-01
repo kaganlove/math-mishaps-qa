@@ -1,42 +1,42 @@
 [
   {
     "scene": 1,
-    "name": "The Coordinate Delivery Map",
+    "name": "The Snug Sphere Shipping Tube",
     "time": "0.0s - 5.0s"
   },
   {
     "scene": 2,
-    "name": "The 7-Block Street Count",
+    "name": "Tangent Points Misconception",
     "time": "5.0s - 10.0s"
   },
   {
     "scene": 3,
-    "name": "Dialing 7.0 Blocks Boost",
+    "name": "The 1/3 Water Pour Surprise",
     "time": "10.0s - 16.0s"
   },
   {
     "scene": 4,
-    "name": "The 2-Block Overshoot Crash",
+    "name": "Hoisting Sphere Reveals 1/3 Left",
     "time": "16.0s - 22.0s"
   },
   {
     "scene": 5,
-    "name": "Coordinate Difference Triangle",
+    "name": "Archimedes' Side-by-Side Trio",
     "time": "22.0s - 28.5s"
   },
   {
     "scene": 6,
-    "name": "Squaring Coordinate Differences",
+    "name": "Sphere + Cone Fill Cylinder",
     "time": "28.5s - 38.0s"
   },
   {
     "scene": 7,
-    "name": "Exact Solution d = 5.0 Blocks",
+    "name": "Archimedes' 1 : 2 : 3 Ratio Law",
     "time": "38.0s - 44.0s"
   },
   {
     "scene": 8,
-    "name": "Calibrated 5-Block Delivery Payoff",
+    "name": "1/3 Foam Packing Payoff",
     "time": "44.0s - 50.0s"
   }
 ]
