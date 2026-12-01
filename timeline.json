@@ -1,42 +1,72 @@
 [
   {
     "scene": 1,
-    "name": "The Secret 2 : 5 Recipe",
-    "time": "0.0s - 5.0s"
+    "shot": "A/B",
+    "name": "Original Recipe & Physical Hook",
+    "time": "0.0s - 5.5s",
+    "math": "2 lemons : 5 cups of water -> 2 : 5"
   },
   {
     "scene": 2,
-    "name": "The +6 Additive Trap",
-    "time": "5.0s - 10.0s"
+    "shot": "C",
+    "name": "Larger Customer Order",
+    "time": "5.5s - 9.2s",
+    "math": "8 LEMONS (2 -> 8)"
   },
   {
     "scene": 3,
-    "name": "Mixing Wrong 8 : 11 Batch",
-    "time": "10.0s - 16.0s"
+    "shot": "C",
+    "name": "Additive Reasoning Mistake",
+    "time": "9.2s - 13.2s",
+    "math": "2 + 6 = 8, 5 + 6 = 11 -> 8 lemons : 11 cups"
   },
   {
     "scene": 4,
-    "name": "The Sour Pucker Reaction",
-    "time": "16.0s - 22.0s"
+    "shot": "D",
+    "name": "Physical Preparation of 8 : 11 Batch",
+    "time": "13.2s - 19.2s",
+    "math": "8 juiced lemons + 11 measured cups"
   },
   {
     "scene": 5,
-    "name": "1-Batch Ratio Grouping",
-    "time": "22.0s - 28.5s"
+    "shot": "E",
+    "name": "Sour Consequence & Concentration",
+    "time": "19.2s - 24.4s",
+    "math": "5 \u00f7 2 = 2.5 vs 11 \u00f7 8 = 1.375 cups/lemon"
   },
   {
     "scene": 6,
-    "name": "Scaling Up to 4 Batches (8 : 20)",
-    "time": "28.5s - 38.0s"
+    "shot": "F",
+    "name": "Four-Batch Multiplicative Discovery",
+    "time": "24.4s - 34.4s",
+    "math": "4 groups of (2:5) -> 2 \u00d7 4 = 8, 5 \u00d7 4 = 20 -> 8 : 20"
   },
   {
     "scene": 7,
-    "name": "Equivalent Ratio Law 8 : 20 = 2 : 5",
-    "time": "38.0s - 44.0s"
+    "shot": "G",
+    "name": "Missing Water Demonstration",
+    "time": "34.4s - 39.2s",
+    "math": "20 \u2212 11 = 9 (ADD 9 MORE CUPS)"
   },
   {
     "scene": 8,
-    "name": "Sweet 8 : 20 Lemonade Payoff",
-    "time": "44.0s - 50.0s"
+    "shot": "H",
+    "name": "Physical Correction of Existing Batch",
+    "time": "39.2s - 46.0s",
+    "math": "8 lemons preserved; water 11 -> 20 (+9 cups)"
+  },
+  {
+    "scene": 9,
+    "shot": "I",
+    "name": "Satisfying Customer Resolution",
+    "time": "46.0s - 50.4s",
+    "math": "8 : 20 = 2 : 5 (2.5 cups/lemon restored)"
+  },
+  {
+    "scene": 10,
+    "shot": "A",
+    "name": "Comedic Payoff & Final Takeaway",
+    "time": "50.4s - 54.0s",
+    "math": "2 : 5 = 8 : 20 \u2014 Multiply Both Terms by the Same Factor"
   }
 ]

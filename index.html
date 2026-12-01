@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Math Mayhem QA Portal — Episode 030: The Sour Lemonade Ratio Disaster</title>
+  <title>Math Mayhem QA Portal — EP030-r2: The Lemonade Ratio Disaster</title>
   <style>
     body { margin:0; font-family:Segoe UI,Roboto,Arial,sans-serif; background:#0b0f17; color:#f1f5f9; }
     header { background:#0f172a; border-bottom:1px solid #232c3d; padding:1.2rem 2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
-    .badge { padding:.3rem .75rem; border-radius:999px; background:rgba(56,189,248,.18); color:#38bdf8; border:1px solid #38bdf8; font-weight:700; font-size:.82rem; }
-    .container { max-width:1320px; margin:1.8rem auto; padding:0 1.5rem; display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    .badge { padding:.35rem .85rem; border-radius:999px; background:rgba(34,197,94,.18); color:#4ade80; border:1px solid #4ade80; font-weight:700; font-size:.82rem; }
+    .container { max-width:1360px; margin:1.8rem auto; padding:0 1.5rem; display:grid; grid-template-columns:1fr 1.15fr; gap:1.5rem; }
     @media(max-width:900px){ .container { grid-template-columns:1fr; } }
     .card { background:#141a24; border:1px solid #232c3d; border-radius:12px; padding:1.4rem; margin-bottom:1.2rem; }
     .card h2 { margin:0 0 1rem; font-size:1.15rem; color:#fbbf24; }
     video { width:100%; aspect-ratio:9/16; background:#000; border-radius:8px; }
-    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:1rem; }
     .gallery img { width:100%; border-radius:6px; border:1px solid #232c3d; }
+    .meta { font-size:.86rem; color:#94a3b8; line-height:1.6; }
+    code { color:#38bdf8; }
     a { color:#38bdf8; }
   </style>
 </head>
@@ -22,33 +24,39 @@
   <header>
     <div>
       <h1 style="margin:0;font-size:1.35rem;">Math Mayhem QA Review Portal</h1>
-      <p style="margin:.25rem 0 0;color:#94a3b8;">Episode 030: The Sour Lemonade Ratio Disaster — CCSS 6.RP.1 (Grade 6)</p>
+      <p style="margin:.25rem 0 0;color:#94a3b8;">Episode 030 (Revision <code>EP030-r2</code>): The Lemonade Ratio Disaster — CCSS 6.RP.1</p>
     </div>
-    <span class="badge">PREVIEW READY FOR OWNER REVIEW</span>
+    <span class="badge">REVISION r2 READY FOR OWNER REVIEW (NOT PUBLISHED)</span>
   </header>
   <main class="container">
     <div>
       <div class="card">
-        <h2>Latest Episode Preview (50.0s)</h2>
-        <video controls playsinline poster="latest.jpg?v=1796100806" src="latest.mp4?v=1796100806"></video>
-        <p><a href="latest.mp4?v=1796100806" download>Download 1080x1920 MP4</a> &middot; <a href="manifest.json?v=1796100806">JSON Manifest</a></p>
+        <h2>Revised Episode Preview (54.0s @ 30 FPS)</h2>
+        <video controls playsinline poster="latest.jpg?v=1796105352" src="latest.mp4?v=1796105352"></video>
+        <p><a href="latest.mp4?v=1796105352" download>Download 1080x1920 MP4</a> &middot; <a href="manifest.json?v=1796105352">Manifest</a> &middot; <a href="qa-report.json?v=1796105352">QA &amp; State Report</a> &middot; <a href="timeline.json?v=1796105352">Timeline</a></p>
+        <div class="meta">
+          <strong>Episode:</strong> <code>EP030</code> &nbsp;|&nbsp; <strong>Revision:</strong> <code>EP030-r2</code> &nbsp;|&nbsp; <strong>Commit:</strong> <code>83e1f22</code><br>
+          <strong>Frames:</strong> <code>1620</code> (54.0s) &nbsp;|&nbsp; <strong>Rendered:</strong> <code>2026-12-01T06:09:12.549672+00:00</code><br>
+          <strong>SHA-256:</strong> <code>69485da705e0bf500bd1591ed7a9de5d6c39593841e28049d30a409e0804e944</code>
+        </div>
       </div>
     </div>
     <div>
       <div class="card">
-        <h2>Inspection Contact Sheets</h2>
+        <h2>Revision r2 Inspection Sheets (Decoded from Actual MP4)</h2>
         <div class="gallery">
-          <div><a href="storyboard.jpg?v=1796100806" target="_blank"><img src="storyboard.jpg?v=1796100806" alt="Storyboard"></a><div>24-Frame Storyboard</div></div>
-          <div><a href="education.jpg?v=1796100806" target="_blank"><img src="education.jpg?v=1796100806" alt="Education"></a><div>6-Panel Pedagogical Flow</div></div>
-          <div><a href="motion.jpg?v=1796100806" target="_blank"><img src="motion.jpg?v=1796100806" alt="Motion"></a><div>Action Bursts</div></div>
-          <div><a href="comparison.jpg?v=1796100806" target="_blank"><img src="comparison.jpg?v=1796100806" alt="Comparison"></a><div>EP029 vs EP030</div></div>
+          <div><a href="storyboard.jpg?v=1796105352" target="_blank"><img src="storyboard.jpg?v=1796105352" alt="Storyboard"></a><div>24-Frame Storyboard</div></div>
+          <div><a href="education.jpg?v=1796105352" target="_blank"><img src="education.jpg?v=1796105352" alt="Education"></a><div>6-Panel Pedagogical Flow</div></div>
+          <div><a href="motion.jpg?v=1796105352" target="_blank"><img src="motion.jpg?v=1796105352" alt="Motion"></a><div>Physical Action &amp; Pouring Bursts</div></div>
+          <div><a href="text-review.jpg?v=1796105352" target="_blank"><img src="text-review.jpg?v=1796105352" alt="Mobile 360p"></a><div>360x640 Mobile + Safe Masks</div></div>
+          <div><a href="comparison.jpg?v=1796105352" target="_blank"><img src="comparison.jpg?v=1796105352" alt="v1 vs v2"></a><div>Original v1 vs Revised v2</div></div>
         </div>
       </div>
       <div class="card">
-        <h2>Mathematical Premise & Payoff</h2>
-        <p><strong>Premise:</strong> Secret recipe = <code>2 Lemons : 5 Water</code>. Scaling up to <code>8</code> lemons (+6 more), our hero adds +6 water too—mixing <code>8 : 11</code>!</p>
-        <p><strong>Mishap:</strong> One test sip causes an instant super-sour pucker reaction because <code>8 : 11 ≠ 2 : 5</code>!</p>
-        <p><strong>Proof & Payoff:</strong> Grouping 4 batches of <code>(2 : 5)</code> proves <code>(2 × 4) : (5 × 4) = 8 : 20</code>. Adding the missing 9 cups of water restores golden perfection!</p>
+        <h2>Comprehensive Revision Highlights</h2>
+        <p><strong>Environment &amp; Contrast:</strong> Bright sunlit open-frame wooden market stand keeping 100% of both characters' limbs and feet crisp even at <code>360×640</code>.</p>
+        <p><strong>Calibrated Rig &amp; Unified Customer:</strong> Natural relaxed upright stance (eliminating v1 hand-on-hip bow), Option-C unified customer rig with blank round spectacles &amp; full-body sour recoil, and zero-seam offscreen-group thought clouds.</p>
+        <p><strong>Physical Math &amp; Rescue:</strong> Full-width 4-batch grouping (<code>2×4=8</code>, <code>5×4=20</code>), 20-cup missing-water grid (<code>20−11=9</code>), physical <code>+9</code> cup rescue of the existing pitcher, and final <code>32 LEMONS</code> gag!</p>
       </div>
     </div>
   </main>

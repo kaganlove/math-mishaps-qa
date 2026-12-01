@@ -1,13 +1,16 @@
 {
   "series": "Math Mayhem",
   "episode_code": "EP030",
-  "title": "The Sour Lemonade Ratio Disaster",
+  "revision_id": "EP030-r2",
+  "title": "The Lemonade Ratio Disaster",
   "standard": "CCSS.MATH.CONTENT.6.RP.A.1 (6.RP.1)",
-  "concept": "Equivalent Ratios & Multiplicative Scaling: 2:5 = 8:20 != 8:11",
-  "duration_seconds": 50.0,
-  "frame_count": 1500,
+  "concept": "Equivalent Ratios & Multiplicative Scaling: 2:5 = 8:20 != 8:11 (+9 Missing Water Rescue)",
+  "source_commit": "83e1f22",
+  "render_timestamp": "2026-12-01T06:09:12.549672+00:00",
+  "duration_seconds": 54.0,
+  "frame_count": 1620,
   "fps": 30,
-  "sha256": "c390b5997eaf8915e820a8874c79b2cd3cbd5b73f05dcfd97280fb28ed0b8ded",
-  "published_at": "2026-12-01T04:53:26.348402+00:00",
+  "sha256": "69485da705e0bf500bd1591ed7a9de5d6c39593841e28049d30a409e0804e944",
+  "published_at": "2026-12-01T06:09:12.549672+00:00",
   "portal_url": "https://kaganlove.github.io/math-mishaps-qa"
 }

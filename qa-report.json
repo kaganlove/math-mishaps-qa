@@ -1,8 +1,44 @@
 {
+  "episode_id": "EP030",
+  "revision_id": "EP030-r2",
+  "source_commit": "83e1f22",
+  "render_timestamp": "2026-12-01T06:09:12.549672+00:00",
+  "duration_seconds": 54.0,
+  "frame_count": 1620,
+  "video_sha256": "69485da705e0bf500bd1591ed7a9de5d6c39593841e28049d30a409e0804e944",
   "test_suite": "tests/test_episode030_quality.py",
-  "total_checks": 6,
-  "checks_passed": 6,
+  "total_checks": 8,
+  "checks_passed": 8,
   "failed_checks": 0,
   "score": 100,
-  "verdict": "PREVIEW_READY"
+  "verdict": "PREVIEW_READY_FOR_OWNER_REVIEW",
+  "mathematical_verification": {
+    "original_ratio": "2 : 5 (W/L = 5/2 = 2.5 cups/lemon)",
+    "additive_mistake": "2 + 6 = 8, 5 + 6 = 11 -> 8 : 11 (W/L = 11/8 = 1.375 cups/lemon, Not Equivalent)",
+    "multiplicative_solution": "2 * 4 = 8, 5 * 4 = 20 -> 8 : 20 (W/L = 20/8 = 2.5 cups/lemon, Equivalent)",
+    "missing_water": "20 - 11 = 9 additional cups added to existing 8-lemon batch",
+    "sympy_verified": true
+  },
+  "ingredient_state_verification": {
+    "scene_1_single_batch": {
+      "lemons": 2,
+      "water_cups": 5,
+      "basket_remaining": 8
+    },
+    "scene_4_incorrect_batch": {
+      "lemons": 8,
+      "water_cups": 11,
+      "basket_remaining": 0,
+      "monotonic_step_by_step": true
+    },
+    "scene_8_physical_correction": {
+      "lemons_locked_at": 8,
+      "water_progression": "11 -> 12 -> ... -> 20",
+      "added_cups": 9
+    },
+    "scene_10_comedic_payoff": {
+      "new_order_lemons": 32,
+      "basket_remaining": 0
+    }
+  }
 }
