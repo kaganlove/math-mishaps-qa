@@ -1,7 +1,4 @@
-EPISODE 030 (REVISION EP030-r2): THE LEMONADE RATIO DISASTER (CCSS 6.RP.1)
-Commit: 83e1f22 | Rendered: 2026-12-01T06:09:12.549672+00:00 | Duration: 54.0s (1620 frames) | SHA256: 69485da705e0bf500bd1591ed7a9de5d6c39593841e28049d30a409e0804e944
-- Physical 10-scene multi-camera Cairo animation (Shots A-I) at sunlit open-frame market lemonade stand.
-- Original recipe physically prepared: 2 lemons : 5 cups of water (2 : 5, 2.5 cups/lemon).
-- 8-lemon order triggers additive mistake (2+6=8, 5+6=11 -> 8:11, 1.375 cups/lemon -> full-body sour recoil!).
-- 4 full-width physical recipe groups prove 2*4=8 and 5*4=20 (8:20), 20-11=9 missing cups.
-- Protagonist pours +9 cups into the EXISTING 8:11 pitcher (11->20), customer loves it & orders 4 more batches (32 lemons)!
+EPISODE 031: THE MEGA-PACK UNIT PRICE TRAP (CCSS 6.RP.2 & 6.RP.3b)
+Commit: 83e1f22 | Rendered: 2026-12-01T06:30:01.305696+00:00 | Duration: 52.0s (1560 frames) | SHA256: 8875f374385cc77d9eb88be1410d753b07b2261e3e2445d5f3c0ee69556c23cc
+- Small Pack (4 cookies for $8 = $2.00/cookie) vs Mega Pack (6 cookies for $15 = $2.50/cookie).
+- Buying 2 Mega Packs for 12 cookies costs $30 ($6 over the $24 budget!), whereas 3 Small Packs give all 12 cookies for $24 exact!
