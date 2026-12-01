@@ -2,71 +2,71 @@
   {
     "scene": 1,
     "shot": "A/B",
-    "name": "The Two Cookie Deals",
+    "name": "The Two 12-Day Payout Plans",
     "time": "0.0s - 5.2s",
-    "math": "4 for $8 vs 6 for $15 (Goal: 12 cookies with $24)"
+    "math": "L(d)=100d vs E(d)=2^d (Day 1: $100 vs $2)"
   },
   {
     "scene": 2,
     "shot": "C",
-    "name": "12-Cookie Party Order",
+    "name": "Early-Days Illusion",
     "time": "5.2s - 9.0s",
-    "math": "MEGA PACK: 6 for $15"
+    "math": "Day 3: $300 vs $8"
   },
   {
     "scene": 3,
     "shot": "C",
-    "name": "Bulk-Size Misconception",
+    "name": "Locking In +$100/Day",
     "time": "9.0s - 13.0s",
-    "math": "6 + 6 = 12 cookies ('Mega pack saves money!')"
+    "math": "Picks Linear L(d)=100d"
   },
   {
     "scene": 4,
     "shot": "D",
-    "name": "Stacking 2 Mega Packs",
-    "time": "13.0s - 18.5s",
-    "math": "2 \u00d7 $15 = $30"
+    "name": "Days 4-9: Doubling Wakes Up",
+    "time": "13.0s - 18.6s",
+    "math": "Day 9: $900 vs $512"
   },
   {
     "scene": 5,
     "shot": "E",
-    "name": "Short $6 at Register!",
-    "time": "18.5s - 24.0s",
-    "math": "$24 < $30 (Short $6!)"
+    "name": "Day 10 Crossover & Day 12 Shock",
+    "time": "18.6s - 24.0s",
+    "math": "Day 10: $1,024 > $1,000; Day 12: $4,096 vs $1,200!"
   },
   {
     "scene": 6,
     "shot": "F",
-    "name": "Unit Rate Discovery",
-    "time": "24.0s - 34.5s",
-    "math": "$8 \u00f7 4 = $2.00/cookie < $15 \u00f7 6 = $2.50/cookie"
+    "name": "Table & Growth Curve Proof",
+    "time": "24.0s - 34.4s",
+    "math": "Constant +100 line vs Constant \u00d72 J-curve"
   },
   {
     "scene": 7,
     "shot": "G",
-    "name": "Solving 12 Cookies via Unit Price",
-    "time": "34.5s - 39.2s",
-    "math": "12 \u00d7 $2 = $24 (3 Small Packs \u00d7 $8 = $24)"
+    "name": "Final 4 Doublings",
+    "time": "34.4s - 38.8s",
+    "math": "$512 -> $1,024 -> $2,048 -> $4,096"
   },
   {
     "scene": 8,
     "shot": "H",
-    "name": "Physical Rescue at Counter",
-    "time": "39.2s - 45.4s",
-    "math": "3 Small Packs stacked -> $24 exact!"
+    "name": "Round 2 Picks Exponential!",
+    "time": "38.8s - 45.6s",
+    "math": "2^12 = $4,096"
   },
   {
     "scene": 9,
     "shot": "I",
-    "name": "Happy Checkout Resolution",
-    "time": "45.4s - 49.0s",
-    "math": "12 cookies for $24 (Saved $6!)"
+    "name": "$4,096 Payout Victory",
+    "time": "45.6s - 49.0s",
+    "math": "+$2,896 more than Linear!"
   },
   {
     "scene": 10,
     "shot": "A",
-    "name": "Ultra-Pack Joke & Takeaway",
-    "time": "49.0s - 52.0s",
-    "math": "10 for $30 = $3/cookie -> 'Nope.'"
+    "name": "30-Day Contract Joke & Takeaway",
+    "time": "49.0s - 52.5s",
+    "math": "2^12 = $4,096 > 100\u00d712 = $1,200"
   }
 ]
